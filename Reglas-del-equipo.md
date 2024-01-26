@@ -1,5 +1,5 @@
 * Nos comprometemos a respetar a nuestros compañeros y sus ideas.
-* Nos comprometemos a asistir a una reunión obligatoria todos los sábados a las 5:00 p.m.
+* Nos comprometemos a asistir a una reunión obligatoria todos los viernes después de clase (11:00 AM).
 * Nos comprometemos a dividir el trabajo en partes iguales (y a ayudarnos en lo que se nos dificulte).
 * Nos comprometemos a cumplir con los horarios que definimos en grupo para la entrega de tareas y avances, que se deben encontrar siempre en Azure.
 * Nos comprometemos a hacer una buena retroalimentación sobre todo lo que nuestros compañeros han hecho.

@@ -12,8 +12,8 @@
 - We commit to commenting and documenting on the code we write.
 
 
-Signed
+Signed:
 
-Juan Diego Yepes Parra
-Maria Castro Iregui
+Juan Diego Yepes Parra,
+Maria Castro Iregui,
 Laura María Restrepo Palomino

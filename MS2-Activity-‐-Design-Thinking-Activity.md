@@ -6,3 +6,7 @@
 4. Green Campus
 
 ## Interview structures
+1. 
+2. [University marketplace / Bartering app](https://docs.google.com/document/d/1El7qTjB-P_T4zxR751VenFiMQYli59rrGP9gnace_FM/edit?usp=sharing)
+3.
+4.

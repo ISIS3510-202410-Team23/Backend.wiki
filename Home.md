@@ -8,7 +8,7 @@ Welcome to the wiki!
 # Sprints
 > Pending - add links to page with sprint deliverables and MS deliverables
 * Sprint1 
-  * MS2
+  * [MS2](https://github.com/ISIS3510-202410-S2-E22/Backend/wiki/MS2-Activity-%E2%80%90-Design-Thinking-Activity)
   * MS3
   * ...
 * Sprint2

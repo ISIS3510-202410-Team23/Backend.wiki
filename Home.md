@@ -6,7 +6,20 @@ Welcome to the wiki!
 * [Project Backlog](https://github.com/orgs/ISIS3510-202410-S2-E22/projects/1/views/1)
 
 # Sprints
-* Sprint 1
-* Sprint 2
-* Sprint 3
-* Sprint 4
+> Pending - add links to page with sprint deliverables and MS deliverables
+* Sprint1 
+  * MS2
+  * MS3
+  * ...
+* Sprint2
+  * MSX
+  * MSX
+  * ...
+* Sprint3
+  * MSX
+  * MSX
+  * ...
+* Sprint4
+  * MSX
+  * MSX
+  * ...

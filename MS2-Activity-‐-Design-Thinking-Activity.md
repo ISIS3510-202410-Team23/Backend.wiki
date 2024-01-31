@@ -24,7 +24,7 @@
 ## Interview Situations
 
 ### Interview 1 - [Person] - [Problem Name]
-### Interview 2 - Laura Restrepo - [Problem Name]
+### Interview 2 - Laura Restrepo - University marketplace / Bartering app
 | Situation | What?                                                                           | How?                                                                                                                                                            | Why?                                                                                                                                                | Who?                                                                                          |
 | --------- | ------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
 | 1         | Students are looking to sell materials through student-led pages.               | They have reached the admins. of student-led pages to see if they can help them promote the materials. They are agitated because they bought too many.          | Student-led pages let them get in contact with people from the same university who might take the class.                                            | Senior student who is about to graduate and already took the class that needed the materials. |

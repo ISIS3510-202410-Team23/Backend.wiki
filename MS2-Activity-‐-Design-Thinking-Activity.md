@@ -8,7 +8,7 @@
 ## Interview Structures
 1.
 2. [University marketplace / Bartering app](https://docs.google.com/document/d/1El7qTjB-P_T4zxR751VenFiMQYli59rrGP9gnace_FM/edit?usp=sharing)
-3. [Interactive Map Location - Alejandro Salgado](https://docs.google.com/document/d/1CAe4_X77sJHRASYmcWsm2yVf0U0fpntjYKzKCbP99sI/edit?usp=drive_link)
+3. [Interactive Map Location - Alejandro Salgado, Nicolás Klopstock](https://docs.google.com/document/d/1CAe4_X77sJHRASYmcWsm2yVf0U0fpntjYKzKCbP99sI/edit?usp=drive_link)
 4. [Green Campus - Juan Camilo Falla](https://docs.google.com/document/d/1imr0yDEwNiQmNJ0JYAWGlzUuXMDSngkgs2y5cDazp9U/edit?usp=drive_link)
 
 ## Interview Summary

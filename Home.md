@@ -2,8 +2,8 @@ Welcome to the wiki!
 
 # Team Documentation 
 * [Agreements](https://github.com/ISIS3510-202410-S2-E22/Backend/wiki/Team-Agreemets)
-* [Sprint Backlog](https://github.com/orgs/ISIS3510-202410-S2-E22/projects/1/views/3)
-* [Project Backlog](https://github.com/orgs/ISIS3510-202410-S2-E22/projects/1/views/1)
+* [Sprint Backlog](https://github.com/orgs/ISIS3510-202410-S2-Team22/projects/1/views/3)
+* [Project Backlog](https://github.com/orgs/ISIS3510-202410-S2-Team22/projects/1/views/1)
 
 # Sprints
 > Pending - add links to page with sprint deliverables and MS deliverables

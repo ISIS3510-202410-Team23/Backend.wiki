@@ -7,7 +7,7 @@
 
 ## Interview Structures
 
-<!--- TODO: Should we upload them to GitHub to avoid problems? --->
+<!--- TODO: Update to markdown (place the interview questions literally) --->
 1. [University gastronomic offer](https://docs.google.com/document/d/1L3oBeNBy4_MCNn5CQsusLe5lAzZBlOg91pyww_WrKiM/edit?usp=drive_link)
 2. [University marketplace / Bartering app](https://docs.google.com/document/d/1El7qTjB-P_T4zxR751VenFiMQYli59rrGP9gnace_FM/edit?usp=sharing)
 3. [Interactive Map Application](https://docs.google.com/document/d/1CAe4_X77sJHRASYmcWsm2yVf0U0fpntjYKzKCbP99sI/edit?usp=drive_link)

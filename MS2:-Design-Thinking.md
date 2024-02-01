@@ -83,7 +83,7 @@ Situation | What? | How? | Why? | Who?
 ## Brainstorming Process
 For the brainstorming process, we held an online meeting where we shared the insights we gathered from our interviews. Afterwards, we held a poll where we voted which problem we wanted to focus on.
 
-<img width="200" alt="Captura de pantalla 2024-02-01 a la(s) 16 18 36" src="https://github.com/ISIS3510-202410-S2-Team22/Backend/assets/69609680/4c1f7ed8-3caa-4f3c-8d47-d6de656c9831">
+<img width="350" alt="Captura de pantalla 2024-02-01 a la(s) 16 18 36" src="https://github.com/ISIS3510-202410-S2-Team22/Backend/assets/69609680/4c1f7ed8-3caa-4f3c-8d47-d6de656c9831">
 
 Once we decided the problem, we started writing several ideas on how we could solve it on an online board. 
 

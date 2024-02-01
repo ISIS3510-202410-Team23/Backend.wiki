@@ -85,7 +85,7 @@ For the brainstorming process, we held an online meeting where we shared the ins
 
 <img width="400" alt="Captura de pantalla 2024-02-01 a la(s) 16 18 36" src="https://github.com/ISIS3510-202410-S2-Team22/Backend/assets/69609680/4c1f7ed8-3caa-4f3c-8d47-d6de656c9831">
 
-Once we made the decision, we started writing several ideas on how we could solve it on an online board. 
+Once we made the decision, we started writing on an online board several ideas on how we could solve the problem. 
 
 <!--- TODO: Add disorganized pic --->
 

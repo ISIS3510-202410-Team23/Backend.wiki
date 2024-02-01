@@ -5,19 +5,32 @@
 4. Green Campus 
 
 ## Interview Structures
-1.
+
+<!--- TODO: Should we upload them to GitHub to avoid problems? --->
+1. [University gastronomic offer](https://docs.google.com/document/d/1L3oBeNBy4_MCNn5CQsusLe5lAzZBlOg91pyww_WrKiM/edit?usp=drive_link)
 2. [University marketplace / Bartering app](https://docs.google.com/document/d/1El7qTjB-P_T4zxR751VenFiMQYli59rrGP9gnace_FM/edit?usp=sharing)
 3. [Interactive Map Application - Alejandro Salgado, Nicolás Klopstock](https://docs.google.com/document/d/1CAe4_X77sJHRASYmcWsm2yVf0U0fpntjYKzKCbP99sI/edit?usp=drive_link)
 4. [Green Campus - Juan Camilo Falla](https://docs.google.com/document/d/1imr0yDEwNiQmNJ0JYAWGlzUuXMDSngkgs2y5cDazp9U/edit?usp=drive_link)
 
 ## Interview Summary
 
-[Summary Audio]() 
+<!--- TODO: Place corresponding link --->
+The following [summary audio]() is a podcast-like summary in which we explain how all of the interviews went and the most interesting insights about each one. The way we distributed the 4 problems is presented on the next section. We decided to do it this way since the instructions are that each problem must have **at least** one dedicated interview.
 
 ### Individual Interview Audios
-All of the audios of the interviews conducted can be found in the following [folder](https://drive.google.com/drive/folders/1Hb_kGPvP94YeVkvnsMLWe_QWy5aTsdli?usp=sharing)
+
+| Iterviewer | Audio File |
+| --- | --- |
+| Juan Camilo Falla | [green-campus](https://drive.google.com/file/d/1RIAYeGO8Wx6SqqrO7mQ1CgWbReRsc77O/view?usp=drive_link) |
+| Juan Diego Yepes | [gastronomy-A](https://drive.google.com/file/d/1393ZxGEnEs1VoWm7WEuZrMOHiwTBgFIQ/view?usp=drive_link) |
+| Maria Castro | [gastronomy-B](https://drive.google.com/file/d/1MbstTM20wHOlFZ1QJ-f2l3YR10N4AVpK/view?usp=drive_link) |
+| Laura María Restrepo | [marketplace](https://drive.google.com/file/d/1HlttotrOSlTvpmwB9ivhs10Xktc3hm7Y/view?usp=drive_link) |
+| Alejandro Salgado | [interactive-map-app-A](https://drive.google.com/file/d/1qzQtyzVx5W2wtoFcGrFEnRFZjo9dehKp/view?usp=drive_link) |
+| Nicolás Klopstock | [interactive-map-app-B](https://drive.google.com/file/d/1AyWvuDpciEegpmDBWx5HvucTAlCU_N5D/view?usp=drive_link) |
 
 ## Interview Situations
+
+<!--- TODO: Description on what this is --->
 
 ### Interview 1 - [Person] - [Problem Name]
 ### Interview 2 - Laura Restrepo - University marketplace / Bartering app
@@ -64,6 +77,13 @@ Situation | What? | How? | Why? | Who?
 
 ## Journey Maps
 
+<!--- TODO: Add description --->
+
 ## Brainstorming Process
 
+<!--- TODO: Add description --->
+
 ## Prototype Video
+
+<!--- TODO: Add description --->
+<!--- TODO: I think you can embed videos directly on the wiki --->

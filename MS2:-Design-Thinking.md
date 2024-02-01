@@ -1,4 +1,3 @@
-# MS2 Activity
 ## Selected Problems
 1. University gastronomic offer
 2. University marketplace / Bartering app

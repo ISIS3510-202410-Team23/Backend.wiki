@@ -16,10 +16,7 @@
 [Summary Audio]() 
 
 ### Individual Interview Audios
-1. 
-2. [University marketplace / Bartering app](https://drive.google.com/file/d/1HlttotrOSlTvpmwB9ivhs10Xktc3hm7Y/view?usp=sharing)
-3. [Interactive Map Application - Alejandro Salgado](https://drive.google.com/file/d/1Q44iukXLv96praKyp1vPOTE00Jo21wEs/view?usp=drive_link)
-4. [Interactive Map Application - Nicolás Klopstock](https://drive.google.com/file/d/1AyWvuDpciEegpmDBWx5HvucTAlCU_N5D/view?usp=drive_link)
+All of the audios of the interviews conducted can be found in the following [folder](https://drive.google.com/drive/folders/1Hb_kGPvP94YeVkvnsMLWe_QWy5aTsdli?usp=sharing)
 
 ## Interview Situations
 

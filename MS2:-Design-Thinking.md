@@ -1,4 +1,5 @@
 ## Selected Problems
+
 1. University gastronomic offer
 2. University marketplace / Bartering app
 3. Campus interactive map application 
@@ -9,8 +10,8 @@
 <!--- TODO: Should we upload them to GitHub to avoid problems? --->
 1. [University gastronomic offer](https://docs.google.com/document/d/1L3oBeNBy4_MCNn5CQsusLe5lAzZBlOg91pyww_WrKiM/edit?usp=drive_link)
 2. [University marketplace / Bartering app](https://docs.google.com/document/d/1El7qTjB-P_T4zxR751VenFiMQYli59rrGP9gnace_FM/edit?usp=sharing)
-3. [Interactive Map Application - Alejandro Salgado, Nicolás Klopstock](https://docs.google.com/document/d/1CAe4_X77sJHRASYmcWsm2yVf0U0fpntjYKzKCbP99sI/edit?usp=drive_link)
-4. [Green Campus - Juan Camilo Falla](https://docs.google.com/document/d/1imr0yDEwNiQmNJ0JYAWGlzUuXMDSngkgs2y5cDazp9U/edit?usp=drive_link)
+3. [Interactive Map Application](https://docs.google.com/document/d/1CAe4_X77sJHRASYmcWsm2yVf0U0fpntjYKzKCbP99sI/edit?usp=drive_link)
+4. [Green Campus](https://docs.google.com/document/d/1imr0yDEwNiQmNJ0JYAWGlzUuXMDSngkgs2y5cDazp9U/edit?usp=drive_link)
 
 ## Interview Summary
 

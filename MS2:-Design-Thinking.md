@@ -11,7 +11,7 @@ After reviewing the different problems suggested by the class, we selected these
 4. Green Campus 
 
 ## Interview Structures
-In this section, each student shows the interview template used for each problem. Each template’s title shows the problem and the students assigned to it.
+In this section, each student shows the interview template used for each problem. Each template’s title shows the problem and the members assigned to it.
 
 ### University gastronomic offer - Maria Castro y Juan Yepes
 

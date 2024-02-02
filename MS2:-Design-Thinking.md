@@ -113,7 +113,7 @@ Once we made the decision, we started writing on an online board several ideas o
 
 Then, we grouped them by theme.
 
-![ordenado!!!](https://github.com/ISIS3510-202410-S2-Team22/Backend/assets/77981728/cf123331-0e7d-4372-a105-bceaaea04fc3)
+![ordenado!!!](https://github.com/ISIS3510-202410-S2-Team22/Backend/assets/69609680/e29a5372-0020-4a2b-bc24-c159d492c7ee)
 
 
 Doing this grouping made us realize that there were some ideas that appeared more than others, so we came to the agreement that these were the ones we should work on and develop, and the others can be nice-to-have's or extra features.

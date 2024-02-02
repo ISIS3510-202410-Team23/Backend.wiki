@@ -287,7 +287,7 @@ Once we made the decision, we started writing on an online board several ideas o
 
 Then, we grouped them by theme.
 
-<img width="700" alt="organized-board" src="https://github.com/ISIS3510-202410-S2-Team22/Backend/assets/69609680/717c720e-4b1d-47e1-a4e2-f7b3fd5262e4">
+<img width="700" alt="organized-board" src="https://github.com/ISIS3510-202410-S2-Team22/Backend/assets/69609680/6e17f11e-fe78-4cd4-a965-63b56b267740">
 
 Doing this grouping made us realize that there were some ideas that appeared more than others, so we came to the agreement that these were the ones we should work on and develop, and the others can be nice-to-have's or extra features.
 

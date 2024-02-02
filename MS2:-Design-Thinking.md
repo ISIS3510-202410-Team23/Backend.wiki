@@ -266,7 +266,7 @@ Situation | What? | How? | Why? | Who?
 
 
 ## Journey Maps
-Once the insights of the interviews were obtained, we discussed which problem could we develop. We selected the Gastronomy Market Problem. Then, for the journey map, we decided to identify two types of users and describe their current journey map. Mariano is a student with little to no time, while Lesley is a vegan who can’t make her own lunch.
+Once the insights of the interviews were obtained, we discussed which problem could we develop. We selected the Gastronomy Market Problem. Then, for the journey map, we decided to identify two types of users and describe their current journey map. Mariano is a student with little to no time, while Lesley is a vegan who can’t make their own lunch.
 
 ![Mariano Journey Map](https://github.com/ISIS3510-202410-S2-Team22/Backend/assets/77981728/183d2fcb-e970-4004-9337-64e461e2da08)
 

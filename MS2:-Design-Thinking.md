@@ -13,6 +13,90 @@
 
 <!--- TODO: Update to markdown (place the interview questions literally) --->
 ### University gastronomic offer
+
+**Part 1: Introduction**
+
+First Question: Can I record this interview? Make sure to ask this twice, once prior to the interview and once when in the interview.
+
+-   Welcome and Introduction:
+	-   Begin by introducing yourself and explaining the purpose of the interview. Ensure the participant feels comfortable and understands that their input is valuable..
+ 
+	-   Background Information:	Ask the participant for some basic information about themselves (name, occupation, etc.) to establish context.
+    
+		-   What is your name? How old are you? What is your current occupation? (University program and semester, work title, etc)
+    
+
+-   Contextualize the Conversation:
+	-   Briefly explain the project or idea you're working on to provide a context for the discussion.
+	-   (Taken from course [padlet](https://uniandes.padlet.org/isis35101/problems-202410-5a3vo4a220sv0wm5)): There are a lot of different places for eating breakfast, lunch, snacks, desserts or drinking some coffee around the university. But, is there a place where to find the diverse offer? The answer is sadly negative. This hinders the possibility of people to know new places, prevents gastronomic diversification and obstructs the growth of establishments with potential. Finally, nowadays the most powerful way in which a place can make itself known in the community is by voice to voice, using advertisements or being located in a concurrent place.
+    
+
+**Part 2: Understanding Their Relationship with the problem**
+
+  
+Routine in relation to the problem:
+-   Explore their routine to understand their activities in relation to the problem, how they come across the problem (what needs trigger it). Ask about their work, hobbies, and personal life.
+	-   How familiar are you with the current eateries and coffee shops around the university?
+	-   Can you name a few places that you consider to have a diverse food and beverage menu?
+	-   How many days of the week are you in the university? Of these days, how many do you eat at the campus? Describe your current routine surrounding lunchtime during school days.
+	-   When you buy lunch, how do you make the decision of where to go?
+    
+
+-   Challenges and Frustrations:
+	-   Inquire about any challenges or frustrations they encounter in their daily life. This could be related or unrelated to the project you're working on.
+	-   Do you have any dietary restrictions? Can you share your experiences with finding diverse food options around the university? What challenges have you personally faced when seeking a variety of dining choices?
+    
+
+  
+
+Identifying Current Problem Solutions:
+-   Current Pain Points:
+	-   Ask them to share any current pain points, issues, or problems they face in the context of the project or related areas.
+		-   In your experience, how has the lack of a diverse food offering impacted your daily routines or the routines of people in the university community?
+		-   Can you provide examples of situations where the limited food diversity around the university has been particularly frustrating or inconvenient for you or others?
+    
+
+-   Previous Solutions:
+	-   Explore if they have tried any solutions to address these problems in the past. Understand what worked and what didn't.
+		-   What solutions or initiatives have been tried before to promote gastronomic diversification or support the growth of establishments with potential?
+		-   Can you highlight any successful approaches or strategies that have been effective in enhancing food diversity, even if on a small scale?
+    
+
+
+Digging Deeper:
+-   Impact on Their Life:
+	-   Understand the impact of these problems on their daily life. How do these issues affect them emotionally, mentally, or socially?
+
+-   Desired Outcomes:
+	-   Ask about the ideal scenario. What outcomes or improvements are they hoping for?
+		-   Do you believe there's a need for a centralized platform or system to inform the community about diverse dining options?
+		-   How do you think technology or innovative approaches could be used to promote a broader range of food choices?
+    
+
+Understanding Perspectives:
+
+-   Different Perspectives:
+	-   Explore if there are different perspectives on the problem. Do they think others might have similar issues, or is their experience unique?
+		-   In your opinion, how does the lack of diverse food options impact the overall gastronomic experience for students and the community?
+		-   Have you observed any changes in people's dining habits due to the limited diversity of offerings?
+    
+
+-   Value Assessment:
+	-   Understand the value they place on solving these problems. How important is it to them personally?
+		-   What ideas do you have to encourage the growth of establishments with diverse offerings around the university?
+		-   How do you think technology or innovative approaches could be used to promote a broader range of food choices?
+		-   How effective do you think word-of-mouth is in promoting local eateries around the university?
+    
+
+
+**Part 3: Closing**
+-   Thank You and Next Steps:
+	-   Express gratitude for their time and insights. Let them know how their input will be valuable in shaping the project.
+
+-   Permission for Follow-up:
+	-   Ask if they would be open to further discussions or follow-up questions as the project progresses.
+
+
 ### University marketplace / Bartering app
 
 Welcome and Introduction:

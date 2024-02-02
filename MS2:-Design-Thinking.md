@@ -1,7 +1,8 @@
+# Introduction
 In this MicroSprint, we followed the first 4 steps of the Design Thinking process (Empathize, Define, Ideate and Prototype). We still haven't covered the last phase, Test. In each section of this document you can find in order the deliverables and a description of what was developed.
 
 <!--- TODO: TOC --->
-**Table of Contents**
+# Table of Contents
 1. [Selected Problems](https://github.com/ISIS3510-202410-S2-Team22/Backend/wiki/MS2:-Design-Thinking#selected-problems)
 2. [Interview Structures](https://github.com/ISIS3510-202410-S2-Team22/Backend/wiki/MS2:-Design-Thinking#interview-structures)
 	1. [University Gastronomy Offer](https://github.com/ISIS3510-202410-S2-Team22/Backend/wiki/MS2:-Design-Thinking#university-gastronomic-offer---maria-castro-y-juan-yepes)
@@ -27,7 +28,7 @@ After reviewing the different problems suggested by the class, we selected these
 3. Campus interactive map application 
 4. Green Campus 
 
-[Back to top](https://github.com/ISIS3510-202410-S2-Team22/Backend/wiki/MS2:-Design-Thinking)
+[Back to top](https://github.com/ISIS3510-202410-S2-Team22/Backend/wiki/MS2:-Design-Thinking#table-of-contents)
 
 ## Interview Structures
 In this section, the interview template used for each problem are shown. Each template’s title shows the problem and the member assigned to it.

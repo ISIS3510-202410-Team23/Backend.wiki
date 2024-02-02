@@ -230,6 +230,8 @@ The following [summary audio]() is a podcast-like summary in which we explain ho
 | Alejandro Salgado | [interactive-map-app-A](https://drive.google.com/file/d/1qzQtyzVx5W2wtoFcGrFEnRFZjo9dehKp/view?usp=drive_link) |
 | Nicolás Klopstock | [interactive-map-app-B](https://drive.google.com/file/d/1AyWvuDpciEegpmDBWx5HvucTAlCU_N5D/view?usp=drive_link) |
 
+[Back to top](https://github.com/ISIS3510-202410-S2-Team22/Backend/wiki/MS2:-Design-Thinking#table-of-contents)
+
 ## Interview Situations
 Each member follows the 4 Situations and *What? How? Why? Who?* process of analysis for the problem individually selected. 
 
@@ -282,9 +284,9 @@ Situation | What? | How? | Why? | Who?
 | 1 | The waste disposal sites within the university.               | They are frustrated because usually there are only two types of trash and usually they are forced to mix two types of residue.           | Not all locations allow for students to dispose of their waste material in an adequate way. The best practices suggest that there should be at least three categories for the waste: recyclable, organics, and non-recyclable waste.The university usually has only recyclable and non-recyclable trash cans.            | Students of Universidad de los Andes who are interested in following sustainable practices.   |
 | 2 | The sustainability events and initiatives promoted by the university have low visibility and participation from the community. | Users who wish to participate in such activities feel frustrated because they aren’t aware of the events / initiatives and don’t participate in them. | The information is available, but usually the communication method is not perceived by large amounts of people.                                   | Students of Universidad de los Andes who are interested in following sustainable practices.             |
 | 3 | There is a small amount of people that are aware of the sustainability events.                     | The members that are aware of the activities are frustrated because there is a small number of participants.                             | The awareness they have gained comes from being highly involved in one of the initiatives or through speaking to other people in the university.                 | Members of the Universidad de los Andes community that have a passion for sustainable practices  and are actively searching for initiatives.               |
-| 4 | Few members, especially students, are aware of the University’s sustainability reports.                                       | The reports are published on an annual basis in the universities home page, but the document has low visibility. There is frustration due to the lack of visibility.                        | There is no frequent reminder or publications of the sustainability strategies through channels that are more frequently used by the community | Members of the Universidad de los Andes community that have a passion for sustainable practices  and are actively searching for initiatives.                                                 |
+| 4 | Few members, especially students, are aware of the University’s sustainability reports.                                       | The reports are published on an annual basis in the universities home page, but the document has low visibility. There is frustration due to the lack of visibility.                        | There is no frequent reminder or publications of the sustainability strategies through channels that are more frequently used by the community | Members of the Universidad de los Andes community that have a passion for sustainable practices  and are actively searching for initiatives.    
 
-
+[Back to top](https://github.com/ISIS3510-202410-S2-Team22/Backend/wiki/MS2:-Design-Thinking#table-of-contents)                                             
 ## Journey Maps
 Once the insights of the interviews were obtained, we discussed which problem could we develop. We selected the Gastronomy Market Problem. Then, for the journey map, we decided to identify two types of users and describe their current journey map. Mariano is a student with little to no time, while Lesley is a vegan who can’t make their own lunch.
 
@@ -293,6 +295,8 @@ Once the insights of the interviews were obtained, we discussed which problem co
 <br>
 
 ![Leslie Journey Map](https://github.com/ISIS3510-202410-S2-Team22/Backend/assets/77981728/df69e18c-0f1c-41e6-ba52-c73025e77524)
+
+[Back to top](https://github.com/ISIS3510-202410-S2-Team22/Backend/wiki/MS2:-Design-Thinking#table-of-contents)
 
 ## Brainstorming Process
 
@@ -310,6 +314,8 @@ Then, we grouped them by theme.
 
 Doing this grouping made us realize that there were some ideas that appeared more than others, so we came to the agreement that these were the ones we should work on and develop, and the others can be nice-to-have's or extra features.
 
+[Back to top](https://github.com/ISIS3510-202410-S2-Team22/Backend/wiki/MS2:-Design-Thinking#table-of-contents)
+
 ## Prototype Video
 In this section, we built a prototype of an app based on the problem we selected (Gastronomy Market Problem).
 
@@ -317,3 +323,5 @@ In this section, we built a prototype of an app based on the problem we selected
 ***
 [Figma Prototype](https://www.figma.com/file/iDL2L3f5ZJNcNygtHanP5y/Prototype-MS2?type=design&node-id=1%3A5&mode=design&t=Tq1eWtRbpNvhVkzY-1)
 ***
+
+[Back to top](https://github.com/ISIS3510-202410-S2-Team22/Backend/wiki/MS2:-Design-Thinking#table-of-contents)

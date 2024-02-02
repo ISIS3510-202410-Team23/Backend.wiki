@@ -131,9 +131,7 @@ Situation | What? | How? | Why? | Who?
 
 ## Brainstorming Process
 
-
 For the brainstorming process, we held an online meeting where we shared the insights we gathered from our interviews. Afterwards, we voted on a poll to decide which problem to focus on.
-
 
 <img width="450" alt="brainstorming-poll" src="https://github.com/ISIS3510-202410-S2-Team22/Backend/assets/69609680/4c1f7ed8-3caa-4f3c-8d47-d6de656c9831">
 
@@ -141,12 +139,10 @@ Once we made the decision, we started writing on an online board several ideas o
 
 <img width="700" alt="brainstorming-meeting" src="https://github.com/ISIS3510-202410-S2-Team22/Backend/assets/77981728/9b2176d8-6c85-4b63-b367-6ed374ca14bb">
 
-
 Then, we grouped them by theme.
 
 ![]()
-<img width="700" alt="organized-board" src="https://github.com/ISIS3510-202410-S2-Team22/Backend/assets/69609680/e29a5372-0020-4a2b-bc24-c159d492c7ee">
-
+<img width="700" alt="organized-board" src="https://github.com/ISIS3510-202410-S2-Team22/Backend/assets/69609680/717c720e-4b1d-47e1-a4e2-f7b3fd5262e4">
 
 Doing this grouping made us realize that there were some ideas that appeared more than others, so we came to the agreement that these were the ones we should work on and develop, and the others can be nice-to-have's or extra features.
 

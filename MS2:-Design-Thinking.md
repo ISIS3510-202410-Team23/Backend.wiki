@@ -11,7 +11,7 @@ After reviewing the different problems suggested by the class, we selected these
 4. Green Campus 
 
 ## Interview Structures
-In this section, each student shows the interview template used for each problem. Each template’s title shows the problem and the members assigned to it.
+In this section, the interview template used for each problem are shown. Each template’s title shows the problem and the member assigned to it.
 
 ### University gastronomic offer - Maria Castro y Juan Yepes
 
@@ -211,7 +211,7 @@ The following [summary audio]() is a podcast-like summary in which we explain ho
 | Nicolás Klopstock | [interactive-map-app-B](https://drive.google.com/file/d/1AyWvuDpciEegpmDBWx5HvucTAlCU_N5D/view?usp=drive_link) |
 
 ## Interview Situations
-Each student follows the 4 Situations and *What? How? Why? Who?* process of analysis for the problem individually selected. 
+Each member follows the 4 Situations and *What? How? Why? Who?* process of analysis for the problem individually selected. 
 
 ### Interview 1 - Juan Diego Yepes - University gastronomic offer
 

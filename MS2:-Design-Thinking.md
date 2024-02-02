@@ -1,8 +1,9 @@
-<!--- TODO: Description of the deliverable --->
+In this MicroSprint, we followed the first 4 steps of the Design Thinking process (Empathize, Define, Ideate and Prototype). In each section of this document you can find in order the deliverables and a description of what was developed.
 
 <!--- TODO: TOC --->
 
 ## Selected Problems
+After reviewing the different problems suggested by the class, we selected these four in no particular order.
 
 1. University gastronomic offer
 2. University marketplace / Bartering app
@@ -10,8 +11,8 @@
 4. Green Campus 
 
 ## Interview Structures
+In this section, each student shows the interview template used for each problem. Each template’s title shows the problem and the students assigned to it.
 
-<!--- TODO: Add description --->
 ### University gastronomic offer - Maria Castro y Juan Yepes
 
 **Part 1: Introduction**
@@ -210,8 +211,7 @@ The following [summary audio]() is a podcast-like summary in which we explain ho
 | Nicolás Klopstock | [interactive-map-app-B](https://drive.google.com/file/d/1AyWvuDpciEegpmDBWx5HvucTAlCU_N5D/view?usp=drive_link) |
 
 ## Interview Situations
-
-<!--- TODO: Description on what this is --->
+Each student follows the 4 Situations and *What? How? Why? Who?* process of analysis for the problem individually selected. 
 
 ### Interview 1 - Juan Diego Yepes - University gastronomic offer
 
@@ -266,8 +266,7 @@ Situation | What? | How? | Why? | Who?
 
 
 ## Journey Maps
-
-<!--- TODO: Add description --->
+Once the insights of the interviews were obtained, we discussed which problem could we develop. We selected the Gastronomy Market Problem. Then, for the journey map, we decided to identify two types of users and describe their current journey map. Mariano is a student with little to no time, while Lesley is a vegan who can’t make her own lunch.
 
 ![Mariano Journey Map](https://github.com/ISIS3510-202410-S2-Team22/Backend/assets/77981728/183d2fcb-e970-4004-9337-64e461e2da08)
 
@@ -292,8 +291,8 @@ Then, we grouped them by theme.
 Doing this grouping made us realize that there were some ideas that appeared more than others, so we came to the agreement that these were the ones we should work on and develop, and the others can be nice-to-have's or extra features.
 
 ## Prototype Video
+In this section, we built a prototype of an app based on the problem we selected (Gastronomy Market Problem).
 
-<!--- TODO: Add description --->
 <!--- TODO: I think you can embed videos directly on the wiki --->
 ***
 

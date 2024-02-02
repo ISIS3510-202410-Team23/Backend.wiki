@@ -21,7 +21,7 @@ In this MicroSprint, we followed the first 4 steps of the Design Thinking proces
 6. [Prototype](https://github.com/ISIS3510-202410-S2-Team22/Backend/wiki/MS2:-Design-Thinking#prototype-video)
 
 ## Selected Problems
-After reviewing the different problems suggested by the class, we selected these four in no particular order.
+After reviewing the different problems suggested by the class in the [padlet](https://uniandes.padlet.org/isis35101/problems-202410-5a3vo4a220sv0wm5), we selected these four in no particular order.
 
 1. University gastronomic offer
 2. University marketplace / Bartering app

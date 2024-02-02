@@ -20,7 +20,7 @@ The following [summary audio]() is a podcast-like summary in which we explain ho
 
 ### Individual Interview Audios
 
-| Iterviewer | Audio File |
+| Interviewer | Audio File |
 | --- | --- |
 | Juan Camilo Falla | [green-campus](https://drive.google.com/file/d/1RIAYeGO8Wx6SqqrO7mQ1CgWbReRsc77O/view?usp=drive_link) |
 | Juan Diego Yepes | [gastronomy-A](https://drive.google.com/file/d/1393ZxGEnEs1VoWm7WEuZrMOHiwTBgFIQ/view?usp=drive_link) |
@@ -33,7 +33,16 @@ The following [summary audio]() is a podcast-like summary in which we explain ho
 
 <!--- TODO: Description on what this is --->
 
-### Interview 1 - Juan Yepes - University gastronomic offer
+### Interview 1 - Juan Diego Yepes - University gastronomic offer
+
+Situations | What? | How? | Why? | Who?
+-- | -- | -- | -- | --
+A person is decides to attend their favorite restaurant for lunch on a regular day, because they crave a familiar taste. | Said restaurant appears to be very crowded, with a line of at least 20+ minutes. | Since it’s mid-day, this is peak time for lunch, and this restaurant is very well known so naturally it is full. People are grumpy and hungry. | Young student, has a class to attend to in half an hour and is not very pleased on this situation; but decides to stay rather than try any other unknown restaurant to them.
+A person with a dietary restriction (veganism) did not bring food from home this time and is looking for a place to eat out on campus, so they decide to search online. | They appear to be stressed due to the lack of centralized and updated information on dietary restriction-friendly options, the person explores tools like Google Maps, TripAdvisor, and Instagram pages. | Dietary restriction-friendly restaurants are scarce in Colombia, making it challenging to find places with menus that accommodate specific needs. | Young student, always brings lunch since eating out is very hard. The times that they need to eat out are very stressful and sometimes mean compromising a balanced diet (like excluding protein, repetitive meals, etc)
+A person is trying to do a meal planning for their week. They have budget and time restrictions, but still need to eat out every day | They have two go-to restaurants, to which they will alternate every day of the week. Although this decision offers familiarity and speed, it also means compromising variety and exploring new options. | For the busy student juggling two majors, efficient time management is crucial. The burden of deciding what to eat is amplified by their tight schedule. | Young student, doing two majors and with a very busy schedule.
+A person is very enthusiastic about a new place they found for lunch, and are sharing it with their friends since the place was so great. | The enthusiastic young student recommends a new lunch spot to friends not only for its delicious food but also because it's less crowded and provides speedy service. | The restaurant offers a membership card, giving the person a free meal for every 8th order, contributing to the positive experience and loyalty of the customer. | Young student, has a class to attend to in half an hour and very pleased on this situation; they were glad to have made this choice this time.
+
+
 
 ### Interview 2 - Maria Castro Iregui - University gastronomic offer
 Situation | What? | How? | Why? | Who?

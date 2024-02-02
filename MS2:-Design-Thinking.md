@@ -93,6 +93,7 @@ Situation | What? | How? | Why? | Who?
 
 <!--- TODO: Add description --->
 ![Mariano Journey Map](https://github.com/ISIS3510-202410-S2-Team22/Backend/assets/77981728/183d2fcb-e970-4004-9337-64e461e2da08)
+<br>
 ![Leslie Journey Map](https://github.com/ISIS3510-202410-S2-Team22/Backend/assets/77981728/df69e18c-0f1c-41e6-ba52-c73025e77524)
 
 

@@ -221,6 +221,8 @@ The following [summary audio]() is a podcast-like summary in which we explain ho
 
 ### Individual Interview Audios
 
+The following [folder](https://drive.google.com/drive/folders/1Hb_kGPvP94YeVkvnsMLWe_QWy5aTsdli?usp=sharing) contains all the audios with the upload date. They can also be listened to individually with the links the following table.
+
 | Interviewer | Audio File |
 | --- | --- |
 | Juan Camilo Falla | [green-campus](https://drive.google.com/file/d/1RIAYeGO8Wx6SqqrO7mQ1CgWbReRsc77O/view?usp=drive_link) |

@@ -11,8 +11,8 @@
 
 ## Interview Structures
 
-<!--- TODO: Update to markdown (place the interview questions literally) --->
-### University gastronomic offer - María Castro y Juan Yepes
+<!--- TODO: Add description --->
+### University gastronomic offer - Maria Castro y Juan Yepes
 
 **Part 1: Introduction**
 

@@ -129,8 +129,68 @@ Thank You and Next Steps:
 Permission for Follow-up:
 * Finally, I would like to ask your permission for a follow-up interview if my team and I do decide to work on it. 
 
-### Interactive Map Application
-### Green Campus
+
+### Interactive Map Application - Alejandro Salgado y Nicolas Klopstock
+
+Legal Question: 
+* You have agreed for this interview to be recorded, am I correct?
+
+Welcome and Introduction:
+* Thank you for participating in this interview. Today, we'll be discussing the experiences and challenges of moving around the university campus, especially for newcomers.
+Provide context for the interview:
+* Before we dive into the specifics, could you share a bit about yourself? Your name, occupation, age, and any relevant background information would be great.
+
+Understanding the Experience of Moving Around Campus:
+* How familiar are you with the layout of the campus? Do you feel that newcomers face challenges in navigating the campus?
+* In your experience, what difficulties or frustrations have you encountered or observed when it comes to moving around campus?
+
+Current Pain Points:
+* Can you share some of the main issues you or others face in terms of finding classes, study spots, or a place to have lunch?
+Impact on Their Life:
+* Considering your daily experiences, how does the challenge of moving around campus impact your day?
+Previous Solutions:
+* Have you come across any solutions or strategies that individuals use to navigate the campus more effectively?
+
+Sharing Experiences:
+* Have you discussed these challenges with others? What are their experiences, and do they align with yours?
+Value Assessment:
+* If a solution were to be implemented to help newcomers move around campus through localization and calculated routes, what kind of impact do you think it could have on your daily life and the lives of others facing similar challenges?
+
+Permission for Follow-up:
+* Thank you for sharing your insights. Would it be alright for us to contact you in the future for any follow-up questions or clarifications?
+
+
+### Green Campus - Juan Camilo Falla
+
+Legal Question: 
+* You have agreed for this interview to be recorded, am I correct?
+
+Welcome and Introduction:
+* Provide context for the interview, ensuring the interviewee understands the context and that he/she will be asked regarding the Green Campus in the university.
+Background Information:
+* First of all, please tell us about yourself (name, occupation, age, etc.)
+
+Understanding the Experience of Moving Around Campus:
+* Are you aware of any “green” initiatives that are promoted by the university? In case of a positive answer: How did you become aware for these initiatives?
+* Taking into account your background, how do you feel about these initiatives? Is there anything that causes frustration?
+
+Current Pain Points:
+* What are your main issues regarding sustainability initiatives and events in the University?
+Impact on Their Life:
+* Considering your daily experiences within the university campus, how does the lack of visibility of these initiatives affect you?
+Previous Solutions:
+* How have these initiatives become visible for you?
+* What is the ideal solution for you, and what needs should be met?
+
+Different Perspectives:
+* Have you spoken to others regarding these problems? 
+* Are other people’s experiences similar to yours?
+Value Assessment:
+* What impact could a solution to these problems bring to you?
+
+Permission for Follow-up:
+* I would like to thank you for your participation. In case it is needed may I contact you in order to solve further doubts?
+
 
 ## Interview Summary
 

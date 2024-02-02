@@ -12,7 +12,7 @@
 ## Interview Structures
 
 <!--- TODO: Update to markdown (place the interview questions literally) --->
-### University gastronomic offer
+### University gastronomic offer - María Castro y Juan Yepes
 
 **Part 1: Introduction**
 
@@ -33,7 +33,6 @@ First Question: Can I record this interview? Make sure to ask this twice, once p
 
 **Part 2: Understanding Their Relationship with the problem**
 
-  
 Routine in relation to the problem:
 -   Explore their routine to understand their activities in relation to the problem, how they come across the problem (what needs trigger it). Ask about their work, hobbies, and personal life.
 	-   How familiar are you with the current eateries and coffee shops around the university?
@@ -47,8 +46,6 @@ Routine in relation to the problem:
 	-   Do you have any dietary restrictions? Can you share your experiences with finding diverse food options around the university? What challenges have you personally faced when seeking a variety of dining choices?
     
 
-  
-
 Identifying Current Problem Solutions:
 -   Current Pain Points:
 	-   Ask them to share any current pain points, issues, or problems they face in the context of the project or related areas.
@@ -61,7 +58,6 @@ Identifying Current Problem Solutions:
 		-   What solutions or initiatives have been tried before to promote gastronomic diversification or support the growth of establishments with potential?
 		-   Can you highlight any successful approaches or strategies that have been effective in enhancing food diversity, even if on a small scale?
     
-
 
 Digging Deeper:
 -   Impact on Their Life:
@@ -97,7 +93,7 @@ Understanding Perspectives:
 	-   Ask if they would be open to further discussions or follow-up questions as the project progresses.
 
 
-### University marketplace / Bartering app
+### University marketplace / Bartering app - Laura Restrepo
 
 **Introduction:**
 -   Welcome and Introduction:

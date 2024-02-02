@@ -268,11 +268,12 @@ Situation | What? | How? | Why? | Who?
 ## Journey Maps
 
 <!--- TODO: Add description --->
+
 ![Mariano Journey Map](https://github.com/ISIS3510-202410-S2-Team22/Backend/assets/77981728/183d2fcb-e970-4004-9337-64e461e2da08)
+
 <br>
+
 ![Leslie Journey Map](https://github.com/ISIS3510-202410-S2-Team22/Backend/assets/77981728/df69e18c-0f1c-41e6-ba52-c73025e77524)
-
-
 
 ## Brainstorming Process
 
@@ -286,7 +287,6 @@ Once we made the decision, we started writing on an online board several ideas o
 
 Then, we grouped them by theme.
 
-![]()
 <img width="700" alt="organized-board" src="https://github.com/ISIS3510-202410-S2-Team22/Backend/assets/69609680/717c720e-4b1d-47e1-a4e2-f7b3fd5262e4">
 
 Doing this grouping made us realize that there were some ideas that appeared more than others, so we came to the agreement that these were the ones we should work on and develop, and the others can be nice-to-have's or extra features.
@@ -295,3 +295,6 @@ Doing this grouping made us realize that there were some ideas that appeared mor
 
 <!--- TODO: Add description --->
 <!--- TODO: I think you can embed videos directly on the wiki --->
+***
+
+***

@@ -1,3 +1,7 @@
+<!--- TODO: Description of the deliverable --->
+
+<!--- TODO: TOC --->
+
 ## Selected Problems
 
 1. University gastronomic offer
@@ -37,10 +41,10 @@ The following [summary audio]() is a podcast-like summary in which we explain ho
 
 Situations | What? | How? | Why? | Who?
 -- | -- | -- | -- | --
-A person is decides to attend their favorite restaurant for lunch on a regular day, because they crave a familiar taste. | Said restaurant appears to be very crowded, with a line of at least 20+ minutes. | Since it’s mid-day, this is peak time for lunch, and this restaurant is very well known so naturally it is full. People are grumpy and hungry. | Young student, has a class to attend to in half an hour and is not very pleased on this situation; but decides to stay rather than try any other unknown restaurant to them.
-A person with a dietary restriction (veganism) did not bring food from home this time and is looking for a place to eat out on campus, so they decide to search online. | They appear to be stressed due to the lack of centralized and updated information on dietary restriction-friendly options, the person explores tools like Google Maps, TripAdvisor, and Instagram pages. | Dietary restriction-friendly restaurants are scarce in Colombia, making it challenging to find places with menus that accommodate specific needs. | Young student, always brings lunch since eating out is very hard. The times that they need to eat out are very stressful and sometimes mean compromising a balanced diet (like excluding protein, repetitive meals, etc)
-A person is trying to do a meal planning for their week. They have budget and time restrictions, but still need to eat out every day | They have two go-to restaurants, to which they will alternate every day of the week. Although this decision offers familiarity and speed, it also means compromising variety and exploring new options. | For the busy student juggling two majors, efficient time management is crucial. The burden of deciding what to eat is amplified by their tight schedule. | Young student, doing two majors and with a very busy schedule.
-A person is very enthusiastic about a new place they found for lunch, and are sharing it with their friends since the place was so great. | The enthusiastic young student recommends a new lunch spot to friends not only for its delicious food but also because it's less crowded and provides speedy service. | The restaurant offers a membership card, giving the person a free meal for every 8th order, contributing to the positive experience and loyalty of the customer. | Young student, has a class to attend to in half an hour and very pleased on this situation; they were glad to have made this choice this time.
+1 |A person is decides to attend their favorite restaurant for lunch on a regular day, because they crave a familiar taste. | Said restaurant appears to be very crowded, with a line of at least 20+ minutes. | Since it’s mid-day, this is peak time for lunch, and this restaurant is very well known so naturally it is full. People are grumpy and hungry. | Young student, has a class to attend to in half an hour and is not very pleased on this situation; but decides to stay rather than try any other unknown restaurant to them.
+2 |A person with a dietary restriction (veganism) did not bring food from home this time and is looking for a place to eat out on campus, so they decide to search online. | They appear to be stressed due to the lack of centralized and updated information on dietary restriction-friendly options, the person explores tools like Google Maps, TripAdvisor, and Instagram pages. | Dietary restriction-friendly restaurants are scarce in Colombia, making it challenging to find places with menus that accommodate specific needs. | Young student, always brings lunch since eating out is very hard. The times that they need to eat out are very stressful and sometimes mean compromising a balanced diet (like excluding protein, repetitive meals, etc)
+3 |A person is trying to do a meal planning for their week. They have budget and time restrictions, but still need to eat out every day | They have two go-to restaurants, to which they will alternate every day of the week. Although this decision offers familiarity and speed, it also means compromising variety and exploring new options. | For the busy student juggling two majors, efficient time management is crucial. The burden of deciding what to eat is amplified by their tight schedule. | Young student, doing two majors and with a very busy schedule.
+4 |A person is very enthusiastic about a new place they found for lunch, and are sharing it with their friends since the place was so great. | The enthusiastic young student recommends a new lunch spot to friends not only for its delicious food but also because it's less crowded and provides speedy service. | The restaurant offers a membership card, giving the person a free meal for every 8th order, contributing to the positive experience and loyalty of the customer. | Young student, has a class to attend to in half an hour and very pleased on this situation; they were glad to have made this choice this time.
 
 
 
@@ -88,19 +92,28 @@ Situation | What? | How? | Why? | Who?
 ## Journey Maps
 
 <!--- TODO: Add description --->
+![Mariano Journey Map](https://github.com/ISIS3510-202410-S2-Team22/Backend/assets/77981728/183d2fcb-e970-4004-9337-64e461e2da08)
+![Leslie Journey Map](https://github.com/ISIS3510-202410-S2-Team22/Backend/assets/77981728/df69e18c-0f1c-41e6-ba52-c73025e77524)
+
+
 
 ## Brainstorming Process
+
+
 For the brainstorming process, we held an online meeting where we shared the insights we gathered from our interviews. Afterwards, we voted on a poll to decide which problem to focus on.
 
-<img width="400" alt="Captura de pantalla 2024-02-01 a la(s) 16 18 36" src="https://github.com/ISIS3510-202410-S2-Team22/Backend/assets/69609680/4c1f7ed8-3caa-4f3c-8d47-d6de656c9831">
+
+<img width="400" alt="brainstorming-poll" src="https://github.com/ISIS3510-202410-S2-Team22/Backend/assets/69609680/4c1f7ed8-3caa-4f3c-8d47-d6de656c9831">
 
 Once we made the decision, we started writing on an online board several ideas on how we could solve the problem. 
 
-<!--- TODO: Add disorganized pic --->
+<img width="700" alt="brainstorming-meeting" src="https://github.com/ISIS3510-202410-S2-Team22/Backend/assets/77981728/9b2176d8-6c85-4b63-b367-6ed374ca14bb">
+
 
 Then, we grouped them by theme.
 
-<!--- TODO: Add organized pic --->
+![ordenado!!!](https://github.com/ISIS3510-202410-S2-Team22/Backend/assets/77981728/cf123331-0e7d-4372-a105-bceaaea04fc3)
+
 
 Doing this grouping made us realize that there were some ideas that appeared more than others, so we came to the agreement that these were the ones we should work on and develop, and the others can be nice-to-have's or extra features.
 

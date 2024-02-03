@@ -309,9 +309,11 @@ Once we made the decision, we started writing on an online board several ideas o
 
 <img width="700" alt="brainstorming-meeting" src="https://github.com/ISIS3510-202410-S2-Team22/Backend/assets/77981728/9b2176d8-6c85-4b63-b367-6ed374ca14bb">
 
-Then, we grouped them by theme.
+Then, we grouped them by theme:
 
 <img width="700" alt="organized-board" src="https://github.com/ISIS3510-202410-S2-Team22/Backend/assets/69609680/6e17f11e-fe78-4cd4-a965-63b56b267740">
+
+Note: the title of the board had our old team number.
 
 Doing this grouping made us realize that there were some ideas that appeared more than others, so we came to the agreement that these were the ones we should work on and develop, and the others can be nice-to-have's or extra features.
 

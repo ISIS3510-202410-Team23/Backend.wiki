@@ -1,10 +1,10 @@
 # Team Documentation 
-* [Agreements](https://github.com/ISIS3510-202410-S2-E22/Backend/wiki/Team-Agreemets)
-* [Sprint Backlog](https://github.com/orgs/ISIS3510-202410-S2-Team22/projects/1/views/3)
-* [Project Backlog](https://github.com/orgs/ISIS3510-202410-S2-Team22/projects/1/views/1)
+* [Agreements](https://github.com/ISIS3510-202410-Team23/Backend/wiki/Team-Agreemets)
+* [Sprint Backlog](https://github.com/orgs/ISIS3510-202410-Team23/projects/1/views/3)
+* [Project Backlog](https://github.com/orgs/ISIS3510-202410-Team23/projects/1/views/1)
 
 # Deliverables
 <!--- Comment: Add links to page with sprint deliverables and MS deliverables --->
 | Sprint 1 | Sprint 2 | Sprint 3 | Sprint 4 |
 |------------------------------------------------------------|----------|----------|----------|
-| [MS2](https://github.com/ISIS3510-202410-S2-Team22/Backend/wiki/MS2:-Design-Thinking) |          |          |          |
+| [MS2](https://github.com/ISIS3510-202410-Team23/Backend/wiki/MS2:-Design-Thinking) |          |          |          |

@@ -215,8 +215,8 @@ Permission for Follow-up:
 
 ## Interview Summary
 
-<!--- TODO: Place corresponding link --->
-The following [summary audio]() is a podcast-like summary in which we explain how all of the interviews went and the most interesting insights about each one. The way we distributed the 4 problems is presented on the next section. We decided to do it this way since the instructions are that each problem must have **at least** one dedicated interview.
+
+The following [summary audio](https://drive.google.com/file/d/1SBj5DwlgfhMu3bY7nCA6aW7oy8fbblPy/view?usp=drive_link) is a podcast-like summary in which we explain how all of the interviews went and the most interesting insights about each one. The way we distributed the 4 problems is presented on the next section. We decided to do it this way since the instructions are that each problem must have **at least** one dedicated interview.
 
 ### Individual Interview Audios
 

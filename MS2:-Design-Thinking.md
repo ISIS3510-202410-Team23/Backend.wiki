@@ -324,6 +324,7 @@ In this section, we built a prototype of an app based on the problem we selected
 <!--- TODO: I think you can embed videos directly on the wiki --->
 ***
 [Figma Prototype](https://www.figma.com/file/iDL2L3f5ZJNcNygtHanP5y/Prototype-MS2?type=design&node-id=1%3A5&mode=design&t=Tq1eWtRbpNvhVkzY-1)
+
 [Video Prototype](https://youtu.be/ccI6COep4-8)
 ***
 

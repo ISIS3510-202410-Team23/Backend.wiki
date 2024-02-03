@@ -2,8 +2,8 @@
 In this MicroSprint, we followed the first 4 steps of the Design Thinking process (Empathize, Define, Ideate and Prototype). We still haven't covered the last phase, Test. In each section of this document you can find in order the deliverables and a description of what was developed.
 
 # Table of Contents
-1. [Selected Problems](https://github.com/ISIS3510-202410-Team23/Backend/wiki/MS2:-Design-Thinking#selected-problems)
-2. [Interview Structures](https://github.com/ISIS3510-202410-Team23/Backend/wiki/MS2:-Design-Thinking#interview-structures)
+1. [Selected Problems](#selected-problems)
+2. [Interview Structures](#interview-structures)
 	1. [University Gastronomy Offer](https://github.com/ISIS3510-202410-Team23/Backend/wiki/MS2:-Design-Thinking#university-gastronomic-offer---maria-castro-y-juan-yepes)
 	2. [University Marketplace / Bartering App](https://github.com/ISIS3510-202410-Team23/Backend/wiki/MS2:-Design-Thinking#university-marketplace--bartering-app---laura-restrepo)
 	3. [Interactive Map Application](https://github.com/ISIS3510-202410-Team23/Backend/wiki/MS2:-Design-Thinking#interactive-map-application---alejandro-salgado-y-nicolas-klopstock)

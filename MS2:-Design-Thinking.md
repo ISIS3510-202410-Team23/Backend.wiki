@@ -319,13 +319,12 @@ Doing this grouping made us realize that there were some ideas that appeared mor
 [Back to top](https://github.com/ISIS3510-202410-S2-Team22/Backend/wiki/MS2:-Design-Thinking#table-of-contents)
 
 ## Prototype Video
-In this section, we built a prototype of an app based on the problem we selected (Gastronomy Market Problem).
+In this section, we built a prototype of an app based on the problem we selected (Gastronomy Market Problem). For this, we held an online meeting and used Figma. Finally, we recorded a video explaining the features and navigation. The links to the prototype and the video can be found below:
 
-<!--- TODO: I think you can embed videos directly on the wiki --->
-***
 [Figma Prototype](https://www.figma.com/file/iDL2L3f5ZJNcNygtHanP5y/Prototype-MS2?type=design&node-id=1%3A5&mode=design&t=Tq1eWtRbpNvhVkzY-1)
 
 [Video Prototype](https://youtu.be/ccI6COep4-8)
-***
+
+<img width="700" alt="prototype-meeting" src="https://github.com/ISIS3510-202410-S2-Team22/Backend/assets/69609680/bd9f240d-3139-4fcd-a69e-a87dae1ea054">
 
 [Back to top](https://github.com/ISIS3510-202410-S2-Team22/Backend/wiki/MS2:-Design-Thinking#table-of-contents)

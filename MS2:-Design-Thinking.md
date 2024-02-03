@@ -4,20 +4,20 @@ In this MicroSprint, we followed the first 4 steps of the Design Thinking proces
 # Table of Contents
 1. [Selected Problems](#selected-problems)
 2. [Interview Structures](#interview-structures)
-	1. [University Gastronomy Offer](https://github.com/ISIS3510-202410-Team23/Backend/wiki/MS2:-Design-Thinking#university-gastronomic-offer---maria-castro-y-juan-yepes)
-	2. [University Marketplace / Bartering App](https://github.com/ISIS3510-202410-Team23/Backend/wiki/MS2:-Design-Thinking#university-marketplace--bartering-app---laura-restrepo)
-	3. [Interactive Map Application](https://github.com/ISIS3510-202410-Team23/Backend/wiki/MS2:-Design-Thinking#interactive-map-application---alejandro-salgado-y-nicolas-klopstock)
-	4. [Green Campus](https://github.com/ISIS3510-202410-Team23/Backend/wiki/MS2:-Design-Thinking#green-campus---juan-camilo-falla)
-3. [Interview Summary](https://github.com/ISIS3510-202410-Team23/Backend/wiki/MS2:-Design-Thinking#interview-summary)
-   1. [Interview 1: Juan Diego](https://github.com/ISIS3510-202410-Team23/Backend/wiki/MS2:-Design-Thinking#interview-1---juan-diego-yepes---university-gastronomic-offer)
-   2. [Interview 2: Maria](https://github.com/ISIS3510-202410-Team23/Backend/wiki/MS2:-Design-Thinking#interview-2---maria-castro-iregui---university-gastronomic-offer)
-   3. [Interview 3: Laura](https://github.com/ISIS3510-202410-Team23/Backend/wiki/MS2:-Design-Thinking#interview-3---laura-restrepo---university-marketplace--bartering-app)
-   4. [Interview 4: Alejandro](https://github.com/ISIS3510-202410-Team23/Backend/wiki/MS2:-Design-Thinking#interview-4---alejandro-salgado---interactive-campus-application)
-   5. [Interview 5: Nicolás](https://github.com/ISIS3510-202410-Team23/Backend/wiki/MS2:-Design-Thinking#interview-5---nicol%C3%A1s-klopstock---interactive-campus-application)
-   6. [Interview 6: Juan Camilo](https://github.com/ISIS3510-202410-Team23/Backend/wiki/MS2:-Design-Thinking#interview-6---juan-camilo-falla---green-campus)
-4. [Journey Maps](https://github.com/ISIS3510-202410-Team23/Backend/wiki/MS2:-Design-Thinking#journey-maps)
-5. [Brainstorming Process](https://github.com/ISIS3510-202410-Team23/Backend/wiki/MS2:-Design-Thinking#brainstorming-process)
-6. [Prototype](https://github.com/ISIS3510-202410-Team23/Backend/wiki/MS2:-Design-Thinking#prototype-video)
+	1. [University Gastronomy Offer](#university-gastronomic-offer---maria-castro-y-juan-yepes)
+	2. [University Marketplace / Bartering App](#university-marketplace--bartering-app---laura-restrepo)
+	3. [Interactive Map Application](#interactive-map-application---alejandro-salgado-y-nicolas-klopstock)
+	4. [Green Campus](#green-campus---juan-camilo-falla)
+3. [Interview Summary](#interview-summary)
+   1. [Interview 1: Juan Diego](#interview-1---juan-diego-yepes---university-gastronomic-offer)
+   2. [Interview 2: Maria](#interview-2---maria-castro-iregui---university-gastronomic-offer)
+   3. [Interview 3: Laura](#interview-3---laura-restrepo---university-marketplace--bartering-app)
+   4. [Interview 4: Alejandro](#interview-4---alejandro-salgado---interactive-campus-application)
+   5. [Interview 5: Nicolás](#interview-5---nicol%C3%A1s-klopstock---interactive-campus-application)
+   6. [Interview 6: Juan Camilo](#interview-6---juan-camilo-falla---green-campus)
+4. [Journey Maps](#journey-maps)
+5. [Brainstorming Process](#brainstorming-process)
+6. [Prototype](#prototype-video)
 
 ## Selected Problems
 After reviewing the different problems suggested by the class in the [padlet](https://uniandes.padlet.org/isis35101/problems-202410-5a3vo4a220sv0wm5), we selected these four in no particular order.
@@ -27,7 +27,7 @@ After reviewing the different problems suggested by the class in the [padlet](ht
 3. Campus interactive map application 
 4. Green Campus 
 
-[Back to top](https://github.com/ISIS3510-202410-Team23/Backend/wiki/MS2:-Design-Thinking#table-of-contents)
+[Back to top](#table-of-contents)
 
 ## Interview Structures
 In this section, the interview template used for each problem are shown. Each template’s title shows the problem and the member assigned to it.
@@ -287,7 +287,7 @@ Situation | What? | How? | Why? | Who?
 | 3 | There is a small amount of people that are aware of the sustainability events.                     | The members that are aware of the activities are frustrated because there is a small number of participants.                             | The awareness they have gained comes from being highly involved in one of the initiatives or through speaking to other people in the university.                 | Members of the Universidad de los Andes community that have a passion for sustainable practices  and are actively searching for initiatives.               |
 | 4 | Few members, especially students, are aware of the University’s sustainability reports.                                       | The reports are published on an annual basis in the universities home page, but the document has low visibility. There is frustration due to the lack of visibility.                        | There is no frequent reminder or publications of the sustainability strategies through channels that are more frequently used by the community | Members of the Universidad de los Andes community that have a passion for sustainable practices  and are actively searching for initiatives.    
 
-[Back to top](https://github.com/ISIS3510-202410-S2-Team22/Backend/wiki/MS2:-Design-Thinking#table-of-contents)                                             
+[Back to top](#table-of-contents)                                             
 ## Journey Maps
 Once the insights of the interviews were obtained, we discussed which problem could we develop. We selected the Gastronomy Market Problem. Then, for the journey map, we decided to identify two types of users and describe their current journey map. Mariano is a student with little to no time, while Lesley is a vegan who can’t make their own lunch.
 
@@ -297,7 +297,7 @@ Once the insights of the interviews were obtained, we discussed which problem co
 
 ![Leslie Journey Map](https://github.com/ISIS3510-202410-S2-Team22/Backend/assets/77981728/df69e18c-0f1c-41e6-ba52-c73025e77524)
 
-[Back to top](https://github.com/ISIS3510-202410-S2-Team22/Backend/wiki/MS2:-Design-Thinking#table-of-contents)
+[Back to top](#table-of-contents)
 
 ## Brainstorming Process
 
@@ -315,7 +315,7 @@ Then, we grouped them by theme.
 
 Doing this grouping made us realize that there were some ideas that appeared more than others, so we came to the agreement that these were the ones we should work on and develop, and the others can be nice-to-have's or extra features.
 
-[Back to top](https://github.com/ISIS3510-202410-S2-Team22/Backend/wiki/MS2:-Design-Thinking#table-of-contents)
+[Back to top](#table-of-contents)
 
 ## Prototype Video
 In this section, we built a prototype of an app based on the problem we selected (Gastronomy Market Problem). For this, we held an online meeting and used Figma. Finally, we recorded a video explaining the features and navigation. The links to the prototype and the video can be found below:
@@ -326,4 +326,4 @@ In this section, we built a prototype of an app based on the problem we selected
 
 <img width="700" alt="prototype-meeting" src="https://github.com/ISIS3510-202410-S2-Team22/Backend/assets/69609680/bd9f240d-3139-4fcd-a69e-a87dae1ea054">
 
-[Back to top](https://github.com/ISIS3510-202410-S2-Team22/Backend/wiki/MS2:-Design-Thinking#table-of-contents)
+[Back to top](#table-of-contents)

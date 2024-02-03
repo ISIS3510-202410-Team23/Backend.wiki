@@ -2,22 +2,22 @@
 In this MicroSprint, we followed the first 4 steps of the Design Thinking process (Empathize, Define, Ideate and Prototype). We still haven't covered the last phase, Test. In each section of this document you can find in order the deliverables and a description of what was developed.
 
 # Table of Contents
-1. [Selected Problems](https://github.com/ISIS3510-202410-S2-Team22/Backend/wiki/MS2:-Design-Thinking#selected-problems)
-2. [Interview Structures](https://github.com/ISIS3510-202410-S2-Team22/Backend/wiki/MS2:-Design-Thinking#interview-structures)
-	1. [University Gastronomy Offer](https://github.com/ISIS3510-202410-S2-Team22/Backend/wiki/MS2:-Design-Thinking#university-gastronomic-offer---maria-castro-y-juan-yepes)
-	2. [University Marketplace / Bartering App](https://github.com/ISIS3510-202410-S2-Team22/Backend/wiki/MS2:-Design-Thinking#university-marketplace--bartering-app---laura-restrepo)
-	3. [Interactive Map Application](https://github.com/ISIS3510-202410-S2-Team22/Backend/wiki/MS2:-Design-Thinking#interactive-map-application---alejandro-salgado-y-nicolas-klopstock)
-	4. [Green Campus](https://github.com/ISIS3510-202410-S2-Team22/Backend/wiki/MS2:-Design-Thinking#green-campus---juan-camilo-falla)
-3. [Interview Summary](https://github.com/ISIS3510-202410-S2-Team22/Backend/wiki/MS2:-Design-Thinking#interview-summary)
-   1. [Interview 1: Juan Diego](https://github.com/ISIS3510-202410-S2-Team22/Backend/wiki/MS2:-Design-Thinking#interview-1---juan-diego-yepes---university-gastronomic-offer)
-   2. [Interview 2: Maria](https://github.com/ISIS3510-202410-S2-Team22/Backend/wiki/MS2:-Design-Thinking#interview-2---maria-castro-iregui---university-gastronomic-offer)
-   3. [Interview 3: Laura](https://github.com/ISIS3510-202410-S2-Team22/Backend/wiki/MS2:-Design-Thinking#interview-3---laura-restrepo---university-marketplace--bartering-app)
-   4. [Interview 4: Alejandro](https://github.com/ISIS3510-202410-S2-Team22/Backend/wiki/MS2:-Design-Thinking#interview-4---alejandro-salgado---interactive-campus-application)
-   5. [Interview 5: Nicolás](https://github.com/ISIS3510-202410-S2-Team22/Backend/wiki/MS2:-Design-Thinking#interview-5---nicol%C3%A1s-klopstock---interactive-campus-application)
-   6. [Interview 6: Juan Camilo](https://github.com/ISIS3510-202410-S2-Team22/Backend/wiki/MS2:-Design-Thinking#interview-6---juan-camilo-falla---green-campus)
-4. [Journey Maps](https://github.com/ISIS3510-202410-S2-Team22/Backend/wiki/MS2:-Design-Thinking#journey-maps)
-5. [Brainstorming Process](https://github.com/ISIS3510-202410-S2-Team22/Backend/wiki/MS2:-Design-Thinking#brainstorming-process)
-6. [Prototype](https://github.com/ISIS3510-202410-S2-Team22/Backend/wiki/MS2:-Design-Thinking#prototype-video)
+1. [Selected Problems](https://github.com/ISIS3510-202410-Team23/Backend/wiki/MS2:-Design-Thinking#selected-problems)
+2. [Interview Structures](https://github.com/ISIS3510-202410-Team23/Backend/wiki/MS2:-Design-Thinking#interview-structures)
+	1. [University Gastronomy Offer](https://github.com/ISIS3510-202410-Team23/Backend/wiki/MS2:-Design-Thinking#university-gastronomic-offer---maria-castro-y-juan-yepes)
+	2. [University Marketplace / Bartering App](https://github.com/ISIS3510-202410-Team23/Backend/wiki/MS2:-Design-Thinking#university-marketplace--bartering-app---laura-restrepo)
+	3. [Interactive Map Application](https://github.com/ISIS3510-202410-Team23/Backend/wiki/MS2:-Design-Thinking#interactive-map-application---alejandro-salgado-y-nicolas-klopstock)
+	4. [Green Campus](https://github.com/ISIS3510-202410-Team23/Backend/wiki/MS2:-Design-Thinking#green-campus---juan-camilo-falla)
+3. [Interview Summary](https://github.com/ISIS3510-202410-Team23/Backend/wiki/MS2:-Design-Thinking#interview-summary)
+   1. [Interview 1: Juan Diego](https://github.com/ISIS3510-202410-Team23/Backend/wiki/MS2:-Design-Thinking#interview-1---juan-diego-yepes---university-gastronomic-offer)
+   2. [Interview 2: Maria](https://github.com/ISIS3510-202410-Team23/Backend/wiki/MS2:-Design-Thinking#interview-2---maria-castro-iregui---university-gastronomic-offer)
+   3. [Interview 3: Laura](https://github.com/ISIS3510-202410-Team23/Backend/wiki/MS2:-Design-Thinking#interview-3---laura-restrepo---university-marketplace--bartering-app)
+   4. [Interview 4: Alejandro](https://github.com/ISIS3510-202410-Team23/Backend/wiki/MS2:-Design-Thinking#interview-4---alejandro-salgado---interactive-campus-application)
+   5. [Interview 5: Nicolás](https://github.com/ISIS3510-202410-Team23/Backend/wiki/MS2:-Design-Thinking#interview-5---nicol%C3%A1s-klopstock---interactive-campus-application)
+   6. [Interview 6: Juan Camilo](https://github.com/ISIS3510-202410-Team23/Backend/wiki/MS2:-Design-Thinking#interview-6---juan-camilo-falla---green-campus)
+4. [Journey Maps](https://github.com/ISIS3510-202410-Team23/Backend/wiki/MS2:-Design-Thinking#journey-maps)
+5. [Brainstorming Process](https://github.com/ISIS3510-202410-Team23/Backend/wiki/MS2:-Design-Thinking#brainstorming-process)
+6. [Prototype](https://github.com/ISIS3510-202410-Team23/Backend/wiki/MS2:-Design-Thinking#prototype-video)
 
 ## Selected Problems
 After reviewing the different problems suggested by the class in the [padlet](https://uniandes.padlet.org/isis35101/problems-202410-5a3vo4a220sv0wm5), we selected these four in no particular order.
@@ -27,7 +27,7 @@ After reviewing the different problems suggested by the class in the [padlet](ht
 3. Campus interactive map application 
 4. Green Campus 
 
-[Back to top](https://github.com/ISIS3510-202410-S2-Team22/Backend/wiki/MS2:-Design-Thinking#table-of-contents)
+[Back to top](https://github.com/ISIS3510-202410-Team23/Backend/wiki/MS2:-Design-Thinking#table-of-contents)
 
 ## Interview Structures
 In this section, the interview template used for each problem are shown. Each template’s title shows the problem and the member assigned to it.
@@ -231,7 +231,7 @@ The following [folder](https://drive.google.com/drive/folders/1Hb_kGPvP94YeVkvns
 | Alejandro Salgado | [interactive-map-app-A](https://drive.google.com/file/d/1qzQtyzVx5W2wtoFcGrFEnRFZjo9dehKp/view?usp=drive_link) |
 | Nicolás Klopstock | [interactive-map-app-B](https://drive.google.com/file/d/1AyWvuDpciEegpmDBWx5HvucTAlCU_N5D/view?usp=drive_link) |
 
-[Back to top](https://github.com/ISIS3510-202410-S2-Team22/Backend/wiki/MS2:-Design-Thinking#table-of-contents)
+[Back to top](#table-of-contents)
 
 ## Interview Situations
 Each member follows the 4 Situations and *What? How? Why? Who?* process of analysis for the problem individually selected. 

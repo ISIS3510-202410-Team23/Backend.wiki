@@ -1,7 +1,6 @@
 # Introduction
 In this MicroSprint, we followed the first 4 steps of the Design Thinking process (Empathize, Define, Ideate and Prototype). We still haven't covered the last phase, Test. In each section of this document you can find in order the deliverables and a description of what was developed.
 
-<!--- TODO: TOC --->
 # Table of Contents
 1. [Selected Problems](https://github.com/ISIS3510-202410-S2-Team22/Backend/wiki/MS2:-Design-Thinking#selected-problems)
 2. [Interview Structures](https://github.com/ISIS3510-202410-S2-Team22/Backend/wiki/MS2:-Design-Thinking#interview-structures)
@@ -221,7 +220,7 @@ The following [summary audio]() is a podcast-like summary in which we explain ho
 
 ### Individual Interview Audios
 
-The following [folder](https://drive.google.com/drive/folders/1Hb_kGPvP94YeVkvnsMLWe_QWy5aTsdli?usp=sharing) contains all the audios with the upload date. They can also be listened to individually with the links the following table.
+The following [folder](https://drive.google.com/drive/folders/1Hb_kGPvP94YeVkvnsMLWe_QWy5aTsdli?usp=sharing) contains all the audios and the summary with their modification date. They can also be listened to individually with the links the following table.
 
 | Interviewer | Audio File |
 | --- | --- |

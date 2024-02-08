@@ -7,4 +7,4 @@
 <!--- Comment: Add links to page with sprint deliverables and MS deliverables --->
 | Sprint 1 | Sprint 2 | Sprint 3 | Sprint 4 |
 |------------------------------------------------------------|----------|----------|----------|
-| [MS2](MS2:-Design-Thinking) |          |          |          |
+| [MS2](#MS2:-Design-Thinking) | [MS3](#MS3:-Design-Thinking) |          |          |

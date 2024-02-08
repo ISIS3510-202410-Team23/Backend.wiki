@@ -35,9 +35,8 @@
 ## Personas
 
 ### Persona 1
-![image](https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/cfe95c84-d663-4b00-8350-3fedd517d26f)
 
-
+<img height="700" alt="leslie-persona" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/cfe95c84-d663-4b00-8350-3fedd517d26f">
 
 ### Persona 2
 

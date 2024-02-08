@@ -23,14 +23,19 @@
 ## Empathy Maps
 
 ### Empathy Map 1
+<img height="600" alt="dayana-empathy-map" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/1bf40d53-3f56-4a4b-b52e-9f77af898e4d">
 
 ### Empathy Map 2
+<img height="600" alt="roberta-empathy-map" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/65db3d79-18ab-449f-aa50-40f3012c1add">
 
 ### Empathy Map 3
+<img height="600" alt="leslie-empathy-map" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/a57213e0-b79b-48e9-ba1e-2b989a9f6341">
 
 ### Empathy Map 4
+<img height="600" alt="mariano-empathy-map" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/e1815c87-9912-44e9-8d33-5082c81767d4">
 
 ### Empathy Map 5
+<img height="600" alt="juan-alberto-empathy-map" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/27e3e96f-cd28-43f1-b876-8be0c74fc645">
 
 ## Personas
 

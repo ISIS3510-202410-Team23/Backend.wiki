@@ -39,6 +39,8 @@
 <img height="700" alt="leslie-persona" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/cfe95c84-d663-4b00-8350-3fedd517d26f">
 
 ### Persona 2
+<img height="700" alt="mariano-persona" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/4f6b1e4b-7df6-4e6e-a15f-d1276f755150">
+
 
 ### Persona 3
 

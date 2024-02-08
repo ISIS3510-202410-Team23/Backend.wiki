@@ -18,7 +18,11 @@
 
 ## Brainstorming Process
 
+[Back to top](#table-of-contents)
+
 ## Decision Process
+
+[Back to top](#table-of-contents)
 
 ## Empathy Maps
 
@@ -55,3 +59,5 @@
 [Back to top](#table-of-contents)
 
 ## Solution Description
+
+[Back to top](#table-of-contents)

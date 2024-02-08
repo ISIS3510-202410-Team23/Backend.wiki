@@ -37,6 +37,8 @@
 ### Empathy Map 5
 <img height="600" alt="juan-alberto-empathy-map" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/27e3e96f-cd28-43f1-b876-8be0c74fc645">
 
+[Back to top](#table-of-contents)
+
 ## Personas
 
 ### Persona 1
@@ -49,5 +51,7 @@
 
 ### Persona 3
 <img height="700" alt="juan-alberto-persona" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/f7282c22-0612-4d49-b88e-214e87b1d708">
+
+[Back to top](#table-of-contents)
 
 ## Solution Description

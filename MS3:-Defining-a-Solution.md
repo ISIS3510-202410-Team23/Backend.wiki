@@ -1,5 +1,7 @@
 # Introduction
 
+<!--- TODO: Introduction paragraph -->
+
 # Table of Contents
 1. [Brainstorming Process](#brainstorming-process)
 2. [Decision Process](#decision-process)
@@ -17,14 +19,19 @@
 
 
 ## Brainstorming Process
+<!--- TODO: Description -->
+<!--- TODO: Content -->
 
 [Back to top](#table-of-contents)
 
 ## Decision Process
+<!--- TODO: Description -->
+<!--- TODO: Content -->
 
 [Back to top](#table-of-contents)
 
 ## Empathy Maps
+<!--- TODO: Description -->
 
 ### Empathy Map 1
 <img height="600" alt="dayana-empathy-map" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/1bf40d53-3f56-4a4b-b52e-9f77af898e4d">
@@ -44,6 +51,7 @@
 [Back to top](#table-of-contents)
 
 ## Personas
+<!--- TODO: Description -->
 
 ### Persona 1
 
@@ -59,5 +67,7 @@
 [Back to top](#table-of-contents)
 
 ## Solution Description
+<!--- TODO: Description -->
+<!--- TODO: Content -->
 
 [Back to top](#table-of-contents)

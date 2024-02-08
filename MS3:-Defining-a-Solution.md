@@ -43,5 +43,6 @@
 
 
 ### Persona 3
+<img height="700" alt="juan-alberto-persona" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/f7282c22-0612-4d49-b88e-214e87b1d708">
 
 ## Solution Description

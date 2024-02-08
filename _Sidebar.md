@@ -1,6 +1,6 @@
 #### Spring 1
-* [MS2](MS2:-Design-Thinking)
-* [MS3](MS3:-Design-Thinking)
+* [MS2: Design Thinking](https://github.com/ISIS3510-202410-Team23/Backend/wiki/MS2:-Design-Thinking)
+* [MS3: Defining a Solution](https://github.com/ISIS3510-202410-Team23/Backend/wiki/MS3:-Defining-a-Solution)
 -----------
 #### Spring 2
 

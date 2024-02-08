@@ -33,7 +33,7 @@
 <img height="600" alt="roberta-empathy-map" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/65db3d79-18ab-449f-aa50-40f3012c1add">
 
 ### Empathy Map 3
-<img height="600" alt="leslie-empathy-map" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/a57213e0-b79b-48e9-ba1e-2b989a9f6341">
+<img height="600" alt="leslie-empathy-map" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/854975f8-f358-47d8-aaa3-7fbd525c297a">
 
 ### Empathy Map 4
 <img height="600" alt="mariano-empathy-map" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/e1815c87-9912-44e9-8d33-5082c81767d4">

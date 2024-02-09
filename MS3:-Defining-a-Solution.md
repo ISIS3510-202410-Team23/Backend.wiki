@@ -33,20 +33,18 @@ Later on, during our second week of classes, we took on some of the problems pro
 
 After a lengthy discussion, we took a vote to decide what problem to focus on for the rest of the Sprint, as seen below.
 
-![poll](https://github.com/ISIS3510-202410-Team23/Backend/assets/77981728/2cc22e8d-6a3a-49c9-99c3-2900683b4c0c)
+<img width="450" alt="poll" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/77981728/2cc22e8d-6a3a-49c9-99c3-2900683b4c0c">
 
 We further continued to explore this problem through the Design Thinking tool of Journey Maps, to gather more insights and paint points of the selected problem. With all this knowledge at hand we held another brainstorm session where any idea about the problem, pain points and solutions was welcomed, as detailed in the image below. 
 
 <img width="700" alt="brainstorming-meeting" src="https://github.com/ISIS3510-202410-S2-Team22/Backend/assets/77981728/9b2176d8-6c85-4b63-b367-6ed374ca14bb">
 
-![diverge](https://github.com/ISIS3510-202410-Team23/Backend/assets/77981728/d6cbfceb-cf8d-44d3-bc11-f2383f181a61)
+<img width="700" alt="diverge-process" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/77981728/d6cbfceb-cf8d-44d3-bc11-f2383f181a61">
 
 
 We had lots of similar ideas, so we decided to group them based on similarity. These core ideas were the ones we used to develop our initial prototype. This process began with a bare-bones mockup, where we tested and discussed different ways to satisfy the pain points through features. One of the advantages of this approach was that it made it easy to validate internally if what we were designing made sense before committing to a higher fidelity prototype.
 
-
-![sketch](https://github.com/ISIS3510-202410-Team23/Backend/assets/77981728/65bed5a7-6244-49be-8203-28b1a73b1842)
-
+<img width="700" alt="sketch" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/7b8619ca-ec66-4bc4-95e4-8caf73d4fa74">
 
 
 [Back to top](#table-of-contents)
@@ -54,12 +52,11 @@ We had lots of similar ideas, so we decided to group them based on similarity. T
 ## Decision Process
 We used the diverge and converge strategies to select one idea. Our earlier brainstorming process allowed us to diverge into several ideas for things that would solve the problem. We now had to decide which of these ideas to select. For this, we used the Four Categories method of the convergence strategy. As a team, we looked at each idea, discussed its usability and usefulness and selected whether it was a ‘rational’, ‘darling’, ‘likely-to-delight’ or ‘longshot’ idea. Below, we include a diagram that shows the final convergence of ideas:
 
-![converge](https://github.com/ISIS3510-202410-Team23/Backend/assets/77981728/059067d7-7dc7-4735-85ad-48c10f3abeff)
+<img width="700" alt="coverge-process" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/77981728/059067d7-7dc7-4735-85ad-48c10f3abeff">
 
 Based on the convergence, we came to the conclusion that the general idea revolved around creating a community through restaurant reviews and using the information given by said community to satisfy their needs and pain points. These core ideas were based on those categorized as ‘rational’ choice and ‘most likely to delight’.
 
 Still, some of the ‘longshot’ ideas were clear pain points for our users, but due to their complexity could not be taken on directly. We then discussed ways we could solvent them through different means. For example, keeping an up to date menu would require lots of (manual) information gathering, but if in every review we asked students what they had eaten we could build an ad hoc menu that could still provide insights into the type of food served by restaurants. Another of these ideas, real-time wait and occupancy monitoring would require us to track students’ location constantly, leading to privacy concerns and high computation costs, so it was discarded.
-
 
 
 [Back to top](#table-of-contents)

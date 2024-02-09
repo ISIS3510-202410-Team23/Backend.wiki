@@ -39,7 +39,7 @@ We further continued to explore this problem through the Design Thinking tool of
 
 <img width="700" alt="brainstorming-meeting" src="https://github.com/ISIS3510-202410-S2-Team22/Backend/assets/77981728/9b2176d8-6c85-4b63-b367-6ed374ca14bb">
 
-<img width="700" alt="diverge-process" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/77981728/d6cbfceb-cf8d-44d3-bc11-f2383f181a61">
+<img width="700" alt="diverge-process" src="https://github.com/ISIS3510-202410-S2-Team22/Backend/assets/69609680/6e17f11e-fe78-4cd4-a965-63b56b267740">
 
 
 We had lots of similar ideas, so we decided to group them based on similarity. These core ideas were the ones we used to develop our initial prototype. This process began with a bare-bones mockup, where we tested and discussed different ways to satisfy the pain points through features. One of the advantages of this approach was that it made it easy to validate internally if what we were designing made sense before committing to a higher fidelity prototype.

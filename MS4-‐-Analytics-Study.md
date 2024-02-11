@@ -1,7 +1,7 @@
 # Introduction
 This microsprint revolves around a concise presentation of the identified problem and our innovative solution. We introduce key artifacts, including Personas, PAS framework, Context Canvas, Business Questions, and a VD Map. These elements guide our development, ensuring a user-centric and strategically informed approach.
 
-#Table of Contents
+# Table of Contents
 1. [Selected Problem](#selected-problem)
 2. [Selected Solution](#selected-solution)
 3. [Personas](#personas)
@@ -9,7 +9,7 @@ This microsprint revolves around a concise presentation of the identified proble
 	2. [Perspective User Personas](#perspective-user-persona)
 4. [Problems-Alternative-Solutions](#problems-alternative-solutions)
 5. [Business Questions](#business-questions)
-	1. [Type 1](#Type-1:-App's-Telemetry)
+	1. [Type 1](#type-1-apps-telemetry)
 	2. [Type 2](#Type-2:-Direct-User-Experience-Improvement)
 	3. [Type 3](#Type-3:-New-or-deprecated/updated-features)
 	4. [Type 4](#Type-4:-Benefits-from-data)

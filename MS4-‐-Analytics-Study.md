@@ -11,9 +11,9 @@ This microsprint revolves around a concise presentation of the identified proble
 5. [Business Questions](#business-questions)
 	1. [Type 1](#type-1-apps-telemetry)
 	2. [Type 2](#type-2-direct-user-experience-improvement)
-	3. [Type 3](#type-3-new-or-deprecated-updated-features)
+	3. [Type 3](#type-3-new-or-deprecatedupdated-features)
 	4. [Type 4](#type-4-Benefits-from-data)
-	5. [Type *](#type-combination-of-two-or-more-types)
+	5. [Type *](#type--combination-of-two-or-more-types)
 6. [Visualization Data Map](#Visualization-Data-Map)
 
 

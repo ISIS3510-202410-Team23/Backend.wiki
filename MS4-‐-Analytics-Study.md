@@ -10,10 +10,10 @@ This microsprint revolves around a concise presentation of the identified proble
 4. [Problems-Alternative-Solutions](#problems-alternative-solutions)
 5. [Business Questions](#business-questions)
 	1. [Type 1](#type-1-apps-telemetry)
-	2. [Type 2](#Type-2:-Direct-User-Experience-Improvement)
-	3. [Type 3](#Type-3:-New-or-deprecated/updated-features)
-	4. [Type 4](#Type-4:-Benefits-from-data)
-	5. [Type *](#Type-*:-Combination-of-Two-or-More-Types)
+	2. [Type 2](#type-2-direct-user-experience-improvement)
+	3. [Type 3](#type-3-new-or-deprecated-updated-features)
+	4. [Type 4](#type-4-Benefits-from-data)
+	5. [Type *](#type-combination-of-two-or-more-types)
 6. [Visualization Data Map](#Visualization-Data-Map)
 
 

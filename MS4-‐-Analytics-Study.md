@@ -23,7 +23,7 @@ Around the university campus, despite numerous lunch options, the lack of a cent
 
 [Back to top](#table-of-contents)
 
-## Selected Soluction
+## Selected Solution
 Introducing a community-driven mobile application that empowers students to share their meal experiences, enabling others to make informed choices. Users categorize their meals, rate restaurants based on essential factors (waiting time, price, cleanliness, food quality), and optionally provide comments or images. The app's browse feature allows students to quickly access crucial information about a restaurant, including price, distance, and food categories. Ratings and reviews detail the customer experience, fostering a sense of community-driven recommendations. Authenticity is upheld by excluding restaurant owners' influence, ensuring unbiased and reliable reviews.
 
 [Back to top](#table-of-contents)

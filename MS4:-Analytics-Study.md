@@ -26,6 +26,8 @@ Around the university campus, despite numerous lunch options, the lack of a cent
 ## Selected Solution
 Introducing a community-driven mobile application that empowers students to share their meal experiences, enabling others to make informed choices. Users can rate restaurants based on essential factors (waiting time, price, cleanliness, food quality) and by categorizing the meal they had, optionally providing comments or images. The app's browse feature allows for quick access to information about a restaurant, including price, distance, and food categories. Ratings and reviews detail the customer experience, fostering a sense of community-driven recommendations. Authenticity is upheld by excluding restaurant owners' influence, ensuring unbiased and reliable reviews.
 
+An in-depth description of the solution can be found [here](https://github.com/ISIS3510-202410-Team23/Backend/wiki/MS3:-Defining-a-Solution#solution-description).
+
 [Back to top](#table-of-contents)
 
 ## Personas

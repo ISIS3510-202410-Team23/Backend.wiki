@@ -36,14 +36,7 @@ Last week, we crafted Perspective User Personas to model distinct user groups, u
 
 ### Perspective User Personas
 
-### Persona 1
-<img height="700" alt="leslie-persona" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/cfe95c84-d663-4b00-8350-3fedd517d26f">
-
-### Persona 2
-<img height="700" alt="mariano-persona" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/4f6b1e4b-7df6-4e6e-a15f-d1276f755150">
-
-### Persona 3
-<img height="700" alt="juan-alberto-persona" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/f7282c22-0612-4d49-b88e-214e87b1d708">
+The other prospective user personas can be found [here](https://github.com/ISIS3510-202410-Team23/Backend/wiki/MS3:-Defining-a-Solution#personas).
 
 
 [Back to top](#table-of-contents)

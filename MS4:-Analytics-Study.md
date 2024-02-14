@@ -35,7 +35,7 @@ Last week, we crafted Perspective User Personas to model distinct user groups, u
 
 ### Analytics Persona
 
-<img height="600" alt="amanda-empathy-map" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/77981728/534a056e-1566-4a7a-9014-4fff397c4af9">
+<img height="600" alt="amanda-empathy-map" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/b6c57c52-c839-4ace-aaf7-b7962e17ca4a">
 
 ### Perspective User Personas
 

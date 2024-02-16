@@ -72,7 +72,7 @@ The Context Canvas unveils a panoramic view of the landscape surrounding our cam
 
 <img width="850" alt="context-canvas" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/438d37b8-858d-413d-aab1-cb174058ccbc">
 
-[Back to top](#tabl-of-contents)
+[Back to top](#table-of-contents)
 
 ## Business Questions
 Business questions are queries that organizations and development teams formulate while navigating the ever-changing markets and aiming to produce valuable products or services. These inquiries cover various aspects. When creating an application, comparable considerations emerge in the pursuit of market success. The conclusions drawn from this analytical process subsequently enable us to tackle and resolve these questions, directing strategic initiatives and taking data-driven decisions.

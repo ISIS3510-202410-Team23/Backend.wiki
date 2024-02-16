@@ -70,7 +70,7 @@ Problem | Alternatives | Solutions
 ## Context Canvas
 The Context Canvas unveils a panoramic view of the landscape surrounding our campus culinary community app. 
 
-<img width="900" alt="context-canvas" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/438d37b8-858d-413d-aab1-cb174058ccbc">
+<img width="850" alt="context-canvas" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/438d37b8-858d-413d-aab1-cb174058ccbc">
 
 [Back to top](#tabl-of-contents)
 

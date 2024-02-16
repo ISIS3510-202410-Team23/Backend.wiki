@@ -8,7 +8,7 @@ This microsprint revolves around a concise presentation of the identified proble
 	1. [Analytics Persona](#analytics-persona)
 	2. [Perspective User Personas](#perspective-user-persona)
 4. [Problems-Alternative-Solutions](#problems-alternative-solutions)
-5. [Context-Canvas](#context-canvas)
+5. [Context Canvas](#context-canvas)
 6. [Business Questions](#business-questions)
 	1. [Type 1](#type-1-apps-telemetry)
 	2. [Type 2](#type-2-direct-user-experience-improvement)
@@ -70,14 +70,7 @@ Problem | Alternatives | Solutions
 ## Context Canvas
 The Context Canvas unveils a panoramic view of the landscape surrounding our campus culinary community app. 
 
-[Back to top](#table-of-contents)
-
-## Context Canvas
-
-<!-- TODO: description -->
-
 <img width="750" alt="context-canvas" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/438d37b8-858d-413d-aab1-cb174058ccbc">
-
 
 [Back to top](#tabl-of-contents)
 

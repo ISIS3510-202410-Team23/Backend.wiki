@@ -37,6 +37,7 @@ Last week, we crafted Perspective User Personas to model distinct user groups, u
 In this case, we showcase Amanda, an entrepeneur whose new business proposition (a restaurant near campus) could benefit from knowing information in our app.
 
 <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/b6c57c52-c839-4ace-aaf7-b7962e17ca4a"> <img height="700" alt="amanda-empathy-map" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/b6c57c52-c839-4ace-aaf7-b7962e17ca4a"> </a>
+<br>
 Note: if you click on the image you can view a larger version of it.
 
 ### Perspective User Personas
@@ -70,6 +71,7 @@ Problem | Alternatives | Solutions
 The Context Canvas unveils a panoramic view of the landscape surrounding our campus culinary community app. 
 
 <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/438d37b8-858d-413d-aab1-cb174058ccbc"> <img width="850" alt="context-canvas" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/438d37b8-858d-413d-aab1-cb174058ccbc"> </a>
+<br>
 Note: if you click on the image you can view a larger version of it.
 
 [Back to top](#table-of-contents)
@@ -108,6 +110,7 @@ Business questions are queries that organizations and development teams formulat
 The VD map allows us to visually represent the relationship between data sources, the processing and aggregation of that raw data into useful information, the types of visualizations that information can be used to generate, and how those visualizations answer our different types of business questions. It helps ensure all components of the analytics system are connected and no important data or processing steps are missing.
 
 <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/071dddd9-3911-4afd-b990-14d3a5834ee8"> <img width="900" alt="vd-map" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/071dddd9-3911-4afd-b990-14d3a5834ee8"> </a>
+<br>
 Note: if you click on the image you can view a larger version of it.
 
 

@@ -107,4 +107,6 @@ Business questions are queries that organizations and development teams formulat
 ## Visualization Data Map
 The VD map allows us to visually represent the relationship between data sources, the processing and aggregation of that raw data into useful information, the types of visualizations that information can be used to generate, and how those visualizations answer our different types of business questions. It helps ensure all components of the analytics system are connected and no important data or processing steps are missing.
 
+<a href=""> <img width="900" alt="vd-map" src=""> </a>
+
 [Back to top](#table-of-contents)

@@ -17,7 +17,7 @@ This microsprint revolves around a concise presentation of the identified proble
 	5. [Type *](#type--combination-of-two-or-more-types)
 7. [Visualization Data Map](#Visualization-Data-Map)
 
-Note: if you click on images you can view a larger version of them.
+Note: if you click on an image you can view a larger version of it.
 
 ## Selected Problem
 Around the university campus, despite numerous lunch options, the lack of a centralized platform slows down the discovery of diverse culinary experiences. The absence of a comprehensive resource makes it challenging for people to explore new places, limits gastronomic variety, and impedes the growth of potentially great establishments. Current methods of promotion, reliant on word of mouth, advertisements, or strategic locations, hinder the community from fully exploring the rich tapestry of available restaurant options.

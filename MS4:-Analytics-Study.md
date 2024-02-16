@@ -98,7 +98,7 @@ Business questions are queries that organizations and development teams formulat
 * What kind of food are the most reviewed restaurants offering?
 
 ### Type *: Combination of Two or More Types
-* How many reviews have pictures in them? Are those pictures related to the food or review? (Type 3/4)
+* How many reviews have pictures in them? (Type 3/4)
 * What are the highest reviewed restaurants? (Type 2/4)
 
 [Back to top](#table-of-contents)

@@ -24,18 +24,20 @@ Around the university campus, despite numerous lunch options, the lack of a cent
 [Back to top](#table-of-contents)
 
 ## Selected Solution
-Introducing a community-driven mobile application that empowers students to share their meal experiences, enabling others to make informed choices. Users can rate restaurants based on essential factors (waiting time, price, cleanliness, food quality) and by categorizing the meal they had, optionally providing comments or images. The app's browse feature allows for quick access to information about a restaurant, including price, distance, and food categories. Ratings and reviews detail the customer experience, fostering a sense of community-driven recommendations. Authenticity is upheld by excluding restaurant owners' influence, ensuring unbiased and reliable reviews.
+Introducing FoodBook: a community-driven mobile application that empowers students to share their meal experiences, enabling them to make informed choices. Users can rate restaurants based on essential factors (waiting time, price, cleanliness, food quality) and by categorizing the meal they had, optionally providing comments or images. The app's browse feature allows for quick access to information about a restaurant, including price, distance, and food categories. Ratings and reviews detail the customer experience, fostering a sense of community-driven recommendations. Authenticity is upheld by excluding restaurant owners' influence, ensuring unbiased and reliable reviews.
 
 An in-depth description of the solution can be found [here](https://github.com/ISIS3510-202410-Team23/Backend/wiki/MS3:-Defining-a-Solution#solution-description).
 
 [Back to top](#table-of-contents)
 
 ## Personas
-Last week, we crafted Perspective User Personas to model distinct user groups, understanding their needs and motivations. This week, we introduced an Analytics Persona to our set, enhancing our comprehension of technical aspects.
+Last week, we crafted Perspective User Personas to model distinct user groups, understanding their needs and motivations. This week, we introduced an Analytics Persona to our set, enhancing our comprehension of technical aspects. The analytics persona is a profile that is interested in business information that can be extracted from the use of our application. 
 
 ### Analytics Persona
 
 <img height="700" alt="amanda-empathy-map" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/b6c57c52-c839-4ace-aaf7-b7962e17ca4a">
+
+In this case, we showcase Amanda, an entrepeneur whose new business proposition (a restaurant near campus) could benefit from knowing information in our app.
 
 ### Perspective User Personas
 
@@ -44,18 +46,18 @@ The other prospective user personas can be found [here](https://github.com/ISIS3
 
 [Back to top](#table-of-contents)
 
-## Problems-Alternative-Solutions
-The PAS diagram serves as a dynamic tool to dissect challenges, explore diverse alternatives, and pinpoint effective solutions for 12 different scenarios.
+## Problems-Alternative-Solutions (PAS)
+The PAS diagram serves as a dynamic tool to dissect challenges, explore diverse alternatives, and pinpoint effective solutions for 12 different scenarios. It is also useful for defining the unique value proposition of our idea.
 
 [Back to top](#table-of-contents)
 
 ## Context Canvas
-The Context Canvas unveils a panoramic view of the landscape surrounding our campus culinary community app.
+The Context Canvas unveils a panoramic view of the landscape surrounding our campus culinary community app. 
 
 [Back to top](#table-of-contents)
 
 ## Business Questions
-Bussiness Questions are a great way of understanding posible concerns to provide the best service possible. In this section we discuss the different questions established as a group.
+Business questions are queries that organizations and development teams formulate while navigating the ever-changing markets and aiming to produce valuable products or services. These inquiries cover various aspects. When creating an application, comparable considerations emerge in the pursuit of market success. The conclusions drawn from this analytical process subsequently enable us to tackle and resolve these questions, directing strategic initiatives and taking data-driven decisions.
 
 ### Type 1: App's Telemetry
 
@@ -76,6 +78,6 @@ Bussiness Questions are a great way of understanding posible concerns to provide
 
 
 ## Visualization Data Map
-In this concise map, we explore the key elements and relationships within our data ecosystem given the business questions developed before
+The VD map allows us to visually represent the relationship between data sources, the processing and aggregation of that raw data into useful information, the types of visualizations that information can be used to generate, and how those visualizations answer our different types of business questions. It helps ensure all components of the analytics system are connected and no important data or processing steps are missing.
 
 [Back to top](#table-of-contents)

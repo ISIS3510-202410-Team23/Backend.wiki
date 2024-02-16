@@ -36,7 +36,7 @@ Last week, we crafted Perspective User Personas to model distinct user groups, u
 
 ### Analytics Persona
 
-<img height="700" alt="amanda-empathy-map" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/b6c57c52-c839-4ace-aaf7-b7962e17ca4a">
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/b6c57c52-c839-4ace-aaf7-b7962e17ca4a"> <img height="700" alt="amanda-empathy-map" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/b6c57c52-c839-4ace-aaf7-b7962e17ca4a"> </a>
 
 In this case, we showcase Amanda, an entrepeneur whose new business proposition (a restaurant near campus) could benefit from knowing information in our app.
 
@@ -70,7 +70,7 @@ Problem | Alternatives | Solutions
 ## Context Canvas
 The Context Canvas unveils a panoramic view of the landscape surrounding our campus culinary community app. 
 
-<img width="850" alt="context-canvas" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/438d37b8-858d-413d-aab1-cb174058ccbc">
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/438d37b8-858d-413d-aab1-cb174058ccbc"> <img width="850" alt="context-canvas" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/438d37b8-858d-413d-aab1-cb174058ccbc"> </a>
 
 [Back to top](#table-of-contents)
 

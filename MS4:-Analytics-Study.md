@@ -78,19 +78,28 @@ The Context Canvas unveils a panoramic view of the landscape surrounding our cam
 Business questions are queries that organizations and development teams formulate while navigating the ever-changing markets and aiming to produce valuable products or services. These inquiries cover various aspects. When creating an application, comparable considerations emerge in the pursuit of market success. The conclusions drawn from this analytical process subsequently enable us to tackle and resolve these questions, directing strategic initiatives and taking data-driven decisions.
 
 ### Type 1: App's Telemetry
-
+* What features are causing the application to crash? (Regards features that might not be working)
+* What is the average loading time per device? 
 
 ### Type 2: Direct User Experience Improvement
-
+* How often does a user begin a review and leave it unfinished, i.e they close the app or return to home before submitting? (Regards how satisfied users are with the reviewing experience) 
+* How long (in seconds) does a user spend browsing different restaurants before tapping to see the detail?
+* How many clicks/taps does it take for the user to leave a review?
+* What filter does a user usually add when browsing? (Regarding categorical preferences users)
 
 ### Type 3: New or deprecated/updated features
-
+* How many people have saved restaurants with the bookmarking feature?
+* How often (in a monthly period) has the user left a review for a food option?
+* Which core functionalities are being used less than 4 times per week? (Core refers to browsing, viewing details of reviews and leaving a review)
+* What section of the review is not being filled? (Regards rating, categorizing food, leaving a comment and adding an image)
 
 ### Type 4: Benefits from data
-
+* What area has the highest concentration of reviewed restaurants?
+* What kind of food are the most reviewed restaurants offering?
 
 ### Type *: Combination of Two or More Types
-
+* How many reviews have pictures in them? Are those pictures related to the food or review? (Type 3/4)
+* What are the highest reviewed restaurants? (Type 2/4)
 
 [Back to top](#table-of-contents)
 

@@ -170,9 +170,131 @@ Business questions are queries that organizations and development teams formulat
 
 ## Functional scenarios
 
+For the Functional Scenarios, Camilo said we can use the structured presented in the book for the Top Features of the Context Canvas. We include them below for the reviewer’s ease:
+
+Template 1: (need), (expected outcome). (*interaction)*
+
+Template 2: (precondition), (need), (expected outcome). (*interaction)*
+
+1. I want to see a list of all available spots around campus, so I can get an idea of options for lunch. (Scrolling on the screen)
+2. Given that I am a vegetarian, I want to filter restaurants so that I only see those offering vegetarian options. (Clicking on the screen)
+3. As a student with a tight schedule, I want to see the distance between me and a restaurant, so I can estimate how long it will take me to get there. (Scrolling on the screen)
+4. As a low-budget student, I want to sort spots by average price so that I can identify options within my budget. (Clicking on the screen)
+5. As a student with limited break time, I want to sort restaurants by their waiting time estimates, so I can grab food quickly between classes. (Clicking on the screen)
+6. I want to browse the reviews others have left of a spot so I can decide on a lunch spot that fits my expectations. (Scrolling on the screen)
+7. As a food enthusiast, I want to write a detailed review of my experience at a restaurant so that I can help others make informed choices. (Typing on the keyboard)
+8. As a new student on campus, I want to see the exact location of a restaurant so that I can identify a place near me. (Clicking on the screen)
+9. As a student athlete, I want to see what kind of food (categories) a spot offers so I can choose a balanced meal. (Scrolling on the screen)
+10. As a student, I want to rate restaurants based on relevant categories like cleanliness, quality, waiting time, etc. so that I can provide valuable feedback to other potential customers. (Clicking on the screen)
+11. I want to share the images I took of the food I bought, so others can gather an idea about the options and their quality. (Using the camera)
+12. I want to bookmark the spots that fit my needs so that I can easily find them later on. (Clicking on the screen)
+
+
 [Back to top](#table-of-contents)
 
 ## Quality scenarios
+
+
+|Scenario| 1|
+| --- | --- |
+| Scenario Name | Limited Offline Functionality |
+| Quality Attributes | Eventual Connectivity |
+| App Status | The user opens the app on their device. |
+| Changes in the context | The device is not connected to the internet. |
+| System reaction | The app uses caching mechanisms to store essential data locally, allowing users to access their bookmarked restaurants and cached information even without an internet connection |
+
+|Scenario| 2|
+| --- | --- |
+| Scenario Name | Loss of internet connection |
+| Quality Attributes | Eventual connectivity, availability |
+| App Status | The app is fetching spots data from the remote server |
+| Changes in the context | The device loses internet connection. |
+| System reaction | The app notifies the user that connection to the server was lost, but that data will be detached as soon as connection is resumed |
+
+| Scenario | 3 |
+| --- | --- |
+| Scenario Name | Application rotated |
+| Quality Attributes | Responsiveness, Usability |
+| App Status | The user is completing a task within the application (browsing spots, writing a review, etc.) |
+| Changes in the context | The user rotates their device 90º to landscape mode. |
+| System reaction | The application will not respond to this change (ie. rotate the screen) because it can only be used in portrait mode. |
+
+| Scenario | 4 |
+| --- | --- |
+| Scenario Name | High server traffic |
+| Quality Attributes | Performance, availability |
+| App Status | The mobile app is fetching data from the backend. |
+| Changes in the context | There is heavy traffic and the server is experiencing high response times. |
+| System reaction | The app shows a loading indicator to the users and retries to fetch the data a set amount of times. If in the end there is a failure, a notification is sent to the user asking to wait while traffic is reduced. |
+
+
+| Scenario | 5 |
+| --- | --- |
+| Scenario Name | Poor Image Loading Performance |
+| Quality Attributes | Performance, Usability |
+| App Status | User tries to view images uploaded by other users in restaurant reviews. |
+| Changes in the context | The app experiences slow image loading times or fails to load images altogether. |
+| System reaction | The app optimizes image loading processes by compressing images, implementing lazy loading techniques. |
+
+| Scenario | 6 |
+| --- | --- |
+| Scenario Name | Unfinished Review |
+| Quality Attributes | Resilience, Eventual Connectivity |
+| App Status | The user is filling out a review for a restaurant. |
+| Changes in the context | Internet connection is lost before the submission of the review is made. |
+| System reaction | The application stores the review in the local storage, when connection is resumed it sends the request to the backend for its creation. |
+
+
+| Scenario | 7 |
+| --- | --- |
+| Scenario Name | Crash in the application |
+| Quality Attributes | Usability |
+| App Status | The application is running and opened on the device |
+| Changes in the context | A bug or error occurs, causing the application to crash. |
+| System reaction | The application collects crash data and sends it to the backend service. Additionally, it notifies the user that an error has occurred. |
+
+| Scenario | 8 |
+| --- | --- |
+| Scenario Name | Application Language |
+| Quality Attributes | Internationalization |
+| App Status | The app has been downloaded in a new device |
+| Changes in the context | The user only speaks Spanish. |
+| System reaction | The application offers an option to change the language of the application between English and Spanish. |
+
+| Scenario | 9|
+| --- | --- |
+| Scenario Name | Multi Platform functionality |
+| Quality Attributes | Consistency |
+| App Status | Normal status |
+| Changes in the context | There are different OS in which the app is running (Android and IOS) |
+| System reaction | The application provides the same functionality to both Android and IOS devices while being also visually similar |
+
+| Scenario | 10|
+| --- | --- |
+| Scenario Name | Critical battery charge |
+| Quality Attributes | Efficiency, UX |
+| App Status | The mobile app is running and the battery level is below 20% |
+| Changes in the context | The device is put in a low power mode to extend the battery duration |
+| System reaction | The application eliminates the animations that occur within views and reduces the amount of background tasks that are being executed |
+
+
+
+| Scenario | 11|
+| --- | --- |
+| Scenario Name | Location Services Unavailble |
+| Quality Attributes | Reliability, UX |
+| App Status | User is scrolling for restaurants |
+| Changes in the context | Access to location services is not allowed, there is no GPS signal or the service is temporarily unavailable |
+| System reaction | The system notifies the user of the unavailability of this service and is able to provide everything but the distance estimation between users and spot location, which is shown with an indicator as unavailable. <img width="200" alt="Screenshot 2024-02-22 at 3 42 38 PM" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/61592394/8131eff1-afeb-4f09-ad03-92e7512a0362">|
+
+
+| Scenario | 12 |
+| --- | --- |
+| Scenario Name | Authentication Services Unavailable |
+| Quality Attributes | Availability |
+| App Status | User is logging in or creating an account |
+| Changes in the context | Either the access or the authentication service itself is temporarily unavailable |
+| System reaction | The system notifies the user of the unavailability of this service, the probable cause and when it is expected to return. |
 
 [Back to top](#table-of-contents)
 

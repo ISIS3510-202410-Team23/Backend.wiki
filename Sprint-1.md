@@ -1,9 +1,34 @@
 # Introduction
 
-
 # Table of Contents
+1. [Selected Problem](#selected-problem)
+2. [Proposed Solution](#proposed-solution)
+3. [Revenue Model](#revenue-model)
+4. [Value Proposition](#value-proposition)
+5. [Problems-Alternative-Solutions](#problems-alternative-solutions)
+6. [Context Canvas](#context-canvas)
+7. [Personas](#personas)
+	1. [Perspective User Personas](#perspective-user-persona)
+	2. [Analytics Persona](#analytics-persona)
+8. [Empathy Maps](#empathy-maps)
+   1. [Empathy Map 1](#empathy-map-1)
+   2. [Empathy Map 2](#empathy-map-2)
+   3. [Empathy Map 3](#empathy-map-3)
+   4. [Empathy Map 4](#empathy-map-4)
+   5. [Empathy Map 5](#empathy-map-5)
+9. [Business Questions](#business-questions)
+10. [Visualization Data Map](#Visualization-Data-Map)
+11. [Functional Scenarios](#functional-scenarios)
+12. [Quality Scenarios](#quality-scenarios)
+13. [Ethics Video](#ethics-video)
 
-## Selected Problem (pending MS4 feedback)
+
+
+## Selected Problem
+
+Around the university campus, despite numerous lunch options, the lack of a centralized platform slows down the discovery of diverse culinary experiences. The absence of a comprehensive resource makes it challenging for people to explore new places, limits gastronomic variety, and impedes the growth of potentially great establishments. Current methods of promotion, reliant on word of mouth, advertisements, or strategic locations, hinder the community from fully exploring the rich tapestry of available restaurant options.
+
+[Back to top](#table-of-contents)
 
 ## Proposed Solution
 
@@ -17,19 +42,52 @@ Through our interviews and empathizing process, we saw that people stressed the 
 
 Finally, as an add-on from the Friday, February 9th class, we discussed some potential smart features, like a recommendation system based on previous reviews the user has given, and automated categorization of the restaurants according to the most common food types that are placed in the reviews (i.e., fast food, vegetarian, italian). Additionally, we thought about context aware features, like a notification system for leaving reviews which prompts the user to leave a review after leaving the place or restaurant they were just at.
 
+[Back to top](#table-of-contents)
+
+
 ## Revenue Model
 
-Our revenue model will initially based only on donations made by students. **[Explain how we will collect said donations].**
+Our revenue model will initially based only on donations made by students. We will collect these donations through GitHub's Sponsorship program.
 
 As we gather review data from our users, we can license and sell this data to restaurants/providers in the area (so they can gather feedback about their services) and to people looking to enter the market (to provide insights about the need and expectations of potential customers)
+
+[Back to top](#table-of-contents)
+
 
 ## Value Proposition
 Our application empowers students to effortlessly share and discover new dining spots around campus through authentic reviews. Browsing allows students to swiftly access details like price, distance, and food categories, tailored to their preference. We simplify your rating experience by categorizing your meal and providing key insights on waiting time, price, cleanliness, and food quality.
 
+[Back to top](#table-of-contents)
 
-## PAS (pending feedback MS4)
 
-## Context Canvas (pending feedback MS4)
+
+## Problems-Alternative-Solutions (PAS)
+The PAS diagram serves as a dynamic tool to dissect challenges, explore diverse alternatives, and pinpoint effective solutions for 12 different scenarios. It is also useful for defining the unique value proposition of our idea.
+
+Problem | Alternatives | Solutions
+-- | -- | --
+“I haven’t eaten well lately, I would love to eat something healthy and plentiful. I don’t know many places around the university that satisfy these requirements.” | “I can check on the RestaurAndes instagram page to find restaurants and read comments made on the  posts hoping to find different opinions, but that requires I spend time on social media.'' | “An app that displays a catalog of restaurants near campus that is divided by food categories.”
+“I ate at a restaurant last week and had food poisoning because of a lack of hygiene in the restaurant.” | “I could bring my homemade lunch but the semester is consuming a lot of my time and energy.” | “An app that displays a catalog of restaurants near campus that is divided by food categories.”
+“The place I usually buy a full lunch at for a decent price and good quality recently closed.” | “I can check an Instagram profile created by university students to review restaurants, but it only offers their single opinion and I would like to have broader and more diverse perspectives.” | “A centralized platform where all sorts of students can upload their opinions about different restaurants around campus.”
+“She transferred to the university and doesn't know where to eat because she can’t have things with gluten.” | “She can cook specialized meals at home, but it’s very time consuming and as expensive as buying lunch.” | “An app that can categorize food places based on their ability to feed people with special dietary needs.”
+“I just had a surgery a few days ago and I cannot eat certain types of food, and it’s tedious to check out each restaurant’s menu.” | “I can make food on my own, but it is hard because 1) my schedule doesn’t provide me with enough time to do it and 2) my surgery does not allow me to move around a lot. ” | “A centralized app that provides information on a restaurant’s general offer where users can check the sorts of meals prepared at each place.”
+“I’m a foreign student and I can’t find my bearings just yet, so finding where restaurants are located is hard for me.” | “Use Google Maps, although it is saturated with other information that is irrelevant or overwhelming to me.” | “An app that uses an API that can measure distances and help users with directions.”
+“I’m a simple person, I just want to eat a decent meal everyday. No diet, no special food, just good food. I have one restriction, I don’t want to pay a lot of money for it. I’ve looked around campus, but can’t seem to find a place with decent food at a good price.” | I can ask my friends or in internet forums about “cheap” restaurants around campus.” | “One unified tool where each restaurant has specific labels (for example, “good prices, good food”) and I (or any student) can check for their specific restrictions.”
+“I don’t like carrying cash on me. I usually pay with a card or Daviplata. Lately, I’ve found myself obligated to carry cash because every other restaurant only receives it (or Nequi, which I don’t have).” | “Get comfortable carrying cash.” | “One unified tool where each restaurant has specific labels (for example, “cash only”) and I (or any student) can check for their specific restrictions.”
+“I had a bad experience with my food in a restaurant on campus, as it came out cold. I want to let people know of this occurrence”. | “I can tell my friends, and then they can tell their friends, and so on. This will take a long time and I want people to take into account that the food quality has been poor for me.” | “An app that has a rating for quality of food for restaurants on campus, also include a review system for me to learn of other student experiences”
+“I need to plan my day and that includes how much time it will take for me to lunch.” | “I can risk trying places that look empty or that the line is moving quickly.” | “A tool that lets me know in average how much waiting time students do while waiting for their lunch at a restaurant.”
+“My schedule is always very tight and the time I have daily for having lunch is very limited, therefore I always end up having the same unhealthy fast meals.” | “I can have lunch in a different place always, but this can mean I am either not meeting my deadlines or not being satisfied with the place.” | “An app that has a recommendation system based on my likes and needs, in which I can browse fast and healthy options.”
+“I trust word of mouth blindly for eating at new places, which means I never try new food places on my own.” | “I can check reviews on Google Maps, but those reviews are not balanced and can lead to misinformation since food places can always alter their public image either by paying Google to remove the bad reviews or programming bots for leaving good (and generic) reviews.” | “A democratized application in which people are the ones leaving reviews and are encouraged to do so, so that reviews can reflect reality with high fidelity.”
+
+[Back to top](#table-of-contents)
+
+## Context Canvas
+The Context Canvas unveils a panoramic view of the landscape surrounding our campus culinary community app. 
+
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/438d37b8-858d-413d-aab1-cb174058ccbc"> <img width="850" alt="context-canvas" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/438d37b8-858d-413d-aab1-cb174058ccbc"> </a>
+<br>
+Note: if you click on the image you can view a larger version of it.
+[Back to top](#table-of-contents)
 
 ## Personas
 
@@ -47,7 +105,15 @@ A _Persona_ is a great method to model a set of potential users in one diagram. 
 ### Persona 3
 <img height="700" alt="juan-alberto-persona" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/f7282c22-0612-4d49-b88e-214e87b1d708">
 
-### Analytics persona (pending feedback MS4)
+### Analytics persona
+In this case, we showcase Amanda, an entrepeneur whose new business proposition (a restaurant near campus) could benefit from knowing information in our app.
+
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/b6c57c52-c839-4ace-aaf7-b7962e17ca4a"> <img height="700" alt="amanda-empathy-map" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/b6c57c52-c839-4ace-aaf7-b7962e17ca4a"> </a>
+<br>
+Note: if you click on the image you can view a larger version of it.
+
+[Back to top](#table-of-contents)
+
 
 ## Empathy Maps
 
@@ -70,12 +136,45 @@ To understand some of our potential users (what they see, feel, do and think), w
 
 [Back to top](#table-of-contents)
 
-## Business questions (pending feedback MS4)
+## Business questions
+Business questions are queries that organizations and development teams formulate while navigating the ever-changing markets and aiming to produce valuable products or services. These inquiries cover various aspects. When creating an application, comparable considerations emerge in the pursuit of market success. The conclusions drawn from this analytical process subsequently enable us to tackle and resolve these questions, directing strategic initiatives and taking data-driven decisions.
 
-## VD Map (pending feedback MS4)
+### Type 1: App's telemetry
+* What features are causing the application to crash? (Regards features that might not be working)
+* What is the average loading time per device? 
+
+### Type 2: Direct user experience improvement
+* How often does a user begin a review and leave it unfinished, i.e they close the app or return to home before submitting? (Regards how satisfied users are with the reviewing experience) 
+* How long (in seconds) does a user spend browsing different restaurants before tapping to see the detail?
+* **How many clicks/taps does it take for the user to leave a review?** [REVIEW BASED ON FEEDBACK]
+* What filter does a user usually add when browsing? (Regarding categorical preferences users)
+
+### Type 3: New or deprecated/updated features
+* How many people have saved restaurants with the bookmarking feature?
+* How often (in a monthly period) has the user left a review for a food option?
+* Which core functionalities are being used less than 4 times per week? (Core refers to browsing, viewing details of reviews and leaving a review)
+* What section of the review is not being filled? (Regards rating, categorizing food, leaving a comment and adding an image)
+
+### Type 4: Benefits from data
+* What area has the highest concentration of reviewed restaurants?
+* What kind of food are the most reviewed restaurants offering?
+
+### Type *: Combination of two or more types
+* How many reviews have pictures in them? (Type 3/4)
+* What are the highest reviewed restaurants? (Type 2/4)
+
+[Back to top](#table-of-contents)
+## Visualization Data Map
+
+[Back to top](#table-of-contents)
 
 ## Functional scenarios
 
+[Back to top](#table-of-contents)
+
 ## Quality scenarios
 
+[Back to top](#table-of-contents)
+
 ## Ethics Video
+[Back to top](#table-of-contents)

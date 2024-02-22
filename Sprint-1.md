@@ -98,20 +98,25 @@ A _Persona_ is a great method to model a set of potential users in one diagram. 
 ### Persona 1
 
 <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/cfe95c84-d663-4b00-8350-3fedd517d26f"> <img height="700" alt="leslie-persona" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/cfe95c84-d663-4b00-8350-3fedd517d26f"> </a>
+<br>
+Note: if you click on the image you can view a larger version of it.
 
 ### Persona 2
 <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/4f6b1e4b-7df6-4e6e-a15f-d1276f755150"> <img height="700" alt="mariano-persona" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/4f6b1e4b-7df6-4e6e-a15f-d1276f755150"> </a>
+<br>
+Note: if you click on the image you can view a larger version of it.
 
 ### Persona 3
 <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/f7282c22-0612-4d49-b88e-214e87b1d708"> <img height="700" alt="juan-alberto-persona" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/f7282c22-0612-4d49-b88e-214e87b1d708">
+<br>
+Note: if you click on the image you can view a larger version of it.
 
 ### Analytics persona
 In this case, we showcase Amanda, an entrepeneur whose new business proposition (a restaurant near campus) could benefit from knowing information in our app.
 
 <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/b6c57c52-c839-4ace-aaf7-b7962e17ca4a"> <img height="700" alt="amanda-empathy-map" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/b6c57c52-c839-4ace-aaf7-b7962e17ca4a"> </a>
 <br>
-
-Note: if you click on the imagse you can view a larger version of them.
+Note: if you click on the image you can view a larger version of it.
 
 [Back to top](#table-of-contents)
 
@@ -122,20 +127,28 @@ To understand some of our potential users (what they see, feel, do and think), w
 
 ### Empathy Map 1
 <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/1bf40d53-3f56-4a4b-b52e-9f77af898e4d"> <img height="600" alt="dayana-empathy-map" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/1bf40d53-3f56-4a4b-b52e-9f77af898e4d"> </a>
+<br>
+Note: if you click on the image you can view a larger version of it.
 
 ### Empathy Map 2
 <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/65db3d79-18ab-449f-aa50-40f3012c1add"> <img height="600" alt="roberta-empathy-map" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/65db3d79-18ab-449f-aa50-40f3012c1add"> </a>
+<br>
+Note: if you click on the image you can view a larger version of it.
 
 ### Empathy Map 3
 <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/854975f8-f358-47d8-aaa3-7fbd525c297a"> <img height="600" alt="leslie-empathy-map" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/854975f8-f358-47d8-aaa3-7fbd525c297a"> </a>
+<br>
+Note: if you click on the image you can view a larger version of it.
 
 ### Empathy Map 4
 <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/e1815c87-9912-44e9-8d33-5082c81767d4"> <img height="600" alt="mariano-empathy-map" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/e1815c87-9912-44e9-8d33-5082c81767d4"> </a>
+<br>
+Note: if you click on the image you can view a larger version of it.
 
 ### Empathy Map 5
 <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/27e3e96f-cd28-43f1-b876-8be0c74fc645"> <img height="600" alt="juan-alberto-empathy-map" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/27e3e96f-cd28-43f1-b876-8be0c74fc645"> </a>
-
-Note: if you click on the images you can view a larger version of them.
+<br>
+Note: if you click on the image you can view a larger version of it.
 
 [Back to top](#table-of-contents)
 

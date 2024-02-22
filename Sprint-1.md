@@ -42,6 +42,7 @@ When a student is deciding where to eat, they can find a browse page where they 
 Through our interviews and empathizing process, we saw that people stressed the importance of word of mouth and hoped to have a community-based system to emulate this. This is why we chose to leave out the restaurant owners themselves to avoid their influence on the information displayed (i.e., self-promotion, discounts, etc.)
 
 Finally, as an add-on from the Friday, February 9th class, we discussed some potential smart features, like a recommendation system based on previous reviews the user has given, and automated categorization of the restaurants according to the most common food types that are placed in the reviews (i.e., fast food, vegetarian, italian). Additionally, we thought about context aware features, like a notification system for leaving reviews which prompts the user to leave a review after leaving the place or restaurant they were just at.
+
 [Back to top](#table-of-contents)
 
 
@@ -88,6 +89,7 @@ The Context Canvas unveils a panoramic view of the landscape surrounding our cam
 <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/438d37b8-858d-413d-aab1-cb174058ccbc"> <img width="850" alt="context-canvas" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/438d37b8-858d-413d-aab1-cb174058ccbc"> </a>
 <br>
 Note: if you click on the image you can view a larger version of it.
+
 [Back to top](#table-of-contents)
 
 ## Personas

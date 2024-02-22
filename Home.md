@@ -2,6 +2,7 @@
 * [Agreements](https://github.com/ISIS3510-202410-Team23/Backend/wiki/Team-Agreemets)
 * [Sprint Backlog](https://github.com/orgs/ISIS3510-202410-Team23/projects/1/views/3)
 * [Project Backlog](https://github.com/orgs/ISIS3510-202410-Team23/projects/1/views/1)
+* [Git Worflow]
 
 # Deliverables
 <!--- Comment: Add links to page with sprint deliverables and MS deliverables --->

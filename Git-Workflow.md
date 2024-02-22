@@ -46,13 +46,20 @@ This document outlines the Git workflow to be followed by Team 23 of ISIS3510 20
 ## Pull Request Process
 
 1. Create a new branch for your changes and push it to the repository. You can do this directly from the issue, see [documentation](https://docs.github.com/en/issues/tracking-your-work-with-issues/creating-a-branch-for-an-issue).
-2. Open a pull request (PR) from your branch to `develop`.
+2. Open a pull request (PR) from your branch to `develop`. Your PR should include a short description of changes and show screenshots of the changes.
 3. Assign at least one reviewer.
 4. The reviewer will ensure code quality, test coverage, and adherence to coding standards.
-5. Once the PR is approved, squash and merge it into `develop`.
+5. Once the PR is approved, merge it into `develop`.
 
 ![image](https://github.com/ISIS3510-202410-Team23/Backend/assets/77981728/e8cfc5de-4243-4488-a0ef-70ffeb475446)
 
+## Releases
+When all features have been completed and are on develop a release branch will be created to prepare the production release into main. 
+1. Create a new branch following the release convention.
+2. Merge all changes from `develop`
+3. Thoroughly test **all** features on devices of different dimensions, fix any bugs found and make sure the application can be deployed on a physical device.
+4. **Squash** and merge all changes onto `main`. Try to keep this branch's history as linear and clear as possible.
+5. Create and tag the release on GitHub.
 
 ## Versioning
 

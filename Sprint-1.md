@@ -47,9 +47,10 @@ Finally, as an add-on from the Friday, February 9th class, we discussed some pot
 
 ## Revenue Model
 
-Our revenue model will initially based only on donations made by students. We will collect these donations through GitHub's Sponsorship program.
+Our revenue model will initially be based only on donations made by other students and supporters of the project, also known as crowdfunding. Crowdfunding involves securing financial support for the project by gathering funds from a broad audience, often through online platforms. This approach is a type of crowdsourcing and falls under the category of alternative finance. We will collect these donations through GitHub's Sponsorship program, because it is the most straightforward method at the moment.
 
-As we gather review data from our users, we can license and sell this data to restaurants/providers in the area (so they can gather feedback about their services) and to people looking to enter the market (to provide insights about the need and expectations of potential customers)
+Another possible income could come from gathering data from our users. We can license and sell this data to restaurants/providers in the area (so they can gather feedback about their services) and to people looking to enter the market (to provide insights about the needs and expectations of potential customers). This data will be completely anonymous and will be based on the reviews the users provide, not about them or their preferences.
+
 
 [Back to top](#table-of-contents)
 
@@ -327,5 +328,7 @@ In this section we describe 12 quality scenarios. These scenarios are crafted to
 [Back to top](#table-of-contents)
 
 ## Ethics Video
+
+You can watch our ethics video [here](https://youtu.be/qruU2KotaTA).
 
 [Back to top](#table-of-contents)

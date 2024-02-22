@@ -97,20 +97,21 @@ A _Persona_ is a great method to model a set of potential users in one diagram. 
 
 ### Persona 1
 
-<img height="700" alt="leslie-persona" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/cfe95c84-d663-4b00-8350-3fedd517d26f">
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/cfe95c84-d663-4b00-8350-3fedd517d26f"> <img height="700" alt="leslie-persona" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/cfe95c84-d663-4b00-8350-3fedd517d26f"> </a>
 
 ### Persona 2
-<img height="700" alt="mariano-persona" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/4f6b1e4b-7df6-4e6e-a15f-d1276f755150">
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/4f6b1e4b-7df6-4e6e-a15f-d1276f755150"> <img height="700" alt="mariano-persona" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/4f6b1e4b-7df6-4e6e-a15f-d1276f755150"> </a>
 
 ### Persona 3
-<img height="700" alt="juan-alberto-persona" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/f7282c22-0612-4d49-b88e-214e87b1d708">
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/f7282c22-0612-4d49-b88e-214e87b1d708"> <img height="700" alt="juan-alberto-persona" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/f7282c22-0612-4d49-b88e-214e87b1d708">
 
 ### Analytics persona
 In this case, we showcase Amanda, an entrepeneur whose new business proposition (a restaurant near campus) could benefit from knowing information in our app.
 
 <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/b6c57c52-c839-4ace-aaf7-b7962e17ca4a"> <img height="700" alt="amanda-empathy-map" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/b6c57c52-c839-4ace-aaf7-b7962e17ca4a"> </a>
 <br>
-Note: if you click on the image you can view a larger version of it.
+
+Note: if you click on the imagse you can view a larger version of them.
 
 [Back to top](#table-of-contents)
 
@@ -120,19 +121,21 @@ Note: if you click on the image you can view a larger version of it.
 To understand some of our potential users (what they see, feel, do and think), we did five empathy maps. 
 
 ### Empathy Map 1
-<img height="600" alt="dayana-empathy-map" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/1bf40d53-3f56-4a4b-b52e-9f77af898e4d">
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/1bf40d53-3f56-4a4b-b52e-9f77af898e4d"> <img height="600" alt="dayana-empathy-map" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/1bf40d53-3f56-4a4b-b52e-9f77af898e4d"> </a>
 
 ### Empathy Map 2
-<img height="600" alt="roberta-empathy-map" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/65db3d79-18ab-449f-aa50-40f3012c1add">
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/65db3d79-18ab-449f-aa50-40f3012c1add"> <img height="600" alt="roberta-empathy-map" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/65db3d79-18ab-449f-aa50-40f3012c1add"> </a>
 
 ### Empathy Map 3
-<img height="600" alt="leslie-empathy-map" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/854975f8-f358-47d8-aaa3-7fbd525c297a">
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/854975f8-f358-47d8-aaa3-7fbd525c297a"> <img height="600" alt="leslie-empathy-map" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/854975f8-f358-47d8-aaa3-7fbd525c297a"> </a>
 
 ### Empathy Map 4
-<img height="600" alt="mariano-empathy-map" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/e1815c87-9912-44e9-8d33-5082c81767d4">
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/e1815c87-9912-44e9-8d33-5082c81767d4"> <img height="600" alt="mariano-empathy-map" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/e1815c87-9912-44e9-8d33-5082c81767d4"> </a>
 
 ### Empathy Map 5
-<img height="600" alt="juan-alberto-empathy-map" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/27e3e96f-cd28-43f1-b876-8be0c74fc645">
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/27e3e96f-cd28-43f1-b876-8be0c74fc645"> <img height="600" alt="juan-alberto-empathy-map" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/27e3e96f-cd28-43f1-b876-8be0c74fc645"> </a>
+
+Note: if you click on the images you can view a larger version of them.
 
 [Back to top](#table-of-contents)
 
@@ -285,7 +288,7 @@ Template 2: (precondition), (need), (expected outcome). (*interaction)*
 | Quality Attributes | Reliability, UX |
 | App Status | User is scrolling for restaurants |
 | Changes in the context | Access to location services is not allowed, there is no GPS signal or the service is temporarily unavailable |
-| System reaction | The system notifies the user of the unavailability of this service and is able to provide everything but the distance estimation between users and spot location, which is shown with an indicator as unavailable. <img width="200" alt="Screenshot 2024-02-22 at 3 42 38 PM" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/61592394/8131eff1-afeb-4f09-ad03-92e7512a0362">|
+| System reaction | The system notifies the user of the unavailability of this service and is able to provide everything but the distance estimation between users and spot location, which is shown with an indicator as unavailable. <br> <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/61592394/8131eff1-afeb-4f09-ad03-92e7512a0362"> <img width="300" alt="no-distance" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/61592394/8131eff1-afeb-4f09-ad03-92e7512a0362"> </a>|
 
 
 | Scenario | 12 |

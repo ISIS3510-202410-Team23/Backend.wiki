@@ -1,4 +1,5 @@
 # Introduction
+In this sprint, we want to address a presented problem and formulate an innovative solution that not only tackles the issue at hand but also contributes substantial value to the stakeholders involved. This sprint focuses on the delivery of a comprehensive documentation, using the design thinking methodology presented in class. You will find below a thorough explanation detailing the selected problem, proposed solutions, revenue model, and compelling value propositions, as well as personas, empathy maps, business questions for further business analytics. As we delve into the sprint's detailed description, our objective is to justify our design decisions with the investigation we did.
 
 # Table of Contents
 1. [Selected Problem](#selected-problem)
@@ -41,7 +42,6 @@ When a student is deciding where to eat, they can find a browse page where they 
 Through our interviews and empathizing process, we saw that people stressed the importance of word of mouth and hoped to have a community-based system to emulate this. This is why we chose to leave out the restaurant owners themselves to avoid their influence on the information displayed (i.e., self-promotion, discounts, etc.)
 
 Finally, as an add-on from the Friday, February 9th class, we discussed some potential smart features, like a recommendation system based on previous reviews the user has given, and automated categorization of the restaurants according to the most common food types that are placed in the reviews (i.e., fast food, vegetarian, italian). Additionally, we thought about context aware features, like a notification system for leaving reviews which prompts the user to leave a review after leaving the place or restaurant they were just at.
-
 [Back to top](#table-of-contents)
 
 
@@ -162,7 +162,7 @@ Business questions are queries that organizations and development teams formulat
 ### Type 2: Direct user experience improvement
 * How often does a user begin a review and leave it unfinished, i.e they close the app or return to home before submitting? (Regards how satisfied users are with the reviewing experience) 
 * How long (in seconds) does a user spend browsing different restaurants before tapping to see the detail?
-* **How many clicks/taps does it take for the user to leave a review?** [REVIEW BASED ON FEEDBACK]
+* 🆕  How many days have passed since the user last left a review? (e.g. 4 days, then it is suitable to suggest the user to write a new review if they have been to a spot) (This question was changed after the feedback given on the previous question: How many clicks/taps does it take for the user to leave a review?)
 * What filter does a user usually add when browsing? (Regarding categorical preferences users)
 
 ### Type 3: New or deprecated/updated features
@@ -180,13 +180,20 @@ Business questions are queries that organizations and development teams formulat
 * What are the highest reviewed restaurants? (Type 2/4)
 
 [Back to top](#table-of-contents)
+
 ## Visualization Data Map
+The VD map allows us to visually represent the relationship between data sources, the processing and aggregation of that raw data into useful information, the types of visualizations that information can be used to generate, and how those visualizations answer our different types of business questions. It helps ensure all components of the analytics system are connected and no important data or processing steps are missing.
+
+📌 The VD Map was changed to reflect the BQ changed mentioned above. You can find our previous VD Map [here](https://github.com/ISIS3510-202410-Team23/Backend/wiki/MS4:-Analytics-Study#Visualization-Data-Map).
+
+
 
 [Back to top](#table-of-contents)
 
 ## Functional scenarios
+Functional scenarios form the narrative backbone of an application's user experience, delineating how personas interact with various features. These scenarios provide a comprehensive view of the user's journey through the application. In crafting these scenarios, it is essential to embody the perspective of a persona, considering their unique characteristics, needs, and behaviors.
 
-For the Functional Scenarios, Camilo said we can use the structured presented in the book for the Top Features of the Context Canvas. We include them below for the reviewer’s ease:
+For the Functional Scenarios, Camilo said we can use the structure presented in the book for the Top Features of the Context Canvas. We include them below for the reviewer’s ease:
 
 Template 1: (need), (expected outcome). (*interaction)*
 
@@ -209,6 +216,9 @@ Template 2: (precondition), (need), (expected outcome). (*interaction)*
 [Back to top](#table-of-contents)
 
 ## Quality scenarios
+
+In this section we describe 12 quality scenarios. These scenarios are crafted to explore various potential situations that may arise during the usage of the application, offering insights into its behavior under different conditions. By examining quality attributes such as accessibility, usability, performance, connectivity, resilience, availability, scalability, security, internationalization, GUI responsiveness, and more, these scenarios help uncover vulnerabilities and enhance the overall user experience.
+
 
 
 |Scenario| 1|
@@ -297,7 +307,7 @@ Template 2: (precondition), (need), (expected outcome). (*interaction)*
 
 | Scenario | 11|
 | --- | --- |
-| Scenario Name | Location Services Unavailble |
+| Scenario Name | Location Services Unavailable |
 | Quality Attributes | Reliability, UX |
 | App Status | User is scrolling for restaurants |
 | Changes in the context | Access to location services is not allowed, there is no GPS signal or the service is temporarily unavailable |
@@ -315,4 +325,5 @@ Template 2: (precondition), (need), (expected outcome). (*interaction)*
 [Back to top](#table-of-contents)
 
 ## Ethics Video
+
 [Back to top](#table-of-contents)

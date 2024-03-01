@@ -8,5 +8,5 @@
 <!--- Comment: Add links to page with sprint deliverables and MS deliverables --->
 | Sprint 1 | Sprint 2 | Sprint 3 | Sprint 4 |
 |------------------------------------------------------------|----------|----------|----------|
-| [MS2](https://github.com/ISIS3510-202410-Team23/Backend/wiki/MS2:-Design-Thinking), [MS3](https://github.com/ISIS3510-202410-Team23/Backend/wiki/MS3:-Defining-a-Solution), [MS4](https://github.com/ISIS3510-202410-Team23/Backend/wiki/MS4:-Analytics-Study) |  |          |          |
+| [MS2](https://github.com/ISIS3510-202410-Team23/Backend/wiki/MS2:-Design-Thinking), [MS3](https://github.com/ISIS3510-202410-Team23/Backend/wiki/MS3:-Defining-a-Solution), [MS4](https://github.com/ISIS3510-202410-Team23/Backend/wiki/MS4:-Analytics-Study) | [MS6](https://github.com/ISIS3510-202410-Team23/Backend/wiki/MS6:-Value---UI-UX-Design) |          |          |
 |[Sprint 1 Deliverable](https://github.com/ISIS3510-202410-Team23/Backend/wiki/Sprint-1)| | | |

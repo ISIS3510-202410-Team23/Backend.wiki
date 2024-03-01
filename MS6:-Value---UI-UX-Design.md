@@ -31,6 +31,7 @@ Note: the prototype was made using native iOS components but it was discussed in
 ## Navigational Patterns
 
 We use the pattern Bottom Navigation Bar pattern to navigate between main views. 
-<img width="917" alt="Screenshot 2024-03-01 at 8 53 39 AM" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/61592394/76621d62-8cdd-4305-a0b0-9ac3dd8cd274">
+<img width="971" alt="Screenshot 2024-03-01 at 9 10 29 AM" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/61592394/3cec98db-1b70-4a3f-bebe-688446a61e80">
+
 
 Furthermore, we use Route details to navigate between our Browse and the actual details.

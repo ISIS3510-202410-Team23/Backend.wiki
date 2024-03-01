@@ -1,5 +1,5 @@
 # Value Proposition
-Our app only allows student from Uniandes to post their photos. Exclusiveness is what we sell. Also, people's post are anonymous, so one will know who posted, giving some type of freedom to students
+Our application empowers students to effortlessly share and discover new dining spots around campus through authentic reviews. Browsing allows students to swiftly access details like price, distance, and food categories, tailored to their preference. We simplify your rating experience by categorizing your meal and providing key insights on waiting time, price, cleanliness, and food quality.
 <!-- TODO: Make longer and include aspects such as what makes your solution different from the existing
 solutions.  -->
 

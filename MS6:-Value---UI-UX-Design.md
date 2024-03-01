@@ -1,0 +1,36 @@
+# Value Proposition
+Our app only allows student from Uniandes to post their photos. Exclusiveness is what we sell. Also, people's post are anonymous, so one will know who posted, giving some type of freedom to students
+<!-- TODO: Make longer and include aspects such as what makes your solution different from the existing
+solutions.  -->
+
+# UI/UX Design
+
+## Color Palette
+
+![Group 43colors](https://github.com/ISIS3510-202410-Team23/Backend/assets/61592394/32806aa4-0c16-4eae-b54e-3ecb2a8c1595)
+
+
+
+
+## Fonts
+
+We use [Archivo Black](https://fonts.google.com/specimen/Archivo+Black) as the font for the app name. 
+
+All other fonts are the default of the design systems for iOS and Android (SF Pro, Roboto)
+
+## Icons & Images
+
+The icon used are the default provided by the respective design systems for iOS and Android.
+
+## UI Prototype
+
+The complete prototype can be found [here](https://www.figma.com/file/iDL2L3f5ZJNcNygtHanP5y/Prototype-FoodBook?type=design&node-id=1%3A5&mode=design&t=Uqzi5vLIwR3w9Eay-1).
+
+Note: the prototype was made using native iOS components but it was discussed internally that each subgroup will use the corresponding native components.
+
+## Navigational Patterns
+
+We use the pattern Bottom Navigation Bar pattern to navigate between main views. 
+<img width="917" alt="Screenshot 2024-03-01 at 8 53 39 AM" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/61592394/76621d62-8cdd-4305-a0b0-9ac3dd8cd274">
+
+Furthermore, we use Route details to navigate between our Browse and the actual details.

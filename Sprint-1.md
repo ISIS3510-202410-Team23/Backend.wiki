@@ -9,7 +9,7 @@ In this sprint, we want to address a presented problem and formulate an innovati
 5. [Problems-Alternative-Solutions](#problems-alternative-solutions)
 6. [Context Canvas](#context-canvas)
 7. [Personas](#personas)
-	1. [Prospective User Personas](#prospective-user-persona)
+	1. [Prospective User Personas](#prospective-user-personas)
 	2. [Analytics Persona](#analytics-persona)
 8. [Empathy Maps](#empathy-maps)
    1. [Empathy Map 1](#empathy-map-1)

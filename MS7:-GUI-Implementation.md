@@ -83,7 +83,7 @@ Below you will find the links to the releases of each respective application:
 This is a diagram of the navigation implemented.
 <br>
 
-<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/92ebd694-47bd-4b55-9c50-3300af6efb5f"> <img alt="navigation-diagram" width="1000" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/92ebd694-47bd-4b55-9c50-3300af6efb5f"> </a>
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/d171520c-50eb-4a86-a088-dae1d37f169b"> <img alt="navigation-diagram" width="1000" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/d171520c-50eb-4a86-a088-dae1d37f169b"> </a>
 <br>
 
 Note: if you click on the image you can view a larger version of it.

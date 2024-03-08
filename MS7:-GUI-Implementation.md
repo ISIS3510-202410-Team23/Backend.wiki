@@ -53,7 +53,7 @@ Below you find the application icon for each of the platforms: <br>
 
 ### UI Prototype
 
-The complete prototype can be found [here](https://www.figma.com/file/iDL2L3f5ZJNcNygtHanP5y/Prototype-FoodBook?type=design&node-id=1-5&mode=design).
+The complete prototype (with navigation) can be found [here](https://www.figma.com/file/iDL2L3f5ZJNcNygtHanP5y/Prototype-FoodBook?type=design&node-id=1-5&mode=design).
 
 Note: the prototype was made using native iOS components but it was discussed internally that each subgroup will use the corresponding native components.
 

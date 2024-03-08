@@ -67,18 +67,15 @@ Furthermore, we use Route details to navigate between our Browse and the actual 
 
 ## Video Demos
 
-`❗ add missing demo`
-
 * [Swift | iOS](https://www.youtube.com/shorts/6ssRUSKuAwA)
-* [Flutter | Android]()
+* [Flutter | Android](https://youtu.be/84HvU53DPlc)
 
 ## Implementation
 
 Below you will find the links to the releases of each respective application: 
 
-`❗ add links to releases`
 * [Swift | iOS](https://github.com/ISIS3510-202410-Team23/SwiftApp/releases/tag/v0.0.1)
-* [Flutter | Android]()
+* [Flutter | Android](https://github.com/ISIS3510-202410-Team23/FlutterApp/releases/tag/v0.0.1)
 
 This is a diagram of the navigation implemented.
 <br>

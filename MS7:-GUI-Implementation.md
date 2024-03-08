@@ -74,10 +74,13 @@ Furthermore, we use Route details to navigate between our Browse and the actual 
 
 ## Implementation
 
-`❗ add navigation diagram`
-
 Below you will find the links to the releases of each respective application: 
 
 `❗ add links to releases`
 * [Swift | iOS](https://github.com/ISIS3510-202410-Team23/SwiftApp/releases/tag/v0.0.1)
 * [Flutter | Android]()
+
+This is a diagram of the navgigation implemented.
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/0676c25f-abdf-4577-a127-32de33ef5d58"> <img alt="navigation-diagram" width="1000" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/0676c25f-abdf-4577-a127-32de33ef5d58"> </a>
+<br>
+Note: if you click on the image you can view a larger version of it.

@@ -38,6 +38,16 @@ All other fonts are the default of the design systems for iOS and Android (SF Pr
 
 The icon used are the default provided by the respective design systems for iOS and Android.
 
+The image used in our login page is the following: 
+
+<img height="400" alt="amanda-empathy-map" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/61592394/e62b0ea5-81ca-422c-bbb3-a150a893a98b">
+
+Below you find the logo in each of the platforms:
+
+| iOS | Android |
+|--|--|
+|<img height="300" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/61592394/cb5d47ab-e7ba-441a-a5ac-08e62746e2f0">| <img height="300" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/61592394/0718bf18-f952-450d-81d4-11059114cabc">
+
 ℹ️ We chose to use the default fonts and icons to make the application evoke familiarity and ease of use. 
 
 ### UI Prototype

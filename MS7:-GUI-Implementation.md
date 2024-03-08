@@ -1,7 +1,7 @@
 # Introduction
 In this MicroSprint we complemented our previous Value Proposition and completed the implementation of the GUI for both applications. 
 
-# Table of Content
+# Table of Contents
 1. [Value Proposition](#value-proposition)
 2. [UI/UX](#uiux)
    1. [Design](#design)

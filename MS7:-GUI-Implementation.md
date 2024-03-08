@@ -42,7 +42,7 @@ The image used in our login page is the following:
 
 <img height="400" alt="amanda-empathy-map" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/61592394/e62b0ea5-81ca-422c-bbb3-a150a893a98b">
 
-Below you find the logo in each of the platforms:
+Below you find the application icon in each of the platforms:
 
 | iOS | Android |
 |--|--|

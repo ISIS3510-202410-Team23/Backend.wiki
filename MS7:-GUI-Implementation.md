@@ -25,7 +25,7 @@ We are aware that there are several apps such as Apparta and Google Maps that al
 
 ![Group 43colors](https://github.com/ISIS3510-202410-Team23/Backend/assets/61592394/32806aa4-0c16-4eae-b54e-3ecb2a8c1595)
 
-`❗ Finish this` We chose this color palette because...
+We chose this color palette because of its similarity to the base palette of both design systems. This invokes a sense of calm and familiarly in the user that invites them to use the app.
 
 ### Fonts
 

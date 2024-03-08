@@ -59,5 +59,5 @@ Furthermore, we use Route details to navigate between our Browse and the actual 
 Below you will find the links to the releases of each respective application: 
 
 `❗ add links to releases`
-* [Swift|iOS]()
-* [Flutter|Android]()
+* [Swift | iOS]()
+* [Flutter | Android]()

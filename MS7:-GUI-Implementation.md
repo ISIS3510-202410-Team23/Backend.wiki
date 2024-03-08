@@ -81,6 +81,9 @@ Below you will find the links to the releases of each respective application:
 * [Flutter | Android]()
 
 This is a diagram of the navgigation implemented.
+<br>
+
 <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/0676c25f-abdf-4577-a127-32de33ef5d58"> <img alt="navigation-diagram" width="1000" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/0676c25f-abdf-4577-a127-32de33ef5d58"> </a>
 <br>
+
 Note: if you click on the image you can view a larger version of it.

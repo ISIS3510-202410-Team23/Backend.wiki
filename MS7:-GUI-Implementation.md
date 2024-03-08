@@ -44,7 +44,7 @@ The image used in our login page is the following:
 
 Below you find the application icon in each of the platforms:
 
-| iOS | Android |
+| Android | iOS |
 |--|--|
 |<img height="300" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/61592394/cb5d47ab-e7ba-441a-a5ac-08e62746e2f0">| <img height="300" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/61592394/0718bf18-f952-450d-81d4-11059114cabc">
 

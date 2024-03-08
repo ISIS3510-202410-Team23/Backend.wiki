@@ -5,7 +5,8 @@ In this MicroSprint we complemented our previous Value Proposition and completed
 1. [Value Proposition](#value-proposition)
 2. [UI/UX](#uiux)
    1. [Design](#design)
-   2. [Implementation](#implementation)
+   2. [Video demos](#video-demos)
+   3. [Implementation](#implementation)
 
 # Value Proposition
 Our application empowers students to effortlessly share and discover new dining spots around campus through authentic reviews. Browsing allows students to swiftly access details like price, distance, and food categories, tailored to their preferences. We simplify your rating experience by categorizing your meal and providing key insights on waiting time, price, cleanliness, and food quality. We expect to provide a platform that will allow members of the university to share their gastronomical experiences near campus with other members of the community. This community-driven approach will allow users to see others' opinions regarding the options around campus and use this as an input to find a place that suits their preferences.
@@ -64,7 +65,7 @@ We use the pattern Bottom Navigation Bar pattern to navigate between main views.
 
 Furthermore, we use Route details to navigate between our Browse and the actual details.
 
-## Demos
+## Video Demos
 
 `❗ add missing demo`
 

@@ -66,6 +66,8 @@ Furthermore, we use Route details to navigate between our Browse and the actual 
 
 ## Implementation
 
+`❗ add navigation diagram`
+
 Below you will find the links to the releases of each respective application: 
 
 `❗ add links to releases`

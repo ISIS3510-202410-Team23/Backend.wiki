@@ -60,6 +60,7 @@ Note: the prototype was made using native iOS components but it was discussed in
 ### Navigational Patterns
 
 We use the pattern Bottom Navigation Bar pattern to navigate between main views. 
+
 <img width="971" alt="Screenshot 2024-03-01 at 9 10 29 AM" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/61592394/3cec98db-1b70-4a3f-bebe-688446a61e80">
 
 

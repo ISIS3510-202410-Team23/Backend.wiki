@@ -64,6 +64,13 @@ We use the pattern Bottom Navigation Bar pattern to navigate between main views.
 
 Furthermore, we use Route details to navigate between our Browse and the actual details.
 
+## Demos
+
+`❗ add missing demo`
+
+* [Swift | iOS](https://www.youtube.com/shorts/6ssRUSKuAwA)
+* [Flutter | Android]()
+
 ## Implementation
 
 `❗ add navigation diagram`

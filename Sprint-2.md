@@ -5,9 +5,63 @@
 <!-- TODO: complete -->
 
 # Selected Business Questions
-<!-- TODO -->
+This sprint focuses on implementing specific business questions within our analytics system through an interactive Power BI dashboard. Each question is aimed at enhancing our understanding of customer behavior and business operations.
 
-# Analytics Popeline
+## Type 3: New or Deprecated/Updated Features
+
+### What sections of the review are not being filled?
+- Visualization: Dashboard Cards
+- Description: The first image with cards shows the percentage and count of titles, content, and images that are not being filled in the reviews.
+- Utility: Helps identify areas where the review process might be streamlined to encourage complete data entry.
+
+![imagen](https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/f76e861e-579c-4b0d-a12d-91df7470eaa8)
+
+### How often (in a monthly period) has the user left a review for a food option?
+- Visualization: Line Graph of Reviews Over Time
+- Description: The line graph displays the number of reviews created over time with the ability to filter by year, month, day, user, and food type.
+- Utility: Provides a time-based analysis of user activity and review frequency for different food options.
+
+![imagen](https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/86be4ebe-8ce6-4a95-b8df-7e8ed573e61a)
+
+
+## Type 4: Benefits from Data
+
+### What area has the highest concentration of reviewed restaurants?
+- Visualization: Geolocation Map
+- Description: The map visualization with bubble sizes represents the number of reviews per restaurant location.
+- Utility: Assists in understanding geographical trends and where customers are more engaged in reviewing.
+
+![imagen](https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/d47ed92f-ef10-429a-a408-3136c9e8f541)
+
+
+### What kind of food are the most reviewed restaurants offering?
+- Visualization: Ratings Table and Food Type Bar Chart
+- Description: The table provides stats ratings for restaurants along with a bar chart below that details the types of foods offered.
+- Utility: Enables the identification of popular food trends and successful restaurant offerings.
+
+![imagen](https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/9e83d2f9-6aa6-4e96-acf8-2b97ad793735)
+
+
+## Type *: Combination of Types
+
+### How many reviews have pictures in them?
+- Visualization: User Review Table
+- Description: A table details the amount of reviews and the percentage that includes images.
+- Utility: Highlights the engagement level of users with visual content in their reviews.
+
+![imagen](https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/2d6a3a2c-6a3a-41d9-a3c7-732d00b4dce5)
+
+
+## What are the highest reviewed restaurants?
+- Visualization: Restaurant Review Ratings Table
+- Description: A table shows ratings and averages for each restaurant, offering insights into top-performing establishments.
+- Utility: Helps recognize leading restaurants that excel in customer satisfaction.
+
+![imagen](https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/6f17f460-0458-43e5-aa27-fe1a5842eba4)
+
+
+
+# Analytics Pipeline
 <!-- TODO Describe and deliver a diagram -->
 
 # Architectural Design

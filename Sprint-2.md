@@ -8,10 +8,23 @@
 
 ## System Architecture
 The system architecture follows a call-return architectural style, where each application (Swift + Flutter) will invoke functionalities in the two backend services, Firebase and the Foobook API.
+![system-archi](https://github.com/ISIS3510-202410-Team23/Backend/assets/61592394/b713d193-801f-416f-878d-675f1df93a25)
+
+
 
 ## Flutter Architecture
 
 ## Swift Architecture
+
+The following components diagram shows an overview of the Swift architecture and its use of the MVVM architectural pattern.
+
+![swift-mvvc](https://github.com/ISIS3510-202410-Team23/Backend/assets/61592394/8c3c1ed3-aa91-4e4d-93a6-05bc8585c644)
+
+
+The following class diagram illustrates the use of the Singleton, DAO and Repository patterns. 
+![swift-class](https://github.com/ISIS3510-202410-Team23/Backend/assets/61592394/546af0c7-80a3-4ee9-88c0-11c25ec6f552)
+
+
 <!-- TODO Describe better and paste diagrams -->
 - Architecture Pattern: MVVM. This is the standard pattern for SwiftUI Applications…
 - Design Patterns:

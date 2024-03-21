@@ -1,0 +1,30 @@
+# Selected Business Questions
+<!-- TODO -->
+
+# Analytics Popeline
+<!-- TODO Describe and deliver a diagram -->
+
+# Architectural Design
+
+## System Architecture
+The system architecture follows a call-return architectural style, where each application (Swift + Flutter) will invoke functionalities in the two backend services, Firebase and the Foobook API.
+
+## Flutter Architecture
+
+## Swift Architecture
+<!-- TODO Describe better and paste diagrams -->
+- Architecture Pattern: MVVM. This is the standard pattern for SwiftUI Applications…
+- Design Patterns:
+- Singleton: 
+- DAO:
+- Observer: In the MVVM pattern, View Models and Views communicate via Data Bindings. This communication follows the observer pattern which…
+Repository: 
+
+## List of Implemented Features
+1. Location between user and spot on the Browse View (GPS Sensor)
+2. Notification reminding the user to leave a review if they haven’t done so in a while.
+3. Answers the following type 2 business question: How many days have passed since the user last left a review? (e.g. 4 days, then it is suitable to suggest the user to write a new review)
+4. Notification when the user is on campus and it is lunchtime suggesting to find a spot for lunch on the app. (Context-aware, GPS usage)
+5. For You page of recommended spots (Smart feature)
+6. Authentication with Google
+7. External Service Connection: Firebase Firestore, Cloud Storage. Backend Endpoints

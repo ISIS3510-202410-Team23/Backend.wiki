@@ -8,6 +8,7 @@
 
 ## System Architecture
 The system architecture follows a call-return architectural style, where each application (Swift + Flutter) will invoke functionalities in the two backend services, Firebase and the Foobook API.
+
 ![system-archi](https://github.com/ISIS3510-202410-Team23/Backend/assets/61592394/b713d193-801f-416f-878d-675f1df93a25)
 
 
@@ -41,3 +42,10 @@ Repository:
 5. For You page of recommended spots (Smart feature)
 6. Authentication with Google
 7. External Service Connection: Firebase Firestore, Cloud Storage. Backend Endpoints
+
+# Ethics video
+You can watch our ethics video [here](https://youtu.be/4AgV3jeDcOo) or by clicking on the image.
+
+<a href="https://youtu.be/4AgV3jeDcOo"> <img width="500" alt="ethics-video" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/1303321c-d1a8-4f14-91c2-f79b5f7d504f"> </a> <br>
+
+

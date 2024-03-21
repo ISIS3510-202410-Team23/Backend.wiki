@@ -84,6 +84,8 @@ This sprint focuses on implementing specific business questions within our analy
 
 ## Overview
 Our analytics pipeline is designed to extract data from a Firestore database, which is inherently non-relational (NoSQL), and transform it into a structured format suitable for analysis with Power BI, a tool that operates more efficiently with relational data.
+![image](https://github.com/ISIS3510-202410-Team23/Backend/assets/61592394/37e2c19b-8f58-4df4-902e-b592d36ae070)
+
 
 ## Pipeline Design and Process
 The process begins with the use of Python scripts to query Firestore collections. Firestore's document-model database presents a challenge when interfacing with Power BI's preference for relational data. To overcome this, we developed a pipeline that transforms collections into a relational format by creating tables and defining relationships between them.
@@ -126,8 +128,6 @@ categories:
 spots_categories:
 - A table that associates restaurants (spots) with various food categories.
 - Contains category_id.
-
-
 
 
 

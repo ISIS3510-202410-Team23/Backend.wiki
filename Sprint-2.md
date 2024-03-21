@@ -1,24 +1,24 @@
 # Introduction
-`❗️TODO: complete`
+The objective of this second sprint was to start our mobile applications development, given that these are the final outcome of the prototype phase of the design thinking methodology. Our primary focus lies on the practical realization of our app, while justifying architectural decisions. With this in mind, we worked on multiple features, like context-aware features, intelligent functionalities, using device sensors and connecting with backend technologies. Through a systematic approach, we aim to address selected business questions, integrate an analytics pipeline, and meticulously design an architecture that not only meets current requirements but also lays a robust foundation for future scalability and adaptability of both applications. Additionally, all of our repositories were managed using the following [Git Workflow Guidelines](https://github.com/ISIS3510-202410-Team23/Backend/wiki/Git-Workflow). Finally, we underscore the ethical implications guiding our actions in the ethics video. 
 
 # Table of contents
 
-1. [Introduction](#introduction)
-2. [Selected Business Questions](#selected-business-questions)
+
+1. [Selected Business Questions](#selected-business-questions)
     - [Type 2: Direct User Improvement](#type-2-direct-user-improvement)
     - [Type 3: New or Deprecated/Updated Features](#type-3-new-or-deprecatedupdated-features)
     - [Type 4: Benefits from Data](#type-4-benefits-from-data)
     - [Type *: Combination of Types](#type--combination-of-types)
-3. [Analytics Pipeline](#analytics-pipeline)
+2. [Analytics Pipeline](#analytics-pipeline)
     - [Overview](#overview)
     - [Pipeline Design and Process](#pipeline-design-and-process)
-4. [Architectural Design](#architectural-design)
+3. [Architectural Design](#architectural-design)
     - [System Architecture](#system-architecture)
     - [Flutter Architecture](#flutter-architecture)
     - [Swift Architecture](#swift-architecture)
-5. [List of Implemented Features](#list-of-implemented-features)
-6. [Ethics Video](#ethics-video)
-7. [Application Releases & Demos](#application-releases--demos)
+4. [List of Implemented Features](#list-of-implemented-features)
+5. [Ethics Video](#ethics-video)
+6. [Application Releases & Demos](#application-releases--demos)
     - [Flutter](#flutter)
     - [Swift](#swift)
 
@@ -146,6 +146,15 @@ The system architecture follows a call-return architectural style, where each ap
 
 ![system-archi](https://github.com/ISIS3510-202410-Team23/Backend/assets/61592394/b713d193-801f-416f-878d-675f1df93a25)
 
+
+In the following diagram we have two backend services:
+
+- A SaaS service, Firebase. This server is managed by Google Cloud and is in charge of storing all the data of the application. Both the applications and the analytics pipeline will need to communicate with firebase to perform operations on said data. We chose a SaaS service for our database since it handled all the database management and allowed us to focus on developing the application and connecting to the database with the already developed SDK provided by Google.
+- A proprietary API which we developed using FastAPI. This server is managed with FL0, a free web-based management service that allows for fast deployment. We created a docker image that was then built and deployed on an endpoint. In this case, we decided to develop this API in python with FastAPI because it was not required to have multiple CRUD operations and complex calculations. The endpoint developed is also very straightforward, and does not reveal any sensitive data of the user or the application itself.
+
+Additionally we have our frontend components. First, we have an analytics dashboard which will be accessed by our analytics persona through a computer and a web browser. As explained earlier, the dashboard is constructed with data from Firebase which is first processed and then ingested into PowerBI. To the right we find our two applications, the iOS oriented app, developed with Swift, and the Android app, developed with Flutter. 
+
+
 ## Flutter Architecture
 `❗️TODO: complete`
 
@@ -205,3 +214,10 @@ The release for sprint 2 is [here](https://github.com/ISIS3510-202410-Team23/Swi
 Below you will find the demo: 
 
 https://github.com/ISIS3510-202410-Team23/Backend/assets/61592394/10c30606-d426-4894-be8f-5d0ca8a2d226
+
+And a screenshot of the context-aware notification:
+
+![WhatsApp Image 2024-03-21 at 2 26 41 PM](https://github.com/ISIS3510-202410-Team23/Backend/assets/77981728/4e5bb513-8e46-4271-a4d9-995d47813d2a)
+
+
+

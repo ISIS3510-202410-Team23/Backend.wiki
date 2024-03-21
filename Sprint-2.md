@@ -2,7 +2,6 @@
 `❗️TODO: complete`
 
 # Table of contents
-# Table of Contents
 
 1. [Introduction](#introduction)
 2. [Selected Business Questions](#selected-business-questions)
@@ -20,8 +19,8 @@
 5. [List of Implemented Features](#list-of-implemented-features)
 6. [Ethics Video](#ethics-video)
 7. [Application Releases & Demos](#application-releases--demos)
-    - [Swift](#swift)
     - [Flutter](#flutter)
+    - [Swift](#swift)
 
 
 # Selected Business Questions
@@ -89,7 +88,6 @@ This is what the notification looks like:
 ![imagen](https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/6f17f460-0458-43e5-aa27-fe1a5842eba4)
 
 
-
 # Analytics Pipeline
 You can access the analytics dashboard through the next link:
 - [Analytics Dashboard in Power BI](https://github.com/ISIS3510-202410-Team23/Analytics)
@@ -141,7 +139,6 @@ spots_categories:
 - Contains category_id.
 
 
-
 # Architectural Design
 
 ## System Architecture
@@ -149,9 +146,8 @@ The system architecture follows a call-return architectural style, where each ap
 
 ![system-archi](https://github.com/ISIS3510-202410-Team23/Backend/assets/61592394/b713d193-801f-416f-878d-675f1df93a25)
 
-
-
 ## Flutter Architecture
+`❗️TODO: complete`
 
 ## Swift Architecture
 
@@ -189,6 +185,7 @@ The following class diagram illustrates the use of the Singleton, DAO and Reposi
 5. Authentication with Google
 6. External Service Connection: Firebase Firestore, Cloud Storage. Backend Endpoints
 
+
 # Ethics video
 You can watch our ethics video [here](https://youtu.be/4AgV3jeDcOo) or by clicking on the image.
 
@@ -197,13 +194,12 @@ You can watch our ethics video [here](https://youtu.be/4AgV3jeDcOo) or by clicki
 
 # Application Releases & Demos
 
+## Flutter
+`❗️TODO: complete`
+
 ## Swift
 The release for sprint 2 is [here](https://github.com/ISIS3510-202410-Team23/SwiftApp/releases/tag/v1.0.0).
 
 Below you will find the demo: 
 
 https://github.com/ISIS3510-202410-Team23/Backend/assets/61592394/10c30606-d426-4894-be8f-5d0ca8a2d226
-
-
-
-## Flutter

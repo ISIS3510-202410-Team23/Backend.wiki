@@ -84,29 +84,29 @@ Once the tables are structured and the relationships defined, the data is export
 
 ![imagen](https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/1b9d9ae0-eed5-4fa6-ab71-22c791322a61)
 
-- reviews:
--- Contains fields such as cleanliness, content, date, foodQuality, imageUrl, review_id, service, title, and user_id.
--- Links to spots_reviews through review_id.
+reviews:
+- Contains fields such as cleanliness, content, date, foodQuality, imageUrl, review_id, service, title, and user_id.
+- Links to spots_reviews through review_id.
 
-- spots_reviews:
--- A junction table that relates spots to reviews, establishing a many-to-many relationship.
--- Contains restaurant_id and review_id.
+spots_reviews:
+- A junction table that relates spots to reviews, establishing a many-to-many relationship.
+- Contains restaurant_id and review_id.
 
-- spots:
--- Contains latitude, longitude, name, price, and restaurant_id.
--- Links to spots_categories through restaurant_id.
+spots:
+- Contains latitude, longitude, name, price, and restaurant_id.
+- Links to spots_categories through restaurant_id.
 
-- reviews_categories:
--- A junction table that connects reviews to their respective categories.
--- Contains category_id and review_id.
+reviews_categories:
+- A junction table that connects reviews to their respective categories.
+- Contains category_id and review_id.
 
-- categories:
--- Contains category_id and category_name.
--- Linked to reviews and spots through reviews_categories and spots_categories tables, respectively.
+categories:
+- Contains category_id and category_name.
+- Linked to reviews and spots through reviews_categories and spots_categories tables, respectively.
 
-- spots_categories:
--- A table that associates restaurants (spots) with various food categories.
--- Contains category_id.
+spots_categories:
+- A table that associates restaurants (spots) with various food categories.
+- Contains category_id.
 
 
 

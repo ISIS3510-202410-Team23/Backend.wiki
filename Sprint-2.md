@@ -1,11 +1,12 @@
 # Introduction
-<!-- TODO: complete -->
+`❗️TODO: complete`
 
 # Table of contents
 # Table of Contents
 
 1. [Introduction](#introduction)
 2. [Selected Business Questions](#selected-business-questions)
+    - [Type 2: Direct User Improvement](#type-2-direct-user-improvement)
     - [Type 3: New or Deprecated/Updated Features](#type-3-new-or-deprecatedupdated-features)
     - [Type 4: Benefits from Data](#type-4-benefits-from-data)
     - [Type *: Combination of Types](#type--combination-of-types)
@@ -25,6 +26,15 @@
 
 # Selected Business Questions
 This sprint focuses on implementing specific business questions within our analytics system through an interactive Power BI dashboard. Each question is aimed at enhancing our understanding of customer behavior and business operations.
+
+## Type 2: Direct User Improvement
+
+### How many days have passed since the user last left a review?
+This question is answered directly in the app. What happens is the following: a user will leave a review and trigger a notification to be sent in exactly 4 days telling them that they haven't a review in a while. Every time they make a new review, the previous notification is cancelled and a new one is triggered. Keep in mind that notifications have to be allowed! In order to do this, you have to sign in again if you already have the app installed.
+
+This is what the notification looks like:
+
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/e41929e7-462f-4c5e-a1ca-7fe11ac9c1be"> <img alt="days-since-last-review-notification" width="600" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/e41929e7-462f-4c5e-a1ca-7fe11ac9c1be"> </a>
 
 ## Type 3: New or Deprecated/Updated Features
 

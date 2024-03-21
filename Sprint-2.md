@@ -55,3 +55,12 @@ You can watch our ethics video [here](https://youtu.be/4AgV3jeDcOo) or by clicki
 <a href="https://youtu.be/4AgV3jeDcOo"> <img width="500" alt="ethics-video" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/1303321c-d1a8-4f14-91c2-f79b5f7d504f"> </a> <br>
 
 
+# Application Releases & Demos
+
+## Swift
+The release for sprint 2 is [here](https://github.com/ISIS3510-202410-Team23/SwiftApp/releases/tag/v1.0.0).
+
+Below you will find the demo: 
+https://github.com/ISIS3510-202410-Team23/Backend/assets/61592394/0b5b47ff-9109-4d97-b13a-e6fbe5f9c09a
+
+## Flutter

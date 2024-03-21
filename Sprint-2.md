@@ -62,6 +62,10 @@ The release for sprint 2 is [here](https://github.com/ISIS3510-202410-Team23/Swi
 
 Below you will find the demo: 
 
-https://github.com/ISIS3510-202410-Team23/Backend/assets/61592394/0b5b47ff-9109-4d97-b13a-e6fbe5f9c09a
+https://github.com/ISIS3510-202410-Team23/Backend/assets/61592394/10c30606-d426-4894-be8f-5d0ca8a2d226
+
+
+
+
 
 ## Flutter

@@ -62,7 +62,55 @@ This sprint focuses on implementing specific business questions within our analy
 
 
 # Analytics Pipeline
-<!-- TODO Describe and deliver a diagram -->
+
+## Overview
+Our analytics pipeline is designed to extract data from a Firestore database, which is inherently non-relational (NoSQL), and transform it into a structured format suitable for analysis with Power BI, a tool that operates more efficiently with relational data.
+
+## Pipeline Design and Process
+The process begins with the use of Python scripts to query Firestore collections. Firestore's document-model database presents a challenge when interfacing with Power BI's preference for relational data. To overcome this, we developed a pipeline that transforms collections into a relational format by creating tables and defining relationships between them.
+
+### Data Collections and Transformation
+Three primary Firestore collections are used:
+
+- categories
+- reviews
+- spots
+These collections contain various fields relevant to the reviews and categorization of restaurants and their offerings.
+
+For fields that reference another collection (e.g., categories referenced in reviews and spots), we establish relational tables, ensuring that the relationships between these entities are preserved. The tables are interconnected through unique identifiers (IDs).
+
+### Modelling Diagram
+Once the tables are structured and the relationships defined, the data is exported into CSV files. These CSV files are then ingested by Power BI for dashboard visualization and interaction. The modelling diagram that resulted in Power BI details the tables and their relationships obtained from the analytics pipeline:
+
+![imagen](https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/1b9d9ae0-eed5-4fa6-ab71-22c791322a61)
+
+- reviews:
+-- Contains fields such as cleanliness, content, date, foodQuality, imageUrl, review_id, service, title, and user_id.
+-- Links to spots_reviews through review_id.
+
+- spots_reviews:
+-- A junction table that relates spots to reviews, establishing a many-to-many relationship.
+-- Contains restaurant_id and review_id.
+
+- spots:
+-- Contains latitude, longitude, name, price, and restaurant_id.
+-- Links to spots_categories through restaurant_id.
+
+- reviews_categories:
+-- A junction table that connects reviews to their respective categories.
+-- Contains category_id and review_id.
+
+- categories:
+-- Contains category_id and category_name.
+-- Linked to reviews and spots through reviews_categories and spots_categories tables, respectively.
+
+- spots_categories:
+-- A table that associates restaurants (spots) with various food categories.
+-- Contains category_id.
+
+
+
+
 
 # Architectural Design
 

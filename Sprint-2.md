@@ -149,6 +149,10 @@ The system architecture follows a call-return architectural style, where each ap
 ## Flutter Architecture
 `❗️TODO: complete`
 
+### Architecture Pattern: 
+
+### Design Patterns:
+
 ## Swift Architecture
 
 The following components diagram shows an overview of the Swift architecture and its use of the MVVM architectural pattern.
@@ -163,8 +167,6 @@ We follow the **MVVM** pattern. This is the standard pattern for SwiftUI Applica
 2. **ViewModel**: Our ViewModel layer contain the presentation logic, formatting data for display, handling user interactions, and coordinating with the Model layer. They also expose properties and methods that Views can bind to, allowing for seamless updates of the UI when data changes.
 
 3. **View**: For our views, we are using SwiftUI components to create the user interface elements like buttons, text fields, lists, etc. It _observes_ (using the observer pattern) changes in the ViewModel and updates itself accordingly.
-
-
 
 The following class diagram illustrates the use of the Singleton, DAO and Repository patterns. This same implementation is followed for the other domain entities, Reviews and Categories, with their respective methods. 
 

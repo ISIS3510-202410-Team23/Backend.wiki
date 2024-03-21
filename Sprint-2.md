@@ -82,7 +82,7 @@ This sprint focuses on implementing specific business questions within our analy
 
 # Analytics Pipeline
 You can access the analytics dashboard through the next link:
-- [Analytics Dashboard in Power BI](https://uniandes-my.sharepoint.com/:u:/g/personal/a_salgadom_uniandes_edu_co/EYvcU-AwlzZGm6oyni2FUQIB4D4MW6dFdCqBrZ5ZVpZ-iA?e=kgszYS)
+- [Analytics Dashboard in Power BI](https://github.com/ISIS3510-202410-Team23/Analytics)
 ## Overview
 Our analytics pipeline is designed to extract data from a Firestore database, which is inherently non-relational (NoSQL), and transform it into a structured format suitable for analysis with Power BI, a tool that operates more efficiently with relational data.
 ![image](https://github.com/ISIS3510-202410-Team23/Backend/assets/61592394/37e2c19b-8f58-4df4-902e-b592d36ae070)

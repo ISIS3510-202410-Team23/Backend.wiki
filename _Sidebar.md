@@ -9,6 +9,7 @@
 #### Sprint 2
 * [MS6: UI/UX Design](https://github.com/ISIS3510-202410-Team23/Backend/wiki/MS6:-Value---UI-UX-Design)
 * [MS7: GUI Implementation](https://github.com/ISIS3510-202410-Team23/Backend/wiki/MS7:-GUI-Implementation)
+* **[Sprint 2 - Deliverable](https://github.com/ISIS3510-202410-Team23/Backend/wiki/Sprint-2)**
 
 -----------
 #### Sprint 3

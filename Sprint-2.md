@@ -30,7 +30,7 @@ This sprint focuses on implementing specific business questions within our analy
 ## Type 2: Direct User Improvement
 
 ### How many days have passed since the user last left a review?
-This question is answered directly in the app. What happens is the following: a user will leave a review and trigger a notification to be sent in exactly 4 days telling them that they haven't a review in a while. Every time they make a new review, the previous notification is cancelled and a new one is triggered. Keep in mind that notifications have to be allowed! In order to do this, you have to sign in again if you already have the app installed.
+This question is answered directly in the app. What happens is the following: a user will leave a review and trigger a notification to be sent in exactly 4 days telling them that they haven't a review in a while. Every time they make a new review, the previous notification is cancelled and a new one is triggered. Keep in mind that notifications have to be allowed! In order to do this, you have to sign in if it's your first time using the app, and sign out and back in if it's not.
 
 This is what the notification looks like:
 

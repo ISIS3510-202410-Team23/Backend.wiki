@@ -128,19 +128,21 @@ The system architecture follows a call-return architectural style, where each ap
 The following components diagram shows an overview of the Swift architecture and its use of the MVVM architectural pattern.
 
 ![swift-mvvc](https://github.com/ISIS3510-202410-Team23/Backend/assets/61592394/8c3c1ed3-aa91-4e4d-93a6-05bc8585c644)
+### Architecture Pattern: 
+We follow the **MVVM** pattern. This is the standard pattern for SwiftUI Applications…
 
 
-The following class diagram illustrates the use of the Singleton, DAO and Repository patterns. 
+The following class diagram illustrates the use of the Singleton, DAO and Repository patterns. This same implementation is followed for the other domain entities, Reviews and Categories, with their respective methods. 
+
 ![swift-class](https://github.com/ISIS3510-202410-Team23/Backend/assets/61592394/546af0c7-80a3-4ee9-88c0-11c25ec6f552)
 
-
 <!-- TODO Describe better and paste diagrams -->
-- Architecture Pattern: MVVM. This is the standard pattern for SwiftUI Applications…
-- Design Patterns:
-- Singleton: 
-- DAO:
-- Observer: In the MVVM pattern, View Models and Views communicate via Data Bindings. This communication follows the observer pattern which…
-Repository: 
+
+### Design Patterns:
+   - **Singleton**: used to create a single instance of a class and to make sure no other instances are created. This is a common pattern to use throughout Swift to access services such as Background Task schedulers and the Google Sign In SDK. We also implemented this pattern within the implementation of the DAO pattern, where there is a single instance of each concrete DAO object. This is useful because it guarantees we only manage one connection to the database. 
+   - **Data Access Object (DAO)**: used by the repository to access the database information without knowledge of the vendor. As shown in the class diagram above, there is a protocol DAO that defines the methods it exposes to the repository and that any concrete DAO must implement. In this case we have a Firebase implementation to connect with our database. This pattern is useful because it decouples the data logic from the business and visualization logic. This means that if we decide to move to a different database further down the line, the changes will be concentrated on a small portion of the code and will be easy to implement. 
+   - **Repository**: this pattern is further used to abstract the querying of database information, creating a facade for the ViewModels which use the corresponding repositories. This pattern serves as a mediator between the domain and the data mapping layers (in our case the DAO) and further aids in decoupling the business logic from the views.
+   - **Observer**: 
 
 ## List of Implemented Features
 1. Location between user and spot on the Browse View (GPS Sensor)

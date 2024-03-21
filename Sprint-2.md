@@ -2,7 +2,26 @@
 <!-- TODO: complete -->
 
 # Table of contents
-<!-- TODO: complete -->
+# Table of Contents
+
+1. [Introduction](#introduction)
+2. [Selected Business Questions](#selected-business-questions)
+    - [Type 3: New or Deprecated/Updated Features](#type-3-new-or-deprecatedupdated-features)
+    - [Type 4: Benefits from Data](#type-4-benefits-from-data)
+    - [Type *: Combination of Types](#type--combination-of-types)
+3. [Analytics Pipeline](#analytics-pipeline)
+    - [Overview](#overview)
+    - [Pipeline Design and Process](#pipeline-design-and-process)
+4. [Architectural Design](#architectural-design)
+    - [System Architecture](#system-architecture)
+    - [Flutter Architecture](#flutter-architecture)
+    - [Swift Architecture](#swift-architecture)
+5. [List of Implemented Features](#list-of-implemented-features)
+6. [Ethics Video](#ethics-video)
+7. [Application Releases & Demos](#application-releases--demos)
+    - [Swift](#swift)
+    - [Flutter](#flutter)
+
 
 # Selected Business Questions
 This sprint focuses on implementing specific business questions within our analytics system through an interactive Power BI dashboard. Each question is aimed at enhancing our understanding of customer behavior and business operations.
@@ -167,8 +186,6 @@ The release for sprint 2 is [here](https://github.com/ISIS3510-202410-Team23/Swi
 Below you will find the demo: 
 
 https://github.com/ISIS3510-202410-Team23/Backend/assets/61592394/10c30606-d426-4894-be8f-5d0ca8a2d226
-
-
 
 
 

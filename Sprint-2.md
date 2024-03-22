@@ -170,7 +170,8 @@ Additionally we have our frontend components. First, we have an analytics dashbo
 
 
 ### Design Patterns: 
-the following diagram illustrates the use of the service adapter and repository patterns:
+The following diagram illustrates the use of the service adapter and repository patterns:
+
 ![image](https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/f73916ef-8de3-4c6b-b3b2-bdc3e7d64576)
 
 

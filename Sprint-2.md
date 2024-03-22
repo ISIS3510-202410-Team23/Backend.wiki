@@ -169,7 +169,11 @@ Additionally we have our frontend components. First, we have an analytics dashbo
 4. **Data**: The data layer handles interactions with external data sources such as databases, APIs, or repositories. It is responsible for fetching, storing, and managing data used by the application.
 
 
-### Design Patterns:
+### Design Patterns: 
+* Service Adapter: We decided to use a service adapter pattern for our login implementation. This allows objects with incompatible interfaces to work together by providing a bridge between them. It promotes code reusability, modularity, and maintainability by allowing new functionality to be integrated with existing code without requiring extensive changes. In our case it allows us to use the authentication services provided by google and firebase as part in our application while not being affected by changes made in our provider's services.
+
+* Repository:
+* DTO:
 
 ## Swift Architecture
 

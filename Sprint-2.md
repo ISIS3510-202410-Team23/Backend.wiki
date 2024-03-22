@@ -172,8 +172,9 @@ Additionally we have our frontend components. First, we have an analytics dashbo
 ### Design Patterns: 
 * Service Adapter: We decided to use a service adapter pattern for our login implementation. This allows objects with incompatible interfaces to work together by providing a bridge between them. It promotes code reusability, modularity, and maintainability by allowing new functionality to be integrated with existing code without requiring extensive changes. In our case it allows us to use the authentication services provided by google and firebase as part in our application while not being affected by changes made in our provider's services.
 
-* Repository:
-* DTO:
+* Repository: We implemented the Repository pattern in our Flutter application to encapsulate the logic of data access from Firebase Firestore. This decision was driven by our need to keep the application's business logic separate from the data layer. By doing so, we've created a more modular and maintainable codebase. The Repository pattern allowed us to abstract the specifics of Firebase Firestore, making our application more flexible and easier to adapt to changes. This layer acts as a bridge that communicates with the Firestore database, ensuring that data flows smoothly into our app and that our UI components remain agnostic of the data source.
+
+* DTO: We utilized Data Transfer Objects (DTOs) to efficiently transfer data between our application and Firebase Firestore. DTOs helped us streamline the process of fetching data from Firestore and presenting it within our application. By mapping the Firestore documents into our own DTOs, we've gained better control over the data structure and types, making our data handling more type-safe and predictable.
 
 ## Swift Architecture
 

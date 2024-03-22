@@ -232,7 +232,7 @@ https://youtu.be/wSXedHg5oeQ
 ## Swift
 The release for sprint 2 is [here](https://github.com/ISIS3510-202410-Team23/SwiftApp/releases/tag/v1.0.0).
 
-Below you will find the demo: 
+You can find our demo here: 
 
 https://github.com/ISIS3510-202410-Team23/Backend/assets/61592394/10c30606-d426-4894-be8f-5d0ca8a2d226
 

@@ -226,6 +226,9 @@ You can watch our ethics video [here](https://youtu.be/4AgV3jeDcOo) or by clicki
 ## Flutter
 The release for sprint 2 is [here](https://github.com/ISIS3510-202410-Team23/FlutterApp/releases/tag/v1.0.0)
 
+Below you can find the video link to the Demo: 
+https://youtu.be/wSXedHg5oeQ
+
 ## Swift
 The release for sprint 2 is [here](https://github.com/ISIS3510-202410-Team23/SwiftApp/releases/tag/v1.0.0).
 

@@ -159,7 +159,9 @@ Additionally we have our frontend components. First, we have an analytics dashbo
 ## Flutter Architecture
 `❗️TODO: complete`
 
-### Architecture Pattern: For our Flutter application we decided to use BLoC architecture, one of the most used for development of apps in this language. This pattern could be broken down into: UI widgets, BLoC, Domain, and data.
+### Architecture Pattern: 
+
+For our Flutter application we decided to use BLoC architecture, one of the most used for development of apps in this language. This pattern could be broken down into: UI widgets, BLoC, Domain, and data.
 
 1. **UI Widgets**: The UI layer remains responsible for rendering the user interface and capturing user interactions. Once the user interacts with it, this layer triggers events and communicates them to the BLoC components. Additionally it updates the UI based on changes in the application state.
 

@@ -3,7 +3,6 @@ The objective of this second sprint was to start our mobile applications develop
 
 # Table of contents
 
-
 1. [Selected Business Questions](#selected-business-questions)
     - [Type 2: Direct User Improvement](#type-2-direct-user-improvement)
     - [Type 3: New or Deprecated/Updated Features](#type-3-new-or-deprecatedupdated-features)
@@ -87,6 +86,7 @@ This is what the notification looks like:
 
 ![imagen](https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/6f17f460-0458-43e5-aa27-fe1a5842eba4)
 
+[Back to top](#table-of-contents)
 
 # Analytics Pipeline
 You can access the analytics dashboard through the next link:
@@ -138,6 +138,7 @@ spots_categories:
 - A table that associates restaurants (spots) with various food categories.
 - Contains category_id.
 
+[Back to top](#table-of-contents)
 
 # Architectural Design
 
@@ -206,7 +207,7 @@ The following class diagram illustrates the use of the Singleton, DAO and Reposi
    - **Repository**: this pattern is further used to abstract the querying of database information, creating a facade for the ViewModels which use the corresponding repositories. This pattern serves as a mediator between the domain and the data mapping layers (in our case the DAO) and further aids in decoupling the business logic from the views.
    - **Observer**: this pattern is a key part of the MVVM pattern, since it allows for communication between the Views and ViewModels, but it is also has other interesting applications inside our code, like the `LocationService.swift`. The pattern is used for declaring the user location as an observed variable, that other parts of the code can use for getting this location. It needs to be an observable since this sensor is constantly updating, therefore our application components also need to know when the location was updated. This is using the `CoreLocation` framework present in the Core Services layer in the iOS stack.
 
-## List of Implemented Features
+# List of Implemented Features
 1. Location between user and spot on the Browse View (GPS Sensor)
 2. Notification reminding the user to leave a review if they haven’t done so in a while.
    - Answers the following type 2 business question: How many days have passed since the user last left a review? (e.g. 4 days, then it is suitable to suggest the user to write a new review)
@@ -215,12 +216,14 @@ The following class diagram illustrates the use of the Singleton, DAO and Reposi
 5. Authentication with Google
 6. External Service Connection: Firebase Firestore, Cloud Storage. Backend Endpoints
 
+[Back to top](#table-of-contents)
 
 # Ethics video
 You can watch our ethics video [here](https://youtu.be/4AgV3jeDcOo) or by clicking on the image.
 
 <a href="https://youtu.be/4AgV3jeDcOo"> <img width="500" alt="ethics-video" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/1303321c-d1a8-4f14-91c2-f79b5f7d504f"> </a> <br>
 
+[Back to top](#table-of-contents)
 
 # Application Releases & Demos
 
@@ -241,5 +244,5 @@ And a screenshot of the context-aware notification:
 
 ![WhatsApp Image 2024-03-21 at 2 26 41 PM](https://github.com/ISIS3510-202410-Team23/Backend/assets/77981728/4e5bb513-8e46-4271-a4d9-995d47813d2a)
 
-
+[Back to top](#table-of-contents)
 

@@ -206,7 +206,7 @@ You can watch our ethics video [here](https://youtu.be/4AgV3jeDcOo) or by clicki
 # Application Releases & Demos
 
 ## Flutter
-`❗️TODO: complete`
+The release for sprint 2 is [here](https://github.com/ISIS3510-202410-Team23/FlutterApp/releases/tag/v1.0.0)
 
 ## Swift
 The release for sprint 2 is [here](https://github.com/ISIS3510-202410-Team23/SwiftApp/releases/tag/v1.0.0).

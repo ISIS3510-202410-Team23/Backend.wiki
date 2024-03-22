@@ -170,6 +170,10 @@ Additionally we have our frontend components. First, we have an analytics dashbo
 
 
 ### Design Patterns: 
+the following diagram illustrates the use of the service adapter and repository patterns:
+![image](https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/f73916ef-8de3-4c6b-b3b2-bdc3e7d64576)
+
+
 * Service Adapter: We decided to use a service adapter pattern for our login implementation. This allows objects with incompatible interfaces to work together by providing a bridge between them. It promotes code reusability, modularity, and maintainability by allowing new functionality to be integrated with existing code without requiring extensive changes. In our case it allows us to use the authentication services provided by google and firebase as part in our application while not being affected by changes made in our provider's services.
 
 * Repository: We implemented the Repository pattern in our Flutter application to encapsulate the logic of data access from Firebase Firestore. This decision was driven by our need to keep the application's business logic separate from the data layer. By doing so, we've created a more modular and maintainable codebase. The Repository pattern allowed us to abstract the specifics of Firebase Firestore, making our application more flexible and easier to adapt to changes. This layer acts as a bridge that communicates with the Firestore database, ensuring that data flows smoothly into our app and that our UI components remain agnostic of the data source.

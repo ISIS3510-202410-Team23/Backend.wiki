@@ -157,7 +157,7 @@ Additionally we have our frontend components. First, we have an analytics dashbo
 
 
 ## Flutter Architecture
-`❗️TODO: complete`
+![Flutter Architecture Diagram](https://github.com/ISIS3510-202410-Team23/Backend/assets/77993013/41d68a83-e7eb-4ce1-9c5d-27238a6bb2a6)
 
 ### Architecture Pattern: 
 

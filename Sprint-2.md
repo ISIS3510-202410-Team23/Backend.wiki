@@ -164,9 +164,9 @@ Additionally we have our frontend components. First, we have an analytics dashbo
 
 2. **BLoC**: The Business Logic Component (BLoC) layer acts as an intermediary between the UI and Domain layers. It is primarily responsible for managing the application's state and implementing business logic. The Bloc receives events from the UI layer, processes them, and updates the application state accordingly. It may also interact with repositories to fetch or update data as needed.
 
-3. **Domain**: This layer contains repositories responsible for handling data access and storage operations. Each repository abstracts the data source it interacts with, such as databases, APIs, or other external services. Repositories provide methods for querying, fetching, and updating data. The Bloc interacts with repositories to perform data operations required by the application. This layer then is in charge of 
+3. **Domain**: This layer contains repositories responsible for handling data access and storage operations. Each repository abstracts the data it interacts within the data layer. Repositories provide methods for querying, fetching, and updating data. The Bloc interacts with repositories to perform data operations required by the application.
 
-4. **Data**: The data layer allows the repositories to abstract the data collected from data sources such as providers.
+4. **Data**: The data layer handles interactions with external data sources such as databases, APIs, or repositories. It is responsible for fetching, storing, and managing data used by the application.
 
 
 ### Design Patterns:

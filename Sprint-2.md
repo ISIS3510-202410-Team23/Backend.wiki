@@ -79,7 +79,7 @@ This is what the notification looks like:
 ![imagen](https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/2d6a3a2c-6a3a-41d9-a3c7-732d00b4dce5)
 
 
-## What are the highest reviewed restaurants?
+### What are the highest reviewed restaurants?
 - Visualization: Restaurant Review Ratings Table
 - Description: A table shows ratings and averages for each restaurant, offering insights into top-performing establishments.
 - Utility: Helps recognize leading restaurants that excel in customer satisfaction.

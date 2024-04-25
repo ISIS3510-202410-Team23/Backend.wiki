@@ -12,6 +12,10 @@
 3. [Multi-Threading/Concurrency Strategy](#multi-threadingconcurrency-strategy)
 4. [Local Storage Strategy](#local-storage-strategy)
 5. [Caching Strategy](#caching-strategy)
+6. [Ethics Video](#ethics-video)
+7. [Application Releases & Demos](#application-releases--demos)
+    - [Flutter](#flutter)
+    - [Swift](#swift)
 
 # Eventual Connectivity Strategies
 
@@ -30,6 +34,16 @@
 
 # Caching Strategy
 
+# Ethics Video
+You can watch our ethics video [here]() or by clicking on the image.
+
+<a href=""> <img width="500" alt="ethics-video" src=""> </a> <br>
+
+# Application Releases & Demos
+
+## Flutter
+
+## Swift
 
 
 

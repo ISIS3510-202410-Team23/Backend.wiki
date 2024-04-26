@@ -209,6 +209,8 @@ The following class diagram illustrates the use of the Singleton, DAO and Reposi
    - **Repository**: this pattern is further used to abstract the querying of database information, creating a facade for the ViewModels which use the corresponding repositories. This pattern serves as a mediator between the domain and the data mapping layers (in our case the DAO) and further aids in decoupling the business logic from the views.
    - **Observer**: this pattern is a key part of the MVVM pattern, since it allows for communication between the Views and ViewModels, but it is also has other interesting applications inside our code, like the `LocationService.swift`. The pattern is used for declaring the user location as an observed variable, that other parts of the code can use for getting this location. It needs to be an observable since this sensor is constantly updating, therefore our application components also need to know when the location was updated. This is using the `CoreLocation` framework present in the Core Services layer in the iOS stack.
 
+[Back to top](#table-of-contents)
+
 # List of Implemented Features
 1. Location between user and spot on the Browse View (GPS Sensor)
 2. Notification reminding the user to leave a review if they haven’t done so in a while.

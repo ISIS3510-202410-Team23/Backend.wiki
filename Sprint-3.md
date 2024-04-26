@@ -34,8 +34,6 @@ In this sprint we focused on making our app performance aware and making all of 
 
 ### 🆕 What are the 5 most recently searched spots by the user?
 
-[Back to top](#table-of-contents)
-
 ## Type 3: New or Deprecated/Updated Features
 ### What sections of the review are not being filled?
 [Check sprint 2 wiki page](https://github.com/ISIS3510-202410-Team23/Backend/wiki/Sprint-2/#what-sections-of-the-review-are-not-being-filled)
@@ -44,8 +42,6 @@ In this sprint we focused on making our app performance aware and making all of 
 [Check sprint 2 wiki page](https://github.com/ISIS3510-202410-Team23/Backend/wiki/Sprint-2/#how-often-in-a-monthly-period-has-the-user-left-a-review-for-a-food-option)
 
 ### 🆕 How many people have saved restaurants with the bookmarking feature?
-
-[Back to top](#table-of-contents)
 
 ## Type 4: Benefits from Data
 ### What area has the highest concentration of reviewed restaurants? 
@@ -57,8 +53,6 @@ In this sprint we focused on making our app performance aware and making all of 
 ### 🆕 How many unfinished reviews does each spot have?
 
 (This question was originally _How often does a user begin a review and leave it unfinished, i.e they close the app or return to home before submitting?_)
-
-[Back to top](#table-of-contents)
 
 ## Type *: Combination of Types
 ### How many reviews have pictures in them?
@@ -90,8 +84,6 @@ In this sprint we focused on making our app performance aware and making all of 
 * Showing alerts and indicators while the user is in offline mode.
 * We use both online-first strategies (in the Browse and ForYou views) and offline-first (in the Bookmarks view).
 
-[Back to top](#table-of-contents)
-
 ## Caching Strategy
 `❗️TODO: intro`
 1. **Network falling back to cache** when fetching data from the Browse Feed and ForYou. In the first instance, the application will try to get the spots data from the backend service (Firebase), if there is no connection and this data cannot be fetched then the information is retrieved from the cache.  This strategy is relevant here because we want to prioritize having up to date information about the spots the user is browsing.
@@ -99,15 +91,11 @@ In this sprint we focused on making our app performance aware and making all of 
   * Swift: NSCache
   * Flutter: SharedPreferences
 
-[Back to top](#table-of-contents)
-
 ## Multi-Threading/Concurrency Strategy
 `❗️TODO: intro`
 1. [SWIFT] Delegate fetches (of browse and for you data) to other threads so it is done only once (at launch) not each time the user changes tab. – Implemented on top of the existing Browse and For You features  
 2. [SWIFT] If more than 45 seconds have passed, dismiss the sign-in dialog that the GoogleSignIn package uses for showing its UI. (Since this component is not native to our application we couldn’t simply set a timeout, so the sign in flow executes on one thread and the timeout on another, if the latter finishes it first it synchronizes the UI to show the alert and dismiss the view, otherwise the flow continues as normal) – Implemented on top of the existing sign-in feature
 3. [FLUTTER] Fetch the Suggestions list with Futures and Awaits.
-
-[Back to top](#table-of-contents)
 
 ## Local Storage Strategy
 `❗️TODO: intro`

@@ -1,4 +1,3 @@
-`❗️let's not forget that the BQ regarding unifinished reviews changed`
 # Introduction
 `❗️TODO`
 
@@ -25,7 +24,7 @@
 ### How many days have passed since the user last left a review?
 [Check sprint 2 wiki page](https://github.com/ISIS3510-202410-Team23/Backend/wiki/Sprint-2/#how-many-days-have-passed-since-the-user-last-left-a-review)
 
-### 🆕 What are the 5 most recently searched Spots by the user?
+### 🆕 What are the 5 most recently searched spots by the user?
 
 ## Type 3: New or Deprecated/Updated Features
 ### What sections of the review are not being filled?
@@ -44,6 +43,8 @@
 [Check sprint 2 wiki page](https://github.com/ISIS3510-202410-Team23/Backend/wiki/Sprint-2/#what-kind-of-food-are-the-most-reviewed-restaurants-offering)
 
 ### 🆕 How many unfinished reviews does each spot have?
+
+(This question was originally _How often does a user begin a review and leave it unfinished, i.e they close the app or return to home before submitting?_)
 
 
 # Multi-Threading/Concurrency Strategy

@@ -45,6 +45,15 @@ Storage type | N/A
 Stored data type | N/A
 Screenshots | <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/e49a7e49-bbf3-4135-9560-c21c9f7e96f6"> <img height="400" alt="ec-2-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/e49a7e49-bbf3-4135-9560-c21c9f7e96f6"> </a> <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/0eafe9e9-7e22-4a8d-bc6e-ddb37e05c73d"> <img height="400" alt="ec-2-flutter" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/0eafe9e9-7e22-4a8d-bc6e-ddb37e05c73d"> </a> <br> Note: if you click on the images you can view a larger version of them.
 
+Title/ID | Timeout while completing sign in
+-- | --
+Event Description | While the user is completing the sign in flow in the in-app modal connection is lost. The Google UI is left loading without any progress or shows an empty screen
+System Response | The system should detect when users are taking too long to sign and signal if too much time has passed.
+Possible Antipatterns | Stuck progress notification
+Caching and retrieving strategy | N/A
+Storage type | N/A
+Stored data type | N/A
+Screenshots | <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/3a637e94-ff0f-4324-be52-608d6c97ec69"> <img height="400" alt="ec-3-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/3a637e94-ff0f-4324-be52-608d6c97ec69"> </a> `❗️TODO: flutter image` <br> Note: if you click on the images you can view a larger version of them.
 
 
 `❗️TODO: paste table`

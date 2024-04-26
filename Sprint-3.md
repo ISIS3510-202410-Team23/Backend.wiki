@@ -155,7 +155,13 @@ This sprint expands on the last one for implementing specific business questions
 [Check sprint 2 wiki page](https://github.com/ISIS3510-202410-Team23/Backend/wiki/Sprint-2/#how-many-days-have-passed-since-the-user-last-left-a-review)
 
 ### 🆕 What are the 5 most recently searched spots by the user?
-`❗️TODO`
+To enhance the search bar functionality and simplify the process of users finding places they have previously visited, we have decided to incorporate the five most recent searches conducted by the user. Whenever the user searches for a specific restaurant by name, the application will automatically save the search to a list of spots that the user has previously searched for.
+
+Moreover, if the user has conducted prior searches, the search history will be displayed, as illustrated in the following image:
+
+![image](https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/f6082e06-6a1e-4444-93fc-01b9902175a7)
+
+This feature aims to streamline the search experience, allowing users to conveniently access places they have recently looked up.
 
 ## Type 3: New or Deprecated/Updated Features
 ### What sections of the review are not being filled?

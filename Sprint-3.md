@@ -13,7 +13,7 @@ In this sprint we focused on making our app performance aware and making all of 
     3. [Local Storage Strategy](#local-storage-strategy)
     4. [Caching Strategy](#caching-strategy)
 3. [Ethics Video](#ethics-video)
-4. [Application Releases & APKs](#application-releases-&-apks)
+4. [Application Releases & APKs](#application-releases--apks)
     1. [Flutter](#flutter)
     2. [Swift](#swift)
 

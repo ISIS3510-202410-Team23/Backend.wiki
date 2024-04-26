@@ -125,10 +125,17 @@ Possible Antipatterns | Lost content (Lost text), stuck progress notification, B
 Caching and retrieving strategy | N/A
 Storage type | N/A
 Stored data type | N/A
-Screenshots | <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/06848140-159a-47a5-a245-33406092a393"> <img width="231" alt="ec-10-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/06848140-159a-47a5-a245-33406092a393"> </a> `❗️TODO: flutter image` <br> Note: if you click on the images you can view a larger version of them.
+Screenshots | <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/06848140-159a-47a5-a245-33406092a393"> <img height="400" alt="ec-10-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/06848140-159a-47a5-a245-33406092a393"> </a> `❗️TODO: flutter image` <br> Note: if you click on the images you can view a larger version of them.
 
-
-`❗️TODO: paste table`
+Title/ID | Losing connection when using the Reviews View
+-- | --
+Event Description | The user opens the Reviews View when the reviews have been loaded but there is no connection.
+System Response | The system displays a text informing the user that they are offline and the images have a placeholder. When connection is recovered, the image loads once again.
+Possible Antipatterns | Lost content (Lost text), stuck progress notification, Blocked Application
+Caching and retrieving strategy | N/A
+Storage type | N/A
+Stored data type | N/A
+Screenshots | <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/0560b42e-ec0d-4dbb-bc86-e96a7ffa4205"> <img height="400" alt="ec-11-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/0560b42e-ec0d-4dbb-bc86-e96a7ffa4205"> </a> `❗️TODO: flutter image` <br> Note: if you click on the images you can view a larger version of them.
 
 [Back to top](#table-of-contents)
 

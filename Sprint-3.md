@@ -74,8 +74,8 @@
 You can watch our ethics video [here]() or by clicking on the image.
 
 <a href=""> <img width="500" alt="ethics-video" src=""> </a> <br>
-[Back to top](#table-of-contents)
 
+[Back to top](#table-of-contents)
 
 # Application Releases
 ## Flutter

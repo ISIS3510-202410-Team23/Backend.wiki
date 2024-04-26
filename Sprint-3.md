@@ -55,6 +55,18 @@ Storage type | N/A
 Stored data type | N/A
 Screenshots | <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/3a637e94-ff0f-4324-be52-608d6c97ec69"> <img height="400" alt="ec-3-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/3a637e94-ff0f-4324-be52-608d6c97ec69"> </a> `❗️TODO: flutter image` <br> Note: if you click on the images you can view a larger version of them.
 
+*This scenario was implemented as part of a multi-threading strategy in Swift
+
+Title/ID | Losing connection when trying to post a review
+-- | --
+Event Description | The user is creating a review and loses connection when attempting to post it.
+System Response | System should verify device connection before attempting to post a review. When there isn’t the review is saved locally and the user is notified that it will be uploaded later.
+Possible Antipatterns | Stuck progress notification (NNPPA), Blocked Application
+Caching and retrieving strategy | N/A
+Storage type | Local > Private > DB
+Stored data type | SQLite row in tableImage file
+Screenshots | <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/f0a376ee-ac09-4e33-8d21-0b71d4a3e343"> <img height="400" alt="ec-4-1-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/f0a376ee-ac09-4e33-8d21-0b71d4a3e343"> </a> <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/2ef5febb-65ff-45b3-b5bf-72d91f04e077"> <img height="400" alt="ec-4-2-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/2ef5febb-65ff-45b3-b5bf-72d91f04e077"> </a> `❗️TODO: flutter images` <br> Note: if you click on the images you can view a larger version of them.
+
 
 `❗️TODO: paste table`
 

@@ -4,18 +4,18 @@
 # Table of contents
 
 1. [List of Implemented Features](#list-of-implemented-features)
-    - [Eventual Connectivity Strategies](#eventual-connectivity-strategies)
+    1. [Eventual Connectivity Strategies](#eventual-connectivity-strategies)
 2. [Selected Business Questions](#selected-business-questions)
-    - [Type 2: Direct User Improvement](#type-2-direct-user-improvement)
-    - [Type 3: New or Deprecated/Updated Features](#type-3-new-or-deprecatedupdated-features)
-    - [Type 4: Benefits from Data](#type-4-benefits-from-data)
+    1. [Type 2: Direct User Improvement](#type-2-direct-user-improvement)
+    2. [Type 3: New or Deprecated/Updated Features](#type-3-new-or-deprecatedupdated-features)
+    3. [Type 4: Benefits from Data](#type-4-benefits-from-data)
 3. [Multi-Threading/Concurrency Strategy](#multi-threadingconcurrency-strategy)
 4. [Local Storage Strategy](#local-storage-strategy)
 5. [Caching Strategy](#caching-strategy)
 6. [Ethics Video](#ethics-video)
 7. [Application Releases](#application-releases)
-    - [Flutter](#flutter)
-    - [Swift](#swift)
+    1. [Flutter](#flutter)
+    2. [Swift](#swift)
 
 # List of Implemented Features
 `❗️TODO: intro`

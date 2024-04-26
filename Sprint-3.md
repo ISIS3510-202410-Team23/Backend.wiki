@@ -95,7 +95,18 @@ Possible Antipatterns | Lost content (lost text), Blocked Application
 Caching and retrieving strategy | Cached on a network response
 Storage type | Local > Private > Storage > Cache
 Stored data type | Array of Spots
-Screenshots | <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/3c8b2290-e42a-45a2-b895-fc133a085341"> <img height="400" alt="ec-7-1-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/3c8b2290-e42a-45a2-b895-fc133a085341"> </a> <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/f94a2590-5917-4b14-95ed-961ca531386f"> <img height="400" alt="ec-7-2-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/f94a2590-5917-4b14-95ed-961ca531386f"> </a> <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/d5d0ade5-6a0e-43fa-a264-7d57b824131c"> <img height="400" alt="ec-7-1-flutter" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/d5d0ade5-6a0e-43fa-a264-7d57b824131c"> </a> <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/51ea8745-25b9-4194-9fa7-84f38c3b137d"> <img height="400" alt="ec-7-2-flutter" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/51ea8745-25b9-4194-9fa7-84f38c3b137d"> </a> <br> Note: if you click on the images you can view a larger version of them.
+Screenshots | <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/3c8b2290-e42a-45a2-b895-fc133a085341"> <img height="400" alt="ec-7-1-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/3c8b2290-e42a-45a2-b895-fc133a085341"> </a> <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/f94a2590-5917-4b14-95ed-961ca531386f"> <img height="400" alt="ec-7-2-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/f94a2590-5917-4b14-95ed-961ca531386f"> </a> <br> <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/d5d0ade5-6a0e-43fa-a264-7d57b824131c"> <img height="400" alt="ec-7-1-flutter" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/d5d0ade5-6a0e-43fa-a264-7d57b824131c"> </a> <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/51ea8745-25b9-4194-9fa7-84f38c3b137d"> <img height="400" alt="ec-7-2-flutter" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/51ea8745-25b9-4194-9fa7-84f38c3b137d"> </a> <br> Note: if you click on the images you can view a larger version of them.
+
+Title/ID | Losing connection when using the Bookmarks View
+-- | --
+Event Description | The user navigates to the Bookmarks View or is using it when they lose connection.
+System Response | The system continues showing the information which is already in cache.
+Possible Antipatterns | Lost content (lost text), Blocked Application
+Caching and retrieving strategy | Cache falling back to network
+Storage type | Local > Private > Storage > Cache & Preferences
+Stored data type | Array of Spots
+Screenshots | <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/5bffab1c-7f13-4ff0-b581-fd6610414f4c"> <img height="400" alt="ec-8-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/5bffab1c-7f13-4ff0-b581-fd6610414f4c"> </a> <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/3403ebe0-9c55-404d-8d92-431d90400097"> <img height="400" alt="ec-8-flutter" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/3403ebe0-9c55-404d-8d92-431d90400097"> </a> <br> Note: if you click on the images you can view a larger version of them.
+
 
 
 `❗️TODO: paste table`

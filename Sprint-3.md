@@ -158,8 +158,7 @@ This sprint expands on the last one for implementing specific business questions
 To enhance the search bar functionality and simplify the process of users finding places they have previously visited, we have decided to incorporate the five most recent searches conducted by the user. Whenever the user searches for a specific restaurant by name, the application will automatically save the search to a list of spots that the user has previously searched for.
 
 Moreover, if the user has conducted prior searches, the search history will be displayed, as illustrated in the following image:
-
-![image](https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/f6082e06-6a1e-4444-93fc-01b9902175a7)
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/f6082e06-6a1e-4444-93fc-01b9902175a7"> <img height="400"  src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/f6082e06-6a1e-4444-93fc-01b9902175a7"> </a>
 
 This feature aims to streamline the search experience, allowing users to conveniently access places they have recently looked up.
 

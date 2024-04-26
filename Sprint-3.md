@@ -13,7 +13,7 @@ In this sprint we focused on making our app performance aware and making all of 
     3. [Local Storage Strategy](#local-storage-strategy)
     4. [Caching Strategy](#caching-strategy)
 3. [Ethics Video](#ethics-video)
-4. [Application Releases](#application-releases)
+4. [Application Releases & APKs](#application-releases-&-apks)
     1. [Flutter](#flutter)
     2. [Swift](#swift)
 
@@ -85,12 +85,14 @@ You can watch our ethics video [here](https://www.youtube.com/watch?v=1CRdcgHZUf
 
 [Back to top](#table-of-contents)
 
-# Application Releases
+# Application Releases & APKs
 ## Flutter
-The release for sprint 3 is [here](). `❗️TODO`
+- **Release:** The release for sprint 3 is [here](). `❗️TODO`
+- **APK:** The APK for sprirnt 3 is [here](). `❗️TODO`
 
 ## Swift
-The release for sprint 3 is [here](https://github.com/ISIS3510-202410-Team23/SwiftApp/releases/tag/v2.0.0).
+- **Release:** The release for sprint 3 is [here](https://github.com/ISIS3510-202410-Team23/SwiftApp/releases/tag/v2.0.0).
+- **APK:** Pending instructions by lecturers or TAs.
 
 [Back to top](#table-of-contents)
 

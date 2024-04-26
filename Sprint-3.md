@@ -25,6 +25,18 @@ Eventual connectivity refers to handling connectivity issues in mobile apps, whe
 
 In this section we detail eventual connectivity scenarios, which are possible situations a user can experiment in which the connection is lost. Following the guidelines on how to present eventual connectivity scenarios given in MS10, the following section details every scenario that we implemented on our apps, with screenshots on both Swift and Flutter applications. 
 
+Title/ID | Trying to login with google without connection
+-- | --
+Event Description | User must login (with Google) but has no connection.
+System Response | System should verify device connection before redirecting the user to the google login, block the sign in button and show a message.
+Possible Antipatterns | Redirecting without connectivity check (RWPC)
+Caching and retrieving strategy | N/A
+Storage type | N/A
+Stored data type | N/A
+Screenshots | <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/f59e77f0-6b22-43dc-aa1a-307e94f19bfa"> <img height="400" alt="ec-1-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/f59e77f0-6b22-43dc-aa1a-307e94f19bfa"> </a> <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/c3e63c53-a04c-4c8d-b68c-f88b2e079f59"> <img height="400" alt="ec-1-flutter" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/c3e63c53-a04c-4c8d-b68c-f88b2e079f59"> </a>
+
+
+
 `❗️TODO: paste table`
 
 [Back to top](#table-of-contents)

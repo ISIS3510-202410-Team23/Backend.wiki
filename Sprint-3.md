@@ -66,6 +66,10 @@ In this sprint we focused on making our app performance aware and making all of 
 
 ## Eventual Connectivity Strategies
 `❗️TODO: intro`
+* At launch time (background fetch): When the application starts, spots for the BrowseView and ForYouView  are fetched from the backend to be stored in cache and be shown to the user as soon as they are retrieved.
+* Pull (on user demand): the detailed data of spots (including reviews) is fetched once the user navigates to the spot detail view.
+* Showing alerts and indicators while the user is in offline mode.
+* We use both online-first strategies (in the Browse and ForYou views) and offline-first (in the Bookmarks view).
 
 ## Caching Strategy
 `❗️TODO: intro`

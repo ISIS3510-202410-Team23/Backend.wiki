@@ -22,6 +22,8 @@
 ## Eventual Connectivity Strategies
 `❗️TODO: intro`
 
+[Back to top](#table-of-contents)
+
 # Selected Business Questions
 `❗️TODO: intro`
 
@@ -51,19 +53,29 @@
 
 (This question was originally _How often does a user begin a review and leave it unfinished, i.e they close the app or return to home before submitting?_)
 
+[Back to top](#table-of-contents)
+
 # Multi-Threading/Concurrency Strategy
 `❗️TODO: intro`
+
+[Back to top](#table-of-contents)
 
 # Local Storage Strategy
 `❗️TODO: intro`
 
+[Back to top](#table-of-contents)
+
 # Caching Strategy
 `❗️TODO: intro`
+
+[Back to top](#table-of-contents)
 
 # Ethics Video
 You can watch our ethics video [here]() or by clicking on the image.
 
 <a href=""> <img width="500" alt="ethics-video" src=""> </a> <br>
+[Back to top](#table-of-contents)
+
 
 # Application Releases
 ## Flutter
@@ -72,7 +84,7 @@ The release for sprint 3 is [here]().
 ## Swift
 The release for sprint 3 is [here](https://github.com/ISIS3510-202410-Team23/SwiftApp/releases/tag/v2.0.0).
 
-
+[Back to top](#table-of-contents)
 
 
 

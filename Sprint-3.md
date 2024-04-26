@@ -66,12 +66,11 @@ You can watch our ethics video [here]() or by clicking on the image.
 <a href=""> <img width="500" alt="ethics-video" src=""> </a> <br>
 
 # Application Releases
-`❗️TODO: intro`
-
 ## Flutter
+The release for sprint 3 is [here]().
 
 ## Swift
-
+The release for sprint 3 is [here](https://github.com/ISIS3510-202410-Team23/SwiftApp/releases/tag/v2.0.0).
 
 
 

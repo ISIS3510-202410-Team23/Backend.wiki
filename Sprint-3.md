@@ -55,7 +55,7 @@ Storage type | N/A
 Stored data type | N/A
 Screenshots | <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/3a637e94-ff0f-4324-be52-608d6c97ec69"> <img height="400" alt="ec-3-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/3a637e94-ff0f-4324-be52-608d6c97ec69"> </a> `❗️TODO: flutter image` <br> Note: if you click on the images you can view a larger version of them.
 
-*This scenario was implemented as part of a multi-threading strategy in Swift
+<!-- *This scenario was implemented as part of a multi-threading strategy in Swift -->
 
 Title/ID | Losing connection when trying to post a review
 -- | --

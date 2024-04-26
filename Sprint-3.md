@@ -79,7 +79,7 @@ You can watch our ethics video [here]() or by clicking on the image.
 
 # Application Releases
 ## Flutter
-The release for sprint 3 is [here]().
+The release for sprint 3 is [here](). `❗️TODO`
 
 ## Swift
 The release for sprint 3 is [here](https://github.com/ISIS3510-202410-Team23/SwiftApp/releases/tag/v2.0.0).

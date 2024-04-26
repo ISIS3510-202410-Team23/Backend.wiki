@@ -4,22 +4,22 @@ The objective of this second sprint was to start our mobile applications develop
 # Table of contents
 
 1. [Selected Business Questions](#selected-business-questions)
-    - [Type 2: Direct User Improvement](#type-2-direct-user-improvement)
-    - [Type 3: New or Deprecated/Updated Features](#type-3-new-or-deprecatedupdated-features)
-    - [Type 4: Benefits from Data](#type-4-benefits-from-data)
-    - [Type *: Combination of Types](#type--combination-of-types)
+    1. [Type 2: Direct User Improvement](#type-2-direct-user-improvement)
+    2. [Type 3: New or Deprecated/Updated Features](#type-3-new-or-deprecatedupdated-features)
+    3. [Type 4: Benefits from Data](#type-4-benefits-from-data)
+    4. [Type *: Combination of Types](#type--combination-of-types)
 2. [Analytics Pipeline](#analytics-pipeline)
-    - [Overview](#overview)
-    - [Pipeline Design and Process](#pipeline-design-and-process)
+    1. [Overview](#overview)
+    2. [Pipeline Design and Process](#pipeline-design-and-process)
 3. [Architectural Design](#architectural-design)
-    - [System Architecture](#system-architecture)
-    - [Flutter Architecture](#flutter-architecture)
-    - [Swift Architecture](#swift-architecture)
+    1. [System Architecture](#system-architecture)
+    2. [Flutter Architecture](#flutter-architecture)
+    3. [Swift Architecture](#swift-architecture)
 4. [List of Implemented Features](#list-of-implemented-features)
 5. [Ethics Video](#ethics-video)
 6. [Application Releases & Demos](#application-releases--demos)
-    - [Flutter](#flutter)
-    - [Swift](#swift)
+    1. [Flutter](#flutter)
+    2. [Swift](#swift)
 
 
 # Selected Business Questions

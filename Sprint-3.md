@@ -4,7 +4,7 @@
 # Table of contents
 
 1. [List of Implemented Features](#list-of-implemented-features)
-   1. [Eventual Connectivity Strategies](#eventual-connectivity-strategies)
+    - [Eventual Connectivity Strategies](#eventual-connectivity-strategies)
 2. [Selected Business Questions](#selected-business-questions)
     - [Type 2: Direct User Improvement](#type-2-direct-user-improvement)
     - [Type 3: New or Deprecated/Updated Features](#type-3-new-or-deprecatedupdated-features)

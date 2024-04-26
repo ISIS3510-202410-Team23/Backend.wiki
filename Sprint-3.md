@@ -67,6 +67,16 @@ Storage type | Local > Private > DB
 Stored data type | SQLite row in tableImage file
 Screenshots | <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/f0a376ee-ac09-4e33-8d21-0b71d4a3e343"> <img height="400" alt="ec-4-1-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/f0a376ee-ac09-4e33-8d21-0b71d4a3e343"> </a> <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/2ef5febb-65ff-45b3-b5bf-72d91f04e077"> <img height="400" alt="ec-4-2-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/2ef5febb-65ff-45b3-b5bf-72d91f04e077"> </a> `❗️TODO: flutter images` <br> Note: if you click on the images you can view a larger version of them.
 
+Title/ID | Losing connection when navigating from browse to detail
+-- | --
+Event Description | Before or while the user is navigating from the list view of spots (ie. Browse, ForYou or Bookmarks) they lose connection and the data from spots detail (reviews, stats, etc.) cannot be fetched
+System Response | The system continues to show the offline indicator at the top of the spot detail and hides the blank information. Instead of the information a message is shown regarding the fact that spot details cannot be fetched.
+Possible Antipatterns | Lost content (blank map, lost text), Blocked Application
+Caching and retrieving strategy | N/A
+Storage type | N/A
+Stored data type | N/A
+Screenshots | <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/bfd9ebb5-89b5-4d8f-8088-48a545b86556"> <img height="400" alt="ec-5-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/bfd9ebb5-89b5-4d8f-8088-48a545b86556"> </a> ❗️TODO: flutter image` <br> Note: if you click on the images you can view a larger version of them.
+
 
 `❗️TODO: paste table`
 

@@ -3,38 +3,20 @@ In this sprint we focused on making our app performance aware and making all of 
 
 # Table of contents
 
-1. [List of Implemented Features](#list-of-implemented-features)
-    1. [Eventual Connectivity Strategies](#eventual-connectivity-strategies)
-2. [Selected Business Questions](#selected-business-questions)
+1. [Selected Business Questions](#selected-business-questions)
     1. [Type 2: Direct User Improvement](#type-2-direct-user-improvement)
     2. [Type 3: New or Deprecated/Updated Features](#type-3-new-or-deprecatedupdated-features)
     3. [Type 4: Benefits from Data](#type-4-benefits-from-data)
-3. [Multi-Threading/Concurrency Strategy](#multi-threadingconcurrency-strategy)
-4. [Local Storage Strategy](#local-storage-strategy)
-5. [Caching Strategy](#caching-strategy)
-6. [Ethics Video](#ethics-video)
-7. [Application Releases](#application-releases)
+2. [List of Implemented Features](#list-of-implemented-features)
+    1. [Eventual Connectivity Strategies](#eventual-connectivity-strategies)
+    2. [Multi-Threading/Concurrency Strategy](#multi-threadingconcurrency-strategy)
+    3. [Local Storage Strategy](#local-storage-strategy)
+    4. [Caching Strategy](#caching-strategy)
+3. [Ethics Video](#ethics-video)
+4. [Application Releases](#application-releases)
     1. [Flutter](#flutter)
     2. [Swift](#swift)
 
-# List of Implemented Features
-
-* Location between user and spot on the Browse View (GPS Sensor)
-* Notification reminding the user to leave a review if they haven’t done so in a while.
-* Answers the following type 2 business question: How many days have passed since the user last left a review? (e.g. 4 days, then it is suitable to suggest the user to write a new review)
-* Notification when the user is on campus and it is lunchtime suggesting to find a spot for lunch on the app. (Context-aware, GPS usage)
-* For You page of recommended spots (Smart feature)
-* Authentication with Google
-* External Service Connection: Firebase Firestore, Cloud Storage. Backend Endpoints
-* 🆕 Drafting of spot reviews: users can leave a review unfinished and choose to save it in local storage. This draft can be used to re-fill in data if they chose to make a new review.
-* 🆕 Bookmarks View + Functionality. Users can now bookmark their favorite spots and see them in the Bookmarks Tab. The chosen ones are saved in local storage (just the IDs). The details are saved in cache.
-* 🆕 Dedicated view for showing profile related data + sign out button
-
-
-## Eventual Connectivity Strategies
-`❗️TODO: intro`
-
-[Back to top](#table-of-contents)
 
 # Selected Business Questions
 `❗️TODO: intro`
@@ -67,17 +49,35 @@ In this sprint we focused on making our app performance aware and making all of 
 
 [Back to top](#table-of-contents)
 
-# Multi-Threading/Concurrency Strategy
+# List of Implemented Features
+
+* Location between user and spot on the Browse View (GPS Sensor)
+* Notification reminding the user to leave a review if they haven’t done so in a while.
+* Answers the following type 2 business question: How many days have passed since the user last left a review? (e.g. 4 days, then it is suitable to suggest the user to write a new review)
+* Notification when the user is on campus and it is lunchtime suggesting to find a spot for lunch on the app. (Context-aware, GPS usage)
+* For You page of recommended spots (Smart feature)
+* Authentication with Google
+* External Service Connection: Firebase Firestore, Cloud Storage. Backend Endpoints
+* 🆕 Drafting of spot reviews: users can leave a review unfinished and choose to save it in local storage. This draft can be used to re-fill in data if they chose to make a new review.
+* 🆕 Bookmarks View + Functionality. Users can now bookmark their favorite spots and see them in the Bookmarks Tab. The chosen ones are saved in local storage (just the IDs). The details are saved in cache.
+* 🆕 Dedicated view for showing profile related data + sign out button
+
+## Eventual Connectivity Strategies
 `❗️TODO: intro`
 
 [Back to top](#table-of-contents)
 
-# Local Storage Strategy
+## Multi-Threading/Concurrency Strategy
 `❗️TODO: intro`
 
 [Back to top](#table-of-contents)
 
-# Caching Strategy
+## Local Storage Strategy
+`❗️TODO: intro`
+
+[Back to top](#table-of-contents)
+
+## Caching Strategy
 `❗️TODO: intro`
 
 [Back to top](#table-of-contents)

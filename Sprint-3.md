@@ -87,6 +87,15 @@ Storage type | N/A
 Stored data type | N/A
 Screenshots | <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/fb3cfe15-77a0-49b0-849d-a6c807aa180c"> <img height="400" alt="ec-6-1-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/fb3cfe15-77a0-49b0-849d-a6c807aa180c"> </a> <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/6d00ca64-af91-49a1-a1a7-9f3d01722d32"> <img height="400" alt="ec-6-2-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/6d00ca64-af91-49a1-a1a7-9f3d01722d32"> </a> `❗️TODO: flutter images` <br> Note: if you click on the images you can view a larger version of them.
 
+Title/ID | User loses connection at any point in the app, but won’t lose content
+-- | --
+Event Description | When using the app and after getting an alert that the application is offline, the information displayed should not get lost
+System Response | System will cache all of the spots on a network response, so when it is offline the app can easily fallback to cache when needed.
+Possible Antipatterns | Lost content (lost text), Blocked Application
+Caching and retrieving strategy | Cached on a network response
+Storage type | Local > Private > Storage > Cache
+Stored data type | Array of Spots
+Screenshots | <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/3c8b2290-e42a-45a2-b895-fc133a085341"> <img height="400" alt="ec-7-1-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/3c8b2290-e42a-45a2-b895-fc133a085341"> </a> <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/f94a2590-5917-4b14-95ed-961ca531386f"> <img height="400" alt="ec-7-2-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/f94a2590-5917-4b14-95ed-961ca531386f"> </a> <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/d5d0ade5-6a0e-43fa-a264-7d57b824131c"> <img height="400" alt="ec-7-1-flutter" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/d5d0ade5-6a0e-43fa-a264-7d57b824131c"> </a> <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/51ea8745-25b9-4194-9fa7-84f38c3b137d"> <img height="400" alt="ec-7-2-flutter" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/51ea8745-25b9-4194-9fa7-84f38c3b137d"> </a> <br> Note: if you click on the images you can view a larger version of them.
 
 
 `❗️TODO: paste table`

@@ -65,7 +65,7 @@ Possible Antipatterns | Stuck progress notification (NNPPA), Blocked Application
 Caching and retrieving strategy | N/A
 Storage type | Local > Private > DB
 Stored data type | SQLite row in tableImage file
-Screenshots | <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/f0a376ee-ac09-4e33-8d21-0b71d4a3e343"> <img height="400" alt="ec-4-1-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/f0a376ee-ac09-4e33-8d21-0b71d4a3e343"> </a> <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/2ef5febb-65ff-45b3-b5bf-72d91f04e077"> <img height="400" alt="ec-4-2-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/2ef5febb-65ff-45b3-b5bf-72d91f04e077"> </a> `❗️TODO: flutter images` <br> Note: if you click on the images you can view a larger version of them.
+Screenshots | <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/f0a376ee-ac09-4e33-8d21-0b71d4a3e343"> <img height="400" alt="ec-4-1-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/f0a376ee-ac09-4e33-8d21-0b71d4a3e343"> </a> <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/2ef5febb-65ff-45b3-b5bf-72d91f04e077"> <img height="400" alt="ec-4-2-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/2ef5febb-65ff-45b3-b5bf-72d91f04e077"> </a> <br> `❗️TODO: flutter images` <br> Note: if you click on the images you can view a larger version of them.
 
 Title/ID | Losing connection when navigating from browse to detail
 -- | --
@@ -85,7 +85,7 @@ Possible Antipatterns | Blocked Application
 Caching and retrieving strategy | N/A
 Storage type | N/A
 Stored data type | N/A
-Screenshots | <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/fb3cfe15-77a0-49b0-849d-a6c807aa180c"> <img height="400" alt="ec-6-1-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/fb3cfe15-77a0-49b0-849d-a6c807aa180c"> </a> <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/6d00ca64-af91-49a1-a1a7-9f3d01722d32"> <img height="400" alt="ec-6-2-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/6d00ca64-af91-49a1-a1a7-9f3d01722d32"> </a> `❗️TODO: flutter images` <br> Note: if you click on the images you can view a larger version of them.
+Screenshots | <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/fb3cfe15-77a0-49b0-849d-a6c807aa180c"> <img height="400" alt="ec-6-1-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/fb3cfe15-77a0-49b0-849d-a6c807aa180c"> </a> <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/6d00ca64-af91-49a1-a1a7-9f3d01722d32"> <img height="400" alt="ec-6-2-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/6d00ca64-af91-49a1-a1a7-9f3d01722d32"> </a> <br> `❗️TODO: flutter images` <br> Note: if you click on the images you can view a larger version of them.
 
 Title/ID | User loses connection at any point in the app, but won’t lose content
 -- | --
@@ -106,6 +106,16 @@ Caching and retrieving strategy | Cache falling back to network
 Storage type | Local > Private > Storage > Cache & Preferences
 Stored data type | Array of Spots
 Screenshots | <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/5bffab1c-7f13-4ff0-b581-fd6610414f4c"> <img height="400" alt="ec-8-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/5bffab1c-7f13-4ff0-b581-fd6610414f4c"> </a> <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/3403ebe0-9c55-404d-8d92-431d90400097"> <img height="400" alt="ec-8-flutter" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/3403ebe0-9c55-404d-8d92-431d90400097"> </a> <br> Note: if you click on the images you can view a larger version of them.
+
+Title/ID | Losing connection when using the Spot Detail View
+-- | --
+Event Description | The user navigates to the Spot Detail View or is using it when they lose connection.
+System Response | The system displays a text informing the user that they are offline. If the spot detail information hasn’t been loaded then it encourages them get back online, and if it has
+Possible Antipatterns | Lost content (Lost text), stuck progress notification, Blocked Application
+Caching and retrieving strategy | N/A
+Storage type | N/A
+Stored data type | N/A
+Screenshots | <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/dd5581f5-6e9e-45b9-bc3f-eeb0fc26d4af"> <img height="400" alt="ec-9-1-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/dd5581f5-6e9e-45b9-bc3f-eeb0fc26d4af"> </a> <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/4361b0fa-e093-4497-9b03-fa29b9261b23"> <img height="400" alt="ec-9-2-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/4361b0fa-e093-4497-9b03-fa29b9261b23"> </a> <br> `❗️TODO: flutter images` <br> Note: if you click on the images you can view a larger version of them.
 
 
 
@@ -223,6 +233,3 @@ You can watch our ethics video [here](https://www.youtube.com/watch?v=1CRdcgHZUf
 - **APK:** Pending instructions by lecturers or TAs.
 
 [Back to top](#table-of-contents)
-
-
-

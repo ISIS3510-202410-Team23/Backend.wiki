@@ -13,7 +13,7 @@
 4. [Local Storage Strategy](#local-storage-strategy)
 5. [Caching Strategy](#caching-strategy)
 6. [Ethics Video](#ethics-video)
-7. [Application Releases & Demos](#application-releases--demos)
+7. [Application Releases](#application-releases)
     - [Flutter](#flutter)
     - [Swift](#swift)
 
@@ -39,7 +39,7 @@ You can watch our ethics video [here]() or by clicking on the image.
 
 <a href=""> <img width="500" alt="ethics-video" src=""> </a> <br>
 
-# Application Releases & Demos
+# Application Releases
 
 ## Flutter
 

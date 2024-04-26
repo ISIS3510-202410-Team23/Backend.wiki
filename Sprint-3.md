@@ -236,7 +236,10 @@ Concurrency is important to avoid overloading the main thread of execution. In F
 
 1. [SWIFT] Delegate fetches (of browse and for you data) to other threads so it is done only once (at launch) not each time the user changes tab. – Implemented on top of the existing Browse and For You features  
 2. [SWIFT] If more than 45 seconds have passed, dismiss the sign-in dialog that the GoogleSignIn package uses for showing its UI. (Since this component is not native to our application we couldn’t simply set a timeout, so the sign in flow executes on one thread and the timeout on another, if the latter finishes it first it synchronizes the UI to show the alert and dismiss the view, otherwise the flow continues as normal) – Implemented on top of the existing sign-in feature
-3. [FLUTTER] Fetch the Suggestions list with Futures and Awaits.
+3. [FLUTTER] Due to Flutter's nature we were unable to develop multithreading strategies. After speaking with our lecturer, we were informed that we could do asynchronous programming instead of multithreading. 
+Most of our tasks utilize this type of programming, for example we fetch the Suggestions list for the search bar with Futures and Awaits. 
+
+Futures and async/await work together to handle asynchronous operations without blocking your program. Futures represent the eventual result of an asynchronous task, while async/await functions allow your code to continue running other tasks while waiting for the future to complete, making asynchronous programming more readable and efficient. Flutter uses asynchronous programming (Futures, async/await) to keep your app responsive during potentially slow tasks (network, files). This avoids blocking the UI thread, which would cause lag and a bad user experience. By using Asynchronous programming we allow these tasks to run in the background while the UI stays smooth and interactive.
 
 ## Local Storage Strategy
 

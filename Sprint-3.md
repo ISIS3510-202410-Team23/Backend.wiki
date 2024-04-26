@@ -3,7 +3,8 @@
 
 # Table of contents
 
-1. [Eventual Connectivity Strategies](#eventual-connectivity-strategies)
+1. [List of Implemented Features](#list-of-implemented-features)
+   1. [Eventual Connectivity Strategies](#eventual-connectivity-strategies)
 2. [Selected Business Questions](#selected-business-questions)
     - [Type 2: Direct User Improvement](#type-2-direct-user-improvement)
     - [Type 3: New or Deprecated/Updated Features](#type-3-new-or-deprecatedupdated-features)
@@ -16,7 +17,8 @@
     - [Flutter](#flutter)
     - [Swift](#swift)
 
-# Eventual Connectivity Strategies
+# List of Implemented Features
+## Eventual Connectivity Strategies
 
 # Selected Business Questions
 

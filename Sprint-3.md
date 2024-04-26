@@ -33,7 +33,17 @@ Possible Antipatterns | Redirecting without connectivity check (RWPC)
 Caching and retrieving strategy | N/A
 Storage type | N/A
 Stored data type | N/A
-Screenshots | <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/f59e77f0-6b22-43dc-aa1a-307e94f19bfa"> <img height="400" alt="ec-1-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/f59e77f0-6b22-43dc-aa1a-307e94f19bfa"> </a> <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/c3e63c53-a04c-4c8d-b68c-f88b2e079f59"> <img height="400" alt="ec-1-flutter" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/c3e63c53-a04c-4c8d-b68c-f88b2e079f59"> </a>
+Screenshots | <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/f59e77f0-6b22-43dc-aa1a-307e94f19bfa"> <img height="400" alt="ec-1-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/f59e77f0-6b22-43dc-aa1a-307e94f19bfa"> </a> <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/c3e63c53-a04c-4c8d-b68c-f88b2e079f59"> <img height="400" alt="ec-1-flutter" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/c3e63c53-a04c-4c8d-b68c-f88b2e079f59"> </a> <br> Note: if you click on the images you can view a larger version of them.
+
+Title/ID | Alert when app loses connection
+-- | --
+Event Description | User is using the app and connection is lost
+System Response | System sends an alert to the user and continuously displays an offline indicator.
+Possible Antipatterns | Lost content (Lost text), stuck progress notification, Blocked Application
+Caching and retrieving strategy | N/A
+Storage type | N/A
+Stored data type | N/A
+Screenshots | <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/e49a7e49-bbf3-4135-9560-c21c9f7e96f6"> <img height="400" alt="ec-2-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/e49a7e49-bbf3-4135-9560-c21c9f7e96f6"> </a> <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/0eafe9e9-7e22-4a8d-bc6e-ddb37e05c73d"> <img height="400" alt="ec-2-flutter" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/0eafe9e9-7e22-4a8d-bc6e-ddb37e05c73d"> </a> <br> Note: if you click on the images you can view a larger version of them.
 
 
 

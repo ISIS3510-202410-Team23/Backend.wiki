@@ -9,9 +9,10 @@ In this sprint we focused on making our app performance aware and making all of 
     3. [Type 4: Benefits from Data](#type-4-benefits-from-data)
 2. [List of Implemented Features](#list-of-implemented-features)
     1. [Eventual Connectivity Strategies](#eventual-connectivity-strategies)
-    2. [Multi-Threading/Concurrency Strategy](#multi-threadingconcurrency-strategy)
-    3. [Local Storage Strategy](#local-storage-strategy)
-    4. [Caching Strategy](#caching-strategy)
+    2. [Caching Strategy](#caching-strategy)
+    3. [Multi-Threading/Concurrency Strategy](#multi-threadingconcurrency-strategy)
+    4. [Local Storage Strategy](#local-storage-strategy)
+
 3. [Ethics Video](#ethics-video)
 4. [Application Releases & APKs](#application-releases--apks)
     1. [Flutter](#flutter)
@@ -66,15 +67,31 @@ In this sprint we focused on making our app performance aware and making all of 
 ## Eventual Connectivity Strategies
 `❗️TODO: intro`
 
+## Caching Strategy
+`❗️TODO: intro`
+1. **Network falling back to cache** when fetching data from the Browse Feed and ForYou. In the first instance, the application will try to get the spots data from the backend service (Firebase), if there is no connection and this data cannot be fetched then the information is retrieved from the cache.  This strategy is relevant here because we want to prioritize having up to date information about the spots the user is browsing.
+2. **Cache falling back to the network** when fetching data for the Browse View, the application first checks if data is available in the cache, if so this the data that is fetched to be displayed. If there is no cached data then the information regarding the saved bookmarks is fetched from the backend service (Firebase). Here it is not as important to have the latest data but rather that it is available regardless of connection for the user.
+  * Swift: NSCache
+  * Flutter: SharedPreferences
+
 ## Multi-Threading/Concurrency Strategy
 `❗️TODO: intro`
+1. [SWIFT] Delegate fetches (of browse and for you data) to other threads so it is done only once (at launch) not each time the user changes tab. – Implemented on top of the existing Browse and For You features  
+2. [SWIFT] If more than 45 seconds have passed, dismiss the sign-in dialog that the GoogleSignIn package uses for showing its UI. (Since this component is not native to our application we couldn’t simply set a timeout, so the sign in flow executes on one thread and the timeout on another, if the latter finishes it first it synchronizes the UI to show the alert and dismiss the view, otherwise the flow continues as normal) – Implemented on top of the existing sign-in feature
+3. [FLUTTER] Fetch the Suggestions list with Futures and Awaits.
 
 
 ## Local Storage Strategy
 `❗️TODO: intro`
-
-## Caching Strategy
-`❗️TODO: intro`
+1. **DB:** the application saves drafts of reviews to a local SQLite database and the images within App-Specific files. Implemented with the feature of drafting of spot reviews:
+   * Swift: SQLite (Package to access local db) + FileManager (Image File) 
+   * Flutter: SQLite (Package to access local db)
+2. **Preference:** the application saves the IDs of the spots that have been bookmarked by the user in the Preferences – Implemented with the Bookmarks feature
+   * Swift: UserDefaults.shared
+   * Flutter: SharedPreferences
+3. **File Manager:** the application saves the recent searches made by the users to an app-specific file. – Implemented on top of the existing search feature in the Browse View.
+   * Swift: FileManager (JSON)
+   * Flutter: SharedPreferences
 
 [Back to top](#table-of-contents)
 

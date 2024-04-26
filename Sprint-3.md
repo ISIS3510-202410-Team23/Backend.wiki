@@ -75,7 +75,18 @@ Possible Antipatterns | Lost content (blank map, lost text), Blocked Application
 Caching and retrieving strategy | N/A
 Storage type | N/A
 Stored data type | N/A
-Screenshots | <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/bfd9ebb5-89b5-4d8f-8088-48a545b86556"> <img height="400" alt="ec-5-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/bfd9ebb5-89b5-4d8f-8088-48a545b86556"> </a> ❗️TODO: flutter image` <br> Note: if you click on the images you can view a larger version of them.
+Screenshots | <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/bfd9ebb5-89b5-4d8f-8088-48a545b86556"> <img height="400" alt="ec-5-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/bfd9ebb5-89b5-4d8f-8088-48a545b86556"> </a> `❗️TODO: flutter image` <br> Note: if you click on the images you can view a larger version of them.
+
+Title/ID | User loses connection at any point in the app and sees indicator
+-- | --
+Event Description | When using the app and after getting an alert that the application is offline, the user should be reminded at all times.
+System Response | System is notified, by a network manager, that the connection is not available and displays an icon that indicates it
+Possible Antipatterns | Blocked Application
+Caching and retrieving strategy | N/A
+Storage type | N/A
+Stored data type | N/A
+Screenshots | <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/8d8100d1-4c03-4206-a544-94849889b3c8"> <img height="400" alt="ec-6-1-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/8d8100d1-4c03-4206-a544-94849889b3c8"> </a> <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/6d00ca64-af91-49a1-a1a7-9f3d01722d32"> <img height="400" alt="ec-6-2-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/6d00ca64-af91-49a1-a1a7-9f3d01722d32"> </a> `❗️TODO: flutter images` <br> Note: if you click on the images you can view a larger version of them.
+
 
 
 `❗️TODO: paste table`

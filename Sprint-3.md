@@ -50,6 +50,7 @@ In this sprint we focused on making our app performance aware and making all of 
 [Back to top](#table-of-contents)
 
 # List of Implemented Features
+`❗️TODO: intro`
 
 * Location between user and spot on the Browse View (GPS Sensor)
 * Notification reminding the user to leave a review if they haven’t done so in a while.
@@ -63,18 +64,17 @@ In this sprint we focused on making our app performance aware and making all of 
 * 🆕 Dedicated view for showing profile related data + sign out button
 
 ## Eventual Connectivity Strategies
-
-[Back to top](#table-of-contents)
+`❗️TODO: intro`
 
 ## Multi-Threading/Concurrency Strategy
+`❗️TODO: intro`
 
-[Back to top](#table-of-contents)
 
 ## Local Storage Strategy
-
-[Back to top](#table-of-contents)
+`❗️TODO: intro`
 
 ## Caching Strategy
+`❗️TODO: intro`
 
 [Back to top](#table-of-contents)
 

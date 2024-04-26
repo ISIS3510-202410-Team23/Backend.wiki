@@ -117,6 +117,15 @@ Storage type | N/A
 Stored data type | N/A
 Screenshots | <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/dd5581f5-6e9e-45b9-bc3f-eeb0fc26d4af"> <img height="400" alt="ec-9-1-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/dd5581f5-6e9e-45b9-bc3f-eeb0fc26d4af"> </a> <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/4361b0fa-e093-4497-9b03-fa29b9261b23"> <img height="400" alt="ec-9-2-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/4361b0fa-e093-4497-9b03-fa29b9261b23"> </a> <br> `❗️TODO: flutter images` <br> Note: if you click on the images you can view a larger version of them.
 
+Title/ID | Opening the for you page without connection
+-- | --
+Event Description | The user opens the for you tab for the first time while having no connection.
+System Response | The system displays a text informing the user that they are offline and a message that requires them to connect again if possible.
+Possible Antipatterns | Lost content (Lost text), stuck progress notification, Blocked Application
+Caching and retrieving strategy | N/A
+Storage type | N/A
+Stored data type | N/A
+Screenshots | <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/06848140-159a-47a5-a245-33406092a393"> <img width="231" alt="ec-10-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/06848140-159a-47a5-a245-33406092a393"> </a> `❗️TODO: flutter image` <br> Note: if you click on the images you can view a larger version of them.
 
 
 `❗️TODO: paste table`

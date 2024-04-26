@@ -63,17 +63,14 @@ In this sprint we focused on making our app performance aware and making all of 
 * 🆕 Dedicated view for showing profile related data + sign out button
 
 ## Eventual Connectivity Strategies
-`❗️TODO: intro`
 
 [Back to top](#table-of-contents)
 
 ## Multi-Threading/Concurrency Strategy
-`❗️TODO: intro`
 
 [Back to top](#table-of-contents)
 
 ## Local Storage Strategy
-`❗️TODO: intro`
 
 [Back to top](#table-of-contents)
 
@@ -83,9 +80,9 @@ In this sprint we focused on making our app performance aware and making all of 
 [Back to top](#table-of-contents)
 
 # Ethics Video
-You can watch our ethics video [here]() or by clicking on the image.
+You can watch our ethics video [here](https://www.youtube.com/watch?v=1CRdcgHZUfM) or by clicking on the image.
 
-<a href=""> <img width="500" alt="ethics-video" src=""> </a> <br>
+<a href="https://www.youtube.com/watch?v=1CRdcgHZUfM"> <img width="500" alt="ethics-video" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/87e968e9-2fe3-444c-81f1-5870d8c0d8e4"> </a> <br>
 
 [Back to top](#table-of-contents)
 

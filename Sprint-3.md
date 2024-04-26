@@ -8,6 +8,7 @@ In this sprint we focused on making our app performance aware and making all of 
     1. [Type 2: Direct User Improvement](#type-2-direct-user-improvement)
     2. [Type 3: New or Deprecated/Updated Features](#type-3-new-or-deprecatedupdated-features)
     3. [Type 4: Benefits from Data](#type-4-benefits-from-data)
+    4. [Type *: Combination of Types](#type--combination-of-types)
 3. [List of Implemented Features](#list-of-implemented-features)
     1. [Eventual Connectivity Strategies](#eventual-connectivity-strategies)
     2. [Caching Strategy](#caching-strategy)
@@ -56,6 +57,15 @@ In this sprint we focused on making our app performance aware and making all of 
 ### 🆕 How many unfinished reviews does each spot have?
 
 (This question was originally _How often does a user begin a review and leave it unfinished, i.e they close the app or return to home before submitting?_)
+
+[Back to top](#table-of-contents)
+
+## Type *: Combination of Types
+### How many reviews have pictures in them?
+[Check sprint 2 wiki page](https://github.com/ISIS3510-202410-Team23/Backend/wiki/Sprint-2/#how-many-reviews-have-pictures-in-them)
+
+### What are the highest reviewed restaurants?
+[Check sprint 2 wiki page](https://github.com/ISIS3510-202410-Team23/Backend/wiki/Sprint-2/#what-are-the-highest-reviewed-restaurants)
 
 [Back to top](#table-of-contents)
 

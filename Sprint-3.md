@@ -20,12 +20,18 @@ In this sprint we focused on making our app performance aware and making all of 
     2. [Swift](#swift)
 
 # Eventual Connectivity Scenarios
-`❗️TODO: intro`
+
+Eventual connectivity refers to handling connectivity issues in mobile apps, where users may experience intermittent or lost connections. This is an important topic because it is crucial to prevent users from abandoning our mobile apps due to poor performance or functionality when the connection is lost.
+
+In this section we detail eventual connectivity scenarios, which are possible situations a user can experiment in which the connection is lost. Following the guidelines on how to present eventual connectivity scenarios given in MS10, the following section details every scenario that we implemented on our apps, with screenshots on both Swift and Flutter applications. 
+
+`❗️TODO: paste table`
 
 [Back to top](#table-of-contents)
 
 # Selected Business Questions
-`❗️TODO: intro`
+
+This sprint expands on the last one for implementing specific business questions within our analytics system through an interactive Power BI dashboard. Each question is aimed at enhancing our understanding of customer behavior and business operations. New questions will be marked with this emoji: 🆕
 
 ## Type 2: Direct User Improvement
 ### How many days have passed since the user last left a review?
@@ -63,7 +69,7 @@ In this sprint we focused on making our app performance aware and making all of 
 [Back to top](#table-of-contents)
 
 # List of Implemented Features
-`❗️TODO: intro`
+This section shows a comprehensive list on all of the features implemented in both applications, including the ones developed in the last sprint. All of the new features are marked with this emoji: 🆕
 
 * Location between user and spot on the Browse View (GPS Sensor)
 * Notification reminding the user to leave a review if they haven’t done so in a while.
@@ -77,14 +83,18 @@ In this sprint we focused on making our app performance aware and making all of 
 * 🆕 Dedicated view for showing profile related data + sign out button
 
 ## Eventual Connectivity Strategies
-`❗️TODO: intro`
+
+In this section we detail eventual connectivity strategies, which are ways of solving the eventual connectivity scenarios detailed [before](#eventual-connectivity-scenarios). 
+
 * At launch time (background fetch): When the application starts, spots for the BrowseView and ForYouView  are fetched from the backend to be stored in cache and be shown to the user as soon as they are retrieved.
 * Pull (on user demand): the detailed data of spots (including reviews) is fetched once the user navigates to the spot detail view.
 * Showing alerts and indicators while the user is in offline mode.
 * We use both online-first strategies (in the Browse and ForYou views) and offline-first (in the Bookmarks view).
 
 ## Caching Strategy
-`❗️TODO: intro`
+
+Caching improves performance, reduces energy use, and lowers backend load by storing frequently accessed data in faster temporary storage. And although caching is a useful strategy, it has limitations. Caching is more expensive than persistent storage, so the cache size is smaller and limited, often stored in RAM. Therefore, we had to carefully decide what data to cache in order to maximize the benefits. In this section, we will explain how we implemented these strategies following the concepts we saw in the lectures.
+
 1. **Network falling back to cache** when fetching data from the Browse Feed and ForYou. In the first instance, the application will try to get the spots data from the backend service (Firebase), if there is no connection and this data cannot be fetched then the information is retrieved from the cache.  This strategy is relevant here because we want to prioritize having up to date information about the spots the user is browsing.
 2. **Cache falling back to the network** when fetching data for the Browse View, the application first checks if data is available in the cache, if so this the data that is fetched to be displayed. If there is no cached data then the information regarding the saved bookmarks is fetched from the backend service (Firebase). Here it is not as important to have the latest data but rather that it is available regardless of connection for the user.
   * Swift: NSCache
@@ -92,12 +102,14 @@ In this sprint we focused on making our app performance aware and making all of 
 
 ## Multi-Threading/Concurrency Strategy
 `❗️TODO: intro`
+
 1. [SWIFT] Delegate fetches (of browse and for you data) to other threads so it is done only once (at launch) not each time the user changes tab. – Implemented on top of the existing Browse and For You features  
 2. [SWIFT] If more than 45 seconds have passed, dismiss the sign-in dialog that the GoogleSignIn package uses for showing its UI. (Since this component is not native to our application we couldn’t simply set a timeout, so the sign in flow executes on one thread and the timeout on another, if the latter finishes it first it synchronizes the UI to show the alert and dismiss the view, otherwise the flow continues as normal) – Implemented on top of the existing sign-in feature
 3. [FLUTTER] Fetch the Suggestions list with Futures and Awaits.
 
 ## Local Storage Strategy
 `❗️TODO: intro`
+
 1. **DB:** the application saves drafts of reviews to a local SQLite database and the images within App-Specific files. Implemented with the feature of drafting of spot reviews:
    * Swift: SQLite (Package to access local db) + FileManager (Image File) 
    * Flutter: SQLite (Package to access local db)

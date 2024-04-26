@@ -3,21 +3,26 @@ In this sprint we focused on making our app performance aware and making all of 
 
 # Table of contents
 
-1. [Selected Business Questions](#selected-business-questions)
+1. [Eventual Connectivity Scenarios](#eventual-connectivity-scenarios)
+2. [Selected Business Questions](#selected-business-questions)
     1. [Type 2: Direct User Improvement](#type-2-direct-user-improvement)
     2. [Type 3: New or Deprecated/Updated Features](#type-3-new-or-deprecatedupdated-features)
     3. [Type 4: Benefits from Data](#type-4-benefits-from-data)
-2. [List of Implemented Features](#list-of-implemented-features)
+3. [List of Implemented Features](#list-of-implemented-features)
     1. [Eventual Connectivity Strategies](#eventual-connectivity-strategies)
     2. [Caching Strategy](#caching-strategy)
     3. [Multi-Threading/Concurrency Strategy](#multi-threadingconcurrency-strategy)
     4. [Local Storage Strategy](#local-storage-strategy)
 
-3. [Ethics Video](#ethics-video)
-4. [Application Releases & APKs](#application-releases--apks)
+4. [Ethics Video](#ethics-video)
+5. [Application Releases & APKs](#application-releases--apks)
     1. [Flutter](#flutter)
     2. [Swift](#swift)
 
+# Eventual Connectivity Scenarios
+`❗️TODO: intro`
+
+[Back to top](#table-of-contents)
 
 # Selected Business Questions
 `❗️TODO: intro`
@@ -28,6 +33,8 @@ In this sprint we focused on making our app performance aware and making all of 
 
 ### 🆕 What are the 5 most recently searched spots by the user?
 
+[Back to top](#table-of-contents)
+
 ## Type 3: New or Deprecated/Updated Features
 ### What sections of the review are not being filled?
 [Check sprint 2 wiki page](https://github.com/ISIS3510-202410-Team23/Backend/wiki/Sprint-2/#what-sections-of-the-review-are-not-being-filled)
@@ -36,6 +43,8 @@ In this sprint we focused on making our app performance aware and making all of 
 [Check sprint 2 wiki page](https://github.com/ISIS3510-202410-Team23/Backend/wiki/Sprint-2/#how-often-in-a-monthly-period-has-the-user-left-a-review-for-a-food-option)
 
 ### 🆕 How many people have saved restaurants with the bookmarking feature?
+
+[Back to top](#table-of-contents)
 
 ## Type 4: Benefits from Data
 ### What area has the highest concentration of reviewed restaurants? 
@@ -71,6 +80,8 @@ In this sprint we focused on making our app performance aware and making all of 
 * Showing alerts and indicators while the user is in offline mode.
 * We use both online-first strategies (in the Browse and ForYou views) and offline-first (in the Bookmarks view).
 
+[Back to top](#table-of-contents)
+
 ## Caching Strategy
 `❗️TODO: intro`
 1. **Network falling back to cache** when fetching data from the Browse Feed and ForYou. In the first instance, the application will try to get the spots data from the backend service (Firebase), if there is no connection and this data cannot be fetched then the information is retrieved from the cache.  This strategy is relevant here because we want to prioritize having up to date information about the spots the user is browsing.
@@ -78,12 +89,15 @@ In this sprint we focused on making our app performance aware and making all of 
   * Swift: NSCache
   * Flutter: SharedPreferences
 
+[Back to top](#table-of-contents)
+
 ## Multi-Threading/Concurrency Strategy
 `❗️TODO: intro`
 1. [SWIFT] Delegate fetches (of browse and for you data) to other threads so it is done only once (at launch) not each time the user changes tab. – Implemented on top of the existing Browse and For You features  
 2. [SWIFT] If more than 45 seconds have passed, dismiss the sign-in dialog that the GoogleSignIn package uses for showing its UI. (Since this component is not native to our application we couldn’t simply set a timeout, so the sign in flow executes on one thread and the timeout on another, if the latter finishes it first it synchronizes the UI to show the alert and dismiss the view, otherwise the flow continues as normal) – Implemented on top of the existing sign-in feature
 3. [FLUTTER] Fetch the Suggestions list with Futures and Awaits.
 
+[Back to top](#table-of-contents)
 
 ## Local Storage Strategy
 `❗️TODO: intro`

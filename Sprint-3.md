@@ -24,7 +24,8 @@
 ## Type 2: Direct User Improvement
 ### How many days have passed since the user last left a review?
 [Check sprint 2 wiki page](https://github.com/ISIS3510-202410-Team23/Backend/wiki/Sprint-2/#how-many-days-have-passed-since-the-user-last-left-a-review)
-- 🆕 What are the 5 most recently searched Spots by the user?
+
+### 🆕 What are the 5 most recently searched Spots by the user?
 
 ## Type 3: New or Deprecated/Updated Features
 ### What sections of the review are not being filled?

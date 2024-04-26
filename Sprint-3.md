@@ -25,6 +25,7 @@ Eventual connectivity refers to handling connectivity issues in mobile apps, whe
 
 In this section we detail eventual connectivity scenarios, which are possible situations a user can experiment in which the connection is lost. Following the guidelines on how to present eventual connectivity scenarios given in MS10, the following section details every scenario that we implemented on our apps, with screenshots on both Swift and Flutter applications. 
 
+
 Title/ID | Trying to login with google without connection
 -- | --
 Event Description | User must login (with Google) but has no connection.
@@ -137,6 +138,12 @@ Storage type | N/A
 Stored data type | N/A
 Screenshots | <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/0560b42e-ec0d-4dbb-bc86-e96a7ffa4205"> <img height="400" alt="ec-11-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/0560b42e-ec0d-4dbb-bc86-e96a7ffa4205"> </a> `❗️TODO: flutter image` <br> Note: if you click on the images you can view a larger version of them.
 
+
+
+The storage type is defined from this diagram, presented on the lectures:
+
+<a href="https://file.notion.so/f/f/0dbfc1f2-a2ae-453e-b8c6-9821cb3711ea/fb776edc-fbd9-40ca-af59-4763964cb506/Untitled.png?id=7d92111d-d86c-4f31-80b6-a112fa98a64e&table=block&spaceId=0dbfc1f2-a2ae-453e-b8c6-9821cb3711ea&expirationTimestamp=1714255200000&signature=SvEjHsA2Z4pnMIJTIDQ7jWhsmP9NEWGzpZ4LwPkcgsg&downloadName=Untitled.png"><img src = "https://file.notion.so/f/f/0dbfc1f2-a2ae-453e-b8c6-9821cb3711ea/fb776edc-fbd9-40ca-af59-4763964cb506/Untitled.png?id=7d92111d-d86c-4f31-80b6-a112fa98a64e&table=block&spaceId=0dbfc1f2-a2ae-453e-b8c6-9821cb3711ea&expirationTimestamp=1714255200000&signature=SvEjHsA2Z4pnMIJTIDQ7jWhsmP9NEWGzpZ4LwPkcgsg&downloadName=Untitled.png" width= "500"></a>
+
 [Back to top](#table-of-contents)
 
 # Selected Business Questions
@@ -214,14 +221,17 @@ Caching improves performance, reduces energy use, and lowers backend load by sto
   * Flutter: SharedPreferences
 
 ## Multi-Threading/Concurrency Strategy
-`❗️TODO: intro`
+
+Concurrency is important to avoid overloading the main thread of execution. In Flutter, concurrency works only with asynchronous functions and futures, since it is a single threaded language. However, Swift does allow for multi-threading, which allows offloading long-running tasks to background threads, keeping the main thread responsive for a smooth user experience, while either executing in parallel or distributing the tasks. Taking these constraints into account, the following list details the strategies we use on each app for improving performance and user experience. 
+
 
 1. [SWIFT] Delegate fetches (of browse and for you data) to other threads so it is done only once (at launch) not each time the user changes tab. – Implemented on top of the existing Browse and For You features  
 2. [SWIFT] If more than 45 seconds have passed, dismiss the sign-in dialog that the GoogleSignIn package uses for showing its UI. (Since this component is not native to our application we couldn’t simply set a timeout, so the sign in flow executes on one thread and the timeout on another, if the latter finishes it first it synchronizes the UI to show the alert and dismiss the view, otherwise the flow continues as normal) – Implemented on top of the existing sign-in feature
 3. [FLUTTER] Fetch the Suggestions list with Futures and Awaits.
 
 ## Local Storage Strategy
-`❗️TODO: intro`
+
+Local storage, or installed data, allows mobile apps to have all the necessary data stored locally on the device. This enables the app to function mostly offline, without needing to constantly connect to the internet to retrieve data. The following list details the way we are using local storage in our apps.
 
 1. **DB:** the application saves drafts of reviews to a local SQLite database and the images within App-Specific files. Implemented with the feature of drafting of spot reviews:
    * Swift: SQLite (Package to access local db) + FileManager (Image File) 

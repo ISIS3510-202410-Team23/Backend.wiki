@@ -148,6 +148,7 @@ This sprint expands on the last one for implementing specific business questions
 [Check sprint 2 wiki page](https://github.com/ISIS3510-202410-Team23/Backend/wiki/Sprint-2/#how-many-days-have-passed-since-the-user-last-left-a-review)
 
 ### 🆕 What are the 5 most recently searched spots by the user?
+`❗️TODO`
 
 ## Type 3: New or Deprecated/Updated Features
 ### What sections of the review are not being filled?
@@ -157,6 +158,7 @@ This sprint expands on the last one for implementing specific business questions
 [Check sprint 2 wiki page](https://github.com/ISIS3510-202410-Team23/Backend/wiki/Sprint-2/#how-often-in-a-monthly-period-has-the-user-left-a-review-for-a-food-option)
 
 ### 🆕 How many people have saved restaurants with the bookmarking feature?
+`❗️TODO`
 
 ## Type 4: Benefits from Data
 ### What area has the highest concentration of reviewed restaurants? 
@@ -166,6 +168,7 @@ This sprint expands on the last one for implementing specific business questions
 [Check sprint 2 wiki page](https://github.com/ISIS3510-202410-Team23/Backend/wiki/Sprint-2/#what-kind-of-food-are-the-most-reviewed-restaurants-offering)
 
 ### 🆕 How many unfinished reviews does each spot have?
+`❗️TODO`
 
 (This question was originally _How often does a user begin a review and leave it unfinished, i.e they close the app or return to home before submitting?_)
 

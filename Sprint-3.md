@@ -75,7 +75,6 @@ In this sprint we focused on making our app performance aware and making all of 
 [Back to top](#table-of-contents)
 
 ## Caching Strategy
-`❗️TODO: intro`
 
 [Back to top](#table-of-contents)
 

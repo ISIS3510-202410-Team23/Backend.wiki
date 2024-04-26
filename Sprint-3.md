@@ -18,9 +18,12 @@
     - [Swift](#swift)
 
 # List of Implemented Features
+`❗️TODO: intro`
 ## Eventual Connectivity Strategies
+`❗️TODO: intro`
 
 # Selected Business Questions
+`❗️TODO: intro`
 
 ## Type 2: Direct User Improvement
 ### How many days have passed since the user last left a review?
@@ -48,14 +51,14 @@
 
 (This question was originally _How often does a user begin a review and leave it unfinished, i.e they close the app or return to home before submitting?_)
 
-
 # Multi-Threading/Concurrency Strategy
-- How many reviews have pictures in them?
-- What are the highest reviewed restaurants?
+`❗️TODO: intro`
 
 # Local Storage Strategy
+`❗️TODO: intro`
 
 # Caching Strategy
+`❗️TODO: intro`
 
 # Ethics Video
 You can watch our ethics video [here]() or by clicking on the image.
@@ -63,6 +66,7 @@ You can watch our ethics video [here]() or by clicking on the image.
 <a href=""> <img width="500" alt="ethics-video" src=""> </a> <br>
 
 # Application Releases
+`❗️TODO: intro`
 
 ## Flutter
 

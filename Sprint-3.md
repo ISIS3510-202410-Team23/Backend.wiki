@@ -126,7 +126,11 @@ Possible Antipatterns | Lost content (Lost text), stuck progress notification, B
 Caching and retrieving strategy | N/A
 Storage type | N/A
 Stored data type | N/A
-Screenshots | <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/06848140-159a-47a5-a245-33406092a393"> <img height="400" alt="ec-10-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/06848140-159a-47a5-a245-33406092a393"> </a> `❗️TODO: flutter image` <br> Note: if you click on the images you can view a larger version of them.
+Screenshots | <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/06848140-159a-47a5-a245-33406092a393"> <img height="400" alt="ec-10-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/06848140-159a-47a5-a245-33406092a393"> </a>
+
+![image](https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/28103342-a8d5-4005-a46a-148786a53343)
+
+ `❗️TODO: flutter image` <br> Note: if you click on the images you can view a larger version of them.
 
 Title/ID | Losing connection when using the Reviews View
 -- | --

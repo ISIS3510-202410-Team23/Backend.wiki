@@ -179,6 +179,7 @@ This feature aims to streamline the search experience, allowing users to conveni
 * Visualization: Dashboard Card
 * Description: Shows the percentage of users that have saved restaurants in bookmarks.
 * Utility: This visualization is incredibly helpful for the team in order to analyze the way our app is being used. Understanding the proportion of users interacting with a feature, allows us to focus the development direction we want to give to our app. For example, on one hand, if there is a small amount of the user base using a certain feature, we may reduce development efforts on said feature. On the other hand, if a large part of our user base is using a feature, we could focus on improving it and the user's experience.
+
 ![image](https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/45016eca-8b94-42c5-b704-48ee58d34afa)
 
 

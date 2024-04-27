@@ -277,7 +277,7 @@ You can watch our ethics video [here](https://www.youtube.com/watch?v=1CRdcgHZUf
 # Application Releases & APKs
 ## Flutter
 - **Release:** The release for sprint 3 is [here](https://github.com/ISIS3510-202410-Team23/FlutterApp/releases/tag/v2.0.0).
-- **APK:** The APK for sprint 3 is [here](). `❗️TODO`
+- **APK:** The APK for sprint 3 is [here](https://appdistribution.firebase.google.com/testerapps/1:168193050245:android:b9d373a233116738c98bec/releases/5k5g3go7omd0g?utm_source=firebase-console).
 
 ## Swift
 - **Release:** The release for sprint 3 is [here](https://github.com/ISIS3510-202410-Team23/SwiftApp/releases/tag/v2.0.0).

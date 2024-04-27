@@ -86,7 +86,8 @@ Possible Antipatterns | Blocked Application
 Caching and retrieving strategy | N/A
 Storage type | N/A
 Stored data type | N/A
-Screenshots | <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/fb3cfe15-77a0-49b0-849d-a6c807aa180c"> <img height="400" alt="ec-6-1-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/fb3cfe15-77a0-49b0-849d-a6c807aa180c"> </a> <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/6d00ca64-af91-49a1-a1a7-9f3d01722d32"> <img height="400" alt="ec-6-2-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/6d00ca64-af91-49a1-a1a7-9f3d01722d32"> </a> <br> <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/51ea8745-25b9-4194-9fa7-84f38c3b137d"> <img height="400" alt="ec-7-2-flutter" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/51ea8745-25b9-4194-9fa7-84f38c3b137d"> </a><br> `❗️TODO: flutter images` <br> Note: if you click on the images you can view a larger version of them.
+Screenshots | <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/fb3cfe15-77a0-49b0-849d-a6c807aa180c"> <img height="400" alt="ec-6-1-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/fb3cfe15-77a0-49b0-849d-a6c807aa180c"> </a> <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/6d00ca64-af91-49a1-a1a7-9f3d01722d32"> <img height="400" alt="ec-6-2-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/6d00ca64-af91-49a1-a1a7-9f3d01722d32"> </a> <br> <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/51ea8745-25b9-4194-9fa7-84f38c3b137d"> <img height="400" alt="ec-6-1-flutter" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/51ea8745-25b9-4194-9fa7-84f38c3b137d"> </a><br> <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/4052e9bb-863b-4e7f-bf1c-0542ebc8942c"> <img height="400" alt="ec-7-2-flutter" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/4052e9bb-863b-4e7f-bf1c-0542ebc8942c">
+ <br> Note: if you click on the images you can view a larger version of them.
 
 Title/ID | User loses connection at any point in the app, but won’t lose content
 -- | --
@@ -116,7 +117,7 @@ Possible Antipatterns | Lost content (Lost text), stuck progress notification, B
 Caching and retrieving strategy | N/A
 Storage type | N/A
 Stored data type | N/A
-Screenshots | <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/dd5581f5-6e9e-45b9-bc3f-eeb0fc26d4af"> <img height="400" alt="ec-9-1-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/dd5581f5-6e9e-45b9-bc3f-eeb0fc26d4af"> </a> <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/4361b0fa-e093-4497-9b03-fa29b9261b23"> <img height="400" alt="ec-9-2-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/4361b0fa-e093-4497-9b03-fa29b9261b23"> </a> <br> `❗️TODO: flutter images` <br> Note: if you click on the images you can view a larger version of them.
+Screenshots | <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/dd5581f5-6e9e-45b9-bc3f-eeb0fc26d4af"> <img height="400" alt="ec-9-1-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/dd5581f5-6e9e-45b9-bc3f-eeb0fc26d4af"> </a> <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/4361b0fa-e093-4497-9b03-fa29b9261b23"> <img height="400" alt="ec-9-2-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/4361b0fa-e093-4497-9b03-fa29b9261b23"> </a> <br> <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/09c49326-7f6a-4f62-abc4-e473cea98915"> <img height="400" alt="ec-9-1-flutter" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/09c49326-7f6a-4f62-abc4-e473cea98915"> </a> <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/b905c6cc-7ca2-406c-b480-e2623890be7d"> <img height="400" alt="ec-9-2-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/b905c6cc-7ca2-406c-b480-e2623890be7d"> <br> Note: if you click on the images you can view a larger version of them.
 
 Title/ID | Opening the for you page without connection
 -- | --
@@ -148,7 +149,10 @@ The storage type is defined from this diagram, presented on the lectures:
 
 # Selected Business Questions
 
-This sprint expands on the last one for implementing specific business questions within our analytics system through an interactive Power BI dashboard. Each question is aimed at enhancing our understanding of customer behavior and business operations. New questions will be marked with this emoji: 🆕
+This sprint expands on the last one for implementing specific business questions within our analytics system through an interactive Power BI dashboard. You can access the analytics dashboard through the next link:
+- [Analytics Dashboard in Power BI](https://github.com/ISIS3510-202410-Team23/Analytics)
+
+Each question is aimed at enhancing our understanding of customer behavior and business operations. New questions will be marked with this emoji: 🆕
 
 ## Type 2: Direct User Improvement
 ### How many days have passed since the user last left a review?

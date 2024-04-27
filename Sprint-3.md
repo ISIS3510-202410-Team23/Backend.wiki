@@ -178,8 +178,7 @@ This feature aims to streamline the search experience, allowing users to conveni
 * Description: Shows the percentage of users that have saved restaurants in bookmarks.
 * Utility: This visualization is incredibly helpful for the team in order to analyze the way our app is being used. Understanding the proportion of users interacting with a feature, allows us to focus the development direction we want to give to our app. For example, on one hand, if there is a small amount of the user base using a certain feature, we may reduce development efforts on said feature. On the other hand, if a large part of our user base is using a feature, we could focus on improving it and the user's experience.
 
-![image](https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/45016eca-8b94-42c5-b704-48ee58d34afa)
-
+<img width="400" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/45016eca-8b94-42c5-b704-48ee58d34afa">
 
 ## Type 4: Benefits from Data
 ### What area has the highest concentration of reviewed restaurants? 
@@ -193,7 +192,7 @@ This feature aims to streamline the search experience, allowing users to conveni
 * Description: On the x-axis we are able to see the restaurants available in our app, while the y-axis shows the amount of unfinished reviews per restaurant.
 * Utility: being able to see how many unfinished reviews each restaurant can also help us provide our analytics persona (a business person that wants to open a restaurant) a more complete insight on which are the most popular restaurants of our community. Having unfinished reviews is a metric that can be combined with the ratings of each restaurant and the amount of finished reviews in order to have different metrics to understand which spots are more popular. 
 
-![image](https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/0e015d17-d212-4db7-ada9-86b74189ed28)
+<img width="600" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/0e015d17-d212-4db7-ada9-86b74189ed28">
 
 (This question was originally _How often does a user begin a review and leave it unfinished, i.e they close the app or return to home before submitting?_)
 

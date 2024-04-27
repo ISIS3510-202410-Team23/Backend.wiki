@@ -76,7 +76,7 @@ Possible Antipatterns | Lost content (blank map, lost text), Blocked Application
 Caching and retrieving strategy | N/A
 Storage type | N/A
 Stored data type | N/A
-Screenshots | <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/bfd9ebb5-89b5-4d8f-8088-48a545b86556"> <img height="400" alt="ec-5-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/bfd9ebb5-89b5-4d8f-8088-48a545b86556"> </a> `❗️TODO: flutter image` <br> Note: if you click on the images you can view a larger version of them.
+Screenshots | <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/bfd9ebb5-89b5-4d8f-8088-48a545b86556"> <img height="400" alt="ec-5-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/bfd9ebb5-89b5-4d8f-8088-48a545b86556"> </a> <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/87f6a5f9-e0d9-4ba2-a131-7422b1bf79c9"> <img height="400" alt="ec-5-flutter" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/87f6a5f9-e0d9-4ba2-a131-7422b1bf79c9"> </a> <br> Note: if you click on the images you can view a larger version of them.
 
 Title/ID | User loses connection at any point in the app and sees indicator
 -- | --

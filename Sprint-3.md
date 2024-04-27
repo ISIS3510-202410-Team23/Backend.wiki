@@ -65,7 +65,7 @@ Possible Antipatterns | Stuck progress notification (NNPPA), Blocked Application
 Caching and retrieving strategy | N/A
 Storage type | Local > Private > DB
 Stored data type | <li> SQLite row in table <br> <li> [Swift] Image file 
-Screenshots | <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/f0a376ee-ac09-4e33-8d21-0b71d4a3e343"> <img height="400" alt="ec-4-1-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/f0a376ee-ac09-4e33-8d21-0b71d4a3e343"> </a> <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/2ef5febb-65ff-45b3-b5bf-72d91f04e077"> <img height="400" alt="ec-4-2-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/2ef5febb-65ff-45b3-b5bf-72d91f04e077"> </a> <br> `❗️TODO: flutter images` <br> Note: if you click on the images you can view a larger version of them.
+Screenshots | <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/f0a376ee-ac09-4e33-8d21-0b71d4a3e343"> <img height="400" alt="ec-4-1-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/f0a376ee-ac09-4e33-8d21-0b71d4a3e343"> </a> <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/2ef5febb-65ff-45b3-b5bf-72d91f04e077"> <img height="400" alt="ec-4-2-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/2ef5febb-65ff-45b3-b5bf-72d91f04e077"> </a> <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/77993013/80e6435f-e6a3-483d-8a0a-7407386456a0"> <img height="400" alt="ec-drafts-flutter" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/77993013/80e6435f-e6a3-483d-8a0a-7407386456a0"> </a> <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/77993013/5022c877-8b59-4af3-9041-921ed4a026fd"> <img height="400" alt="Captura de pantalla 2024-04-27 002835" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/77993013/5022c877-8b59-4af3-9041-921ed4a026fd"> </a> <br> Note: if you click on the images you can view a larger version of them.
 
 Title/ID | Losing connection when navigating from browse to detail
 -- | --
@@ -75,7 +75,7 @@ Possible Antipatterns | Lost content (blank map, lost text), Blocked Application
 Caching and retrieving strategy | N/A
 Storage type | N/A
 Stored data type | N/A
-Screenshots | <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/bfd9ebb5-89b5-4d8f-8088-48a545b86556"> <img height="400" alt="ec-5-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/bfd9ebb5-89b5-4d8f-8088-48a545b86556"> </a> <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/87f6a5f9-e0d9-4ba2-a131-7422b1bf79c9"> <img height="400" alt="ec-5-flutter" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/87f6a5f9-e0d9-4ba2-a131-7422b1bf79c9"> </a> <br> Note: if you click on the images you can view a larger version of them.
+Screenshots | <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/f0a376ee-ac09-4e33-8d21-0b71d4a3e343"> <img height="400" alt="ec-4-1-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/f0a376ee-ac09-4e33-8d21-0b71d4a3e343"> </a> <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/2ef5febb-65ff-45b3-b5bf-72d91f04e077"> <img height="400" alt="ec-4-2-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/2ef5febb-65ff-45b3-b5bf-72d91f04e077"> </a> <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/77993013/80e6435f-e6a3-483d-8a0a-7407386456a0"> <img height="400" alt="ec-drafts-flutter" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/77993013/80e6435f-e6a3-483d-8a0a-7407386456a0"> </a> <br> Note: if you click on the images you can view a larger version of them.
 
 Title/ID | User loses connection at any point in the app and sees indicator
 -- | --
@@ -135,7 +135,7 @@ Possible Antipatterns | Lost content (Lost text), stuck progress notification, B
 Caching and retrieving strategy | N/A
 Storage type | N/A
 Stored data type | N/A
-Screenshots | <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/0560b42e-ec0d-4dbb-bc86-e96a7ffa4205"> <img height="400" alt="ec-11-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/0560b42e-ec0d-4dbb-bc86-e96a7ffa4205"> </a> `❗️TODO: flutter image` <br> Note: if you click on the images you can view a larger version of them.
+Screenshots | <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/0560b42e-ec0d-4dbb-bc86-e96a7ffa4205"> <img height="400" alt="ec-11-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/0560b42e-ec0d-4dbb-bc86-e96a7ffa4205"> </a> <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/77993013/85cf19d8-842d-47b7-a6bf-8e27acb7c2ee"> <img height="400" alt="Captura de pantalla 2024-04-26 222409" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/77993013/85cf19d8-842d-47b7-a6bf-8e27acb7c2ee"> </a> <br> Note: if you click on the images you can view a larger version of them.
 
 
 

@@ -202,7 +202,7 @@ Note: if you click on the images you can view a larger version of them
 Note: if you click on the images you can view a larger version of them
 
 ## User's Reviews
-<a href=""> <img height="500" alt="users-reviews-flutter" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/719a6d9f-ad86-4123-ad8d-b7c54ee26301"> </a>
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/719a6d9f-ad86-4123-ad8d-b7c54ee26301"> <img height="500" alt="users-reviews-flutter" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/719a6d9f-ad86-4123-ad8d-b7c54ee26301"> </a>
 <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/fcc963df-becf-4581-8ab5-42fb40fd44f9"> <img height="500" alt="users-reviews-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/fcc963df-becf-4581-8ab5-42fb40fd44f9"> </a> <br>
 
 Note: if you click on the images you can view a larger version of them

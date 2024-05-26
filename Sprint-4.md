@@ -405,7 +405,7 @@ Note: if you click on the image you can view a larger version of it.
 
 You can watch our ethics video [here](https://youtu.be/Ni6980aH25I)  or by clicking on the image.
 
-<a href="https://youtu.be/Ni6980aH25I"> <img width="500" alt="ethics-video" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/095bb19c-8a1a-462d-9769-a14e69bbcc6e"> </a> <br>
+<a href="https://youtu.be/Ni6980aH25I"> <img width="500" alt="ethics-video" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/e8ff248e-b4b9-495f-8916-eeefb3aa66df"> </a> 
 
 [Back to top](#table-of-contents)
 

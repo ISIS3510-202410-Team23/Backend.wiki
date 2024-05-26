@@ -37,7 +37,8 @@ A dedicated view for showing profile-related data and a sign-out button improves
 [Back to top](#table-of-contents)
 
 # Micro-Optimization Strategies
-`❗️TODO: intro?` 
+In this sprint, we focused on implementing micro-optimization strategies to enhance the performance of our mobile applications on both Flutter and Swift platforms. These optimizations are designed to address specific performance bottlenecks identified through user feedback and testing, such as reducing unnecessary UI redraws, streamlining data access, and refining logging practices. By optimizing these key areas, we aim to improve app responsiveness, reduce resource consumption, and ensure smoother user experiences, thereby making our applications faster, more efficient, and easier to maintain.
+
 ## Flutter MOs
 ### Reduced Re-painting within the Restaurant Cards
 In our ongoing efforts to enhance app performance and user experience, we identified unnecessary re-paintings within the restaurant card widgets. We observed that various elements, such as image containers and category section backgrounds, were being repainted with the color white multiple times, which was redundant and inefficient. To address this, we removed extraneous repaints and optimized the background colors to reduce memory consumption and improve rendering speeds. 
@@ -308,13 +309,14 @@ Local storage, or installed data, allows mobile apps to have all the necessary d
 As the prevous subsection mentioned, four new views where implemented. Screenshots of each one for both platforms are shown below:
 
 ## Settings
-<img height="500" alt="settings-flutter" src="">
+<img height="500" alt="settings-flutter" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/e5aa142a-f82c-4459-9e7f-0dc81da497cf">
 <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/77b3e217-abe9-4771-ab97-56a30307e9ac"> <img height="500" alt="settings-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/77b3e217-abe9-4771-ab97-56a30307e9ac"> </a>
 
 Note: if you click on the images you can view a larger version of them
 
 ## Review Reporting
-<img height="500" alt="review-reporting-flutter" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/e5aa142a-f82c-4459-9e7f-0dc81da497cf">
+<img height="500" alt="review-reporting-flutter" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/5d94636b-adb4-4bbe-a6a2-addf4246e553">
+
 <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/ac98004b-5b10-4b12-901f-d049651fa6b6"> <img height="500" alt="review-reporting-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/ac98004b-5b10-4b12-901f-d049651fa6b6"> </a>
 
 Note: if you click on the images you can view a larger version of them

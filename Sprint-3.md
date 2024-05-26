@@ -75,7 +75,7 @@ Possible Antipatterns | Lost content (blank map, lost text), Blocked Application
 Caching and retrieving strategy | N/A
 Storage type | N/A
 Stored data type | N/A
-Screenshots | <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/f0a376ee-ac09-4e33-8d21-0b71d4a3e343"> <img height="400" alt="ec-4-1-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/f0a376ee-ac09-4e33-8d21-0b71d4a3e343"> </a> <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/2ef5febb-65ff-45b3-b5bf-72d91f04e077"> <img height="400" alt="ec-4-2-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/2ef5febb-65ff-45b3-b5bf-72d91f04e077"> </a> <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/77993013/80e6435f-e6a3-483d-8a0a-7407386456a0"> <img height="400" alt="ec-drafts-flutter" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/77993013/80e6435f-e6a3-483d-8a0a-7407386456a0"> </a> <br> Note: if you click on the images you can view a larger version of them.
+Screenshots | <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/7f2d0b5d-67bc-4542-9aae-315850264078"> <img heihgt="400" alt="ec-5-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/7f2d0b5d-67bc-4542-9aae-315850264078"> </a> <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/8399bf30-9496-4672-b2f7-b49091de108c"> <img height="400" alt="ec-5-flutter" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/8399bf30-9496-4672-b2f7-b49091de108c"> </a> <br> Note: if you click on the images you can view a larger version of them.
 
 Title/ID | User loses connection at any point in the app and sees indicator
 -- | --

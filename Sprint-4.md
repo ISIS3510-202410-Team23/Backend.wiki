@@ -103,7 +103,7 @@ The other change made was made after understading our application originally con
 
 Each repository method created a new FirebaseFirestore instance, leading to redundant instantiation and excessive resource consumption. Simultaneously, the codebase was cluttered with uncontrolled print statements for debugging that were executed in both development and production environments. This resulted in increased latency for database operations and potential I/O bottlenecks from excessive log output, which could degrade app performance.
 
-<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/1137f9e4-7d87-44d9-a835-2ab220752aaf"> <img alt="before-mo-2-flutter" width="800" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/1137f9e4-7d87-44d9-a835-2ab220752aaf"> </a>
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/983e2cb7-d676-4611-a3a4-439fd2c0ad67"> <img alt="before-mo-2-flutter" width="800" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/983e2cb7-d676-4611-a3a4-439fd2c0ad67"> </a>
 
 Initially, the performance timeline showed a recurrent pattern of jank frames (marked in red) during each fetch of restaurant cards or spot details. This was evident from the frequent spikes in frame rendering times, which exceeded the 16ms threshold needed to maintain a smooth 60 FPS, causing noticeable lag in the user interface. The average FPS during these operations was around 45, indicating suboptimal performance.
 
@@ -111,7 +111,7 @@ Initially, the performance timeline showed a recurrent pattern of jank frames (m
 
 We implemented a single FirebaseFirestore instance creation at the beginning of all repository methods, significantly reducing instantiation overhead and improving the efficiency of database operations. In tandem, we refined our debugging approach by removing unnecessary print statements and incorporating conditional logging with kDebugMode. This ensures that debug logs are only active during development, leading to cleaner log management and preventing performance issues in production. These optimizations have streamlined our application's resource management and operational efficiency, enhancing both developer experience and app performance.
 
-<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/983e2cb7-d676-4611-a3a4-439fd2c0ad67"> <img alt="after-mo-2-flutter" width="800" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/983e2cb7-d676-4611-a3a4-439fd2c0ad67"> </a>
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/1137f9e4-7d87-44d9-a835-2ab220752aaf"> <img alt="after-mo-2-flutter" width="800" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/1137f9e4-7d87-44d9-a835-2ab220752aaf"> </a>
 
 The after scenario shows an initial load time with frame time spikes peaking at 27ms, similar to the before scenario, but crucially, these settle down once the initial setup is complete. The average frame rate after the initial jank phase stabilizes at around 60 FPS, providing a much smoother user experience during interactions such as scrolling through restaurant listings or loading spot details.
 

@@ -102,30 +102,47 @@ The other change made was made after understading our application originally con
 
 Each repository method created a new FirebaseFirestore instance, leading to redundant instantiation and excessive resource consumption. Simultaneously, the codebase was cluttered with uncontrolled print statements for debugging that were executed in both development and production environments. This resulted in increased latency for database operations and potential I/O bottlenecks from excessive log output, which could degrade app performance.
 
-<a href=""> <img alt="before-mo-2-flutter" width="800" src=""> </a>
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/1137f9e4-7d87-44d9-a835-2ab220752aaf"> <img alt="before-mo-2-flutter" width="800" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/1137f9e4-7d87-44d9-a835-2ab220752aaf"> </a>
+
+Initially, the performance timeline showed a recurrent pattern of jank frames (marked in red) during each fetch of restaurant cards or spot details. This was evident from the frequent spikes in frame rendering times, which exceeded the 16ms threshold needed to maintain a smooth 60 FPS, causing noticeable lag in the user interface. The average FPS during these operations was around 45, indicating suboptimal performance.
 
 **After MO:** <br>
 
 We implemented a single FirebaseFirestore instance creation at the beginning of all repository methods, significantly reducing instantiation overhead and improving the efficiency of database operations. In tandem, we refined our debugging approach by removing unnecessary print statements and incorporating conditional logging with kDebugMode. This ensures that debug logs are only active during development, leading to cleaner log management and preventing performance issues in production. These optimizations have streamlined our application's resource management and operational efficiency, enhancing both developer experience and app performance.
 
-<a href=""> <img alt="after-mo-2-flutter" width="800" src=""> </a>
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/983e2cb7-d676-4611-a3a4-439fd2c0ad67"> <img alt="after-mo-2-flutter" width="800" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/983e2cb7-d676-4611-a3a4-439fd2c0ad67"> </a>
+
+The after scenario shows an initial load time with frame time spikes peaking at 27ms, similar to the before scenario, but crucially, these settle down once the initial setup is complete. The average frame rate after the initial jank phase stabilizes at around 60 FPS, providing a much smoother user experience during interactions such as scrolling through restaurant listings or loading spot details.
+
+This optimization effectively minimizes the workload on the main thread during runtime operations, ensuring that the UI remains responsive and fluid. By reducing the redundancy in Firestore instance creation, we not only enhance performance but also decrease the potential for memory leaks and increase the overall stability of the application.
+
 
 Note: if you click on the images you can view a larger version of them
 
-### [MO 3]
-`❗️TODO` 
+### Use of Const on Widgets 
+In our continuous efforts to optimize our Flutter app's performance, a significant change was made in the way we define widgets. By making strategic use of Dart's const keyword, we are able to significantly improve our app's rendering process. Here's a breakdown of what changes were made and their impact on the application's performance metrics.
 
 **Changes made:** <br>
 
-<a href=""> <img alt="changes-mo-3-flutter" width="600" src=""> </a>
+We introduced the use of const in defining our stateless widgets, specifically in high-traffic areas of our app such as the login confirmation page. The modification involves changing instances where widgets are re-created on each build to a constant declaration, which ensures that Flutter does not rebuild these widgets if they have not changed. This is highlighted in the login screen's navigation logic, where const was added to the widget's which values are not going to change during the instantiation, preventing unnecessary rebuilds.
+
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/d7816f8b-7501-4430-9260-5d310d41440d"> <img alt="changes-mo-3-flutter" width="600" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/d7816f8b-7501-4430-9260-5d310d41440d"> </a>
 
 **Before MO:** <br>
 
-<a href=""> <img alt="before-mo-3-flutter" width="800" src=""> </a>
+- Frame Rendering Time: Prior to the optimization, frame rendering times during typical user interactions such as navigating through the login confirmation could spike to a maximum of 279 ms per frame, with an average around 8.1 ms/frame. This often led to janky animations and a sluggish user experience, especially evident during the login process.
+- Jank Instances: Frequent janking was observed, as the Flutter frames graph indicated high variability and peak frame times that substantially exceeded the ideal 16ms threshold for smooth animations.
+
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/d1657a4d-f8eb-414f-b587-bd0a45a13004"> <img alt="before-mo-3-flutter" width="800" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/d1657a4d-f8eb-414f-b587-bd0a45a13004"> </a>
 
 **After MO:** <br>
 
-<a href=""> <img alt="after-mo-3-flutter" width="800" src=""> </a>
+- Frame Rendering Time: With the introduction of const, the rendering process has become more efficient. The maximum frame rendering time was significantly reduced, only peaking at about 42.3 ms in the worst case, which is a substantial improvement over the pre-optimization figures. The average frame time settled at a much lower rate of about 3 ms/frame.
+- Jank Instances: The jank instances were markedly reduced, contributing to a smoother user experience. The overall frame rate stability improved, ensuring smoother transitions and interactions across the app.
+
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/110e2c8e-e613-42c3-a7e1-ee01ff9a8f8b"> <img alt="after-mo-3-flutter" width="800" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/110e2c8e-e613-42c3-a7e1-ee01ff9a8f8b"> </a>
+
+These changes are visually represented in the performance overlays, where the reduction in high variability and peak frame times can be clearly observed post-optimization. The application of const effectively reduces the workload on Flutter's rendering engine by avoiding unnecessary rebuilds of widgets that do not change state, thereby optimizing memory usage and improving performance.
 
 Note: if you click on the images you can view a larger version of them
 
@@ -297,13 +314,14 @@ As the prevous subsection mentioned, four new views where implemented. Screensho
 Note: if you click on the images you can view a larger version of them
 
 ## Review Reporting
-<img height="500" alt="review-reporting-flutter" src="">
+<img height="500" alt="review-reporting-flutter" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/e5aa142a-f82c-4459-9e7f-0dc81da497cf">
 <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/ac98004b-5b10-4b12-901f-d049651fa6b6"> <img height="500" alt="review-reporting-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/ac98004b-5b10-4b12-901f-d049651fa6b6"> </a>
 
 Note: if you click on the images you can view a larger version of them
 
 ## Bug Reporting
-<img height="500" alt="bug-reporting-flutter" src="">
+<img height="500" alt="bug-reporting-flutter" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/2c5dbff3-0faa-4f46-b1e0-7625704e8f16">
+
 <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/96eb45bd-a97d-46ab-a674-c58d2d024913"> <img height="500" alt="bug-reporting-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/96eb45bd-a97d-46ab-a674-c58d2d024913"> </a>
 
 Note: if you click on the images you can view a larger version of them

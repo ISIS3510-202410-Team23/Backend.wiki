@@ -139,7 +139,6 @@ This MO is aimed at chaning the logic of fetching in reviews for a spot. Instead
         }
      ```
 
-## Profiling
 
 Take a look at the changes in the stack weight (ms) before and after the optimization, we can see that the time spent on the `getSpotById` function which is the called of `getReview` has reduced.
 

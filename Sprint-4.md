@@ -33,12 +33,14 @@
 # Micro-Optimization Strategies
 `❗️TODO: intro?` 
 ## Flutter MOs
-### [MO 1]
+### Reduced Re-painting within the Restaurant Cards
 `❗️TODO` 
 
 **Changes made:** <br>
 
-<a href=""> <img alt="changes-mo-1-flutter" width="600" src=""> </a>
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/72912fd9-8764-4662-879a-ac104941f5ae"> <img alt="changes-mo-1-flutter" width="600" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/72912fd9-8764-4662-879a-ac104941f5ae"> </a>
+
+Regarding our first microoptimization, we noticed that there were several repaints of the color white in the display of restaurant cards on several widgets within this. The first example is above when the container for images display is set to white.  On line 39.
 
 **Before MO:** <br>
 

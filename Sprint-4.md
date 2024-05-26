@@ -90,7 +90,7 @@ This MO aimed to change every use of a ForEach loop to an index loop. In total, 
 
 **Changes made:** <br>
 
-One example of the changes made can be found below. Note that even though the reserved word `ForEach` is still being used, the logic behind is changed. In this particular example it is also important to note how the we no longer reverse the list, we take advantages of the index to go from the last to the first element.
+One example of the changes made can be found below. Even though the reserved word `ForEach` is still being used, the logic behind is changed.  Also, in this particular example, we no longer reverse the list, we take advantage of the index to go from the last to the first element.
 
 <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/e7323d9d-fe03-46c3-bdce-2a45db2c02d7"> <img alt="changes-mo-1-swift" width="600" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/e7323d9d-fe03-46c3-bdce-2a45db2c02d7"> </a>
 
@@ -243,7 +243,7 @@ Local storage, or installed data, allows mobile apps to have all the necessary d
 [Back to top](#table-of-contents)
 
 # New Views Implemented
-As the prevous subsection memtioned, fore new views where implemented. Screenshots of each one for both platforms are shown below:
+As the prevous subsection mentioned, four new views where implemented. Screenshots of each one for both platforms are shown below:
 
 ## Settings
 <img height="500" alt="settings-flutter" src="">

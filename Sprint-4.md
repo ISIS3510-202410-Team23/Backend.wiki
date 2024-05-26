@@ -49,9 +49,13 @@ The second repaint observed in this widget was in the images_display widget and 
 <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/edb798a3-e66b-4b82-bada-bdcc89906d3c"> <img alt="changes3-mo-1-flutter" width="600" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/edb798a3-e66b-4b82-bada-bdcc89906d3c"> </a>
 
 The change, after removal of dead code and the MO, is as follows:
-![image](https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/14bf75cf-5c1a-41e5-b0be-8fbdd95fb6fb)
 
 <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/14bf75cf-5c1a-41e5-b0be-8fbdd95fb6fb"> <img alt="changes4-mo-1-flutter" width="600" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/14bf75cf-5c1a-41e5-b0be-8fbdd95fb6fb"> </a>
+
+The third repaint is seen in line 24 if the category section widget where the background is a color very similar to the white, which was elected to be changed in order to reduce memory consumption.
+
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/77a2aead-d6b0-4e1e-ae90-d1a97c971c38"> <img alt="changes4-mo-1-flutter" width="600" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/77a2aead-d6b0-4e1e-ae90-d1a97c971c38"> </a>
+
 
 **Before MO:** <br>
 

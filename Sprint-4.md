@@ -40,7 +40,17 @@
 
 <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/72912fd9-8764-4662-879a-ac104941f5ae"> <img alt="changes-mo-1-flutter" width="600" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/72912fd9-8764-4662-879a-ac104941f5ae"> </a>
 
-Regarding our first microoptimization, we noticed that there were several repaints of the color white in the display of restaurant cards on several widgets within this. The first example is above when the container for images display is set to white.  On line 39.
+Regarding our first microoptimization, we noticed that there were several repaints of the color white in the display of restaurant cards on several widgets within this. The first example is above when the container for images display is set to white (on line 39). Which was removed.
+
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/f1c3922a-a0b8-4c66-8c43-4cd423f79bca"> <img alt="changes2-mo-1-flutter" width="600" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/f1c3922a-a0b8-4c66-8c43-4cd423f79bca"> </a>
+
+The second repaint observed in this widget was in the images_display widget and it is in the box decoration, where again, this widget is repainted white (line 82).
+
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/edb798a3-e66b-4b82-bada-bdcc89906d3c"> <img alt="changes3-mo-1-flutter" width="600" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/edb798a3-e66b-4b82-bada-bdcc89906d3c"> </a>
+
+The change was done as follows:
+
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/6f6fd6ba-da84-4dca-b523-e7ba18e525ee"> <img alt="changes3-mo-1-flutter" width="600" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/6f6fd6ba-da84-4dca-b523-e7ba18e525ee"> </a>
 
 **Before MO:** <br>
 

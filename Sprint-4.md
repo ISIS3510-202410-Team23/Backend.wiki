@@ -69,17 +69,35 @@
 [Back to top](#table-of-contents)
 
 # List of Implemented Features
-`❗️TODO` 
 This section shows a comprehensive list on all of the features implemented in both applications, including the ones developed in the last sprints. All of the features from Sprint 4 are marked with this emoji: 🆕
-- 
+
+* Location between user and spot on the Browse View (GPS Sensor)
+* Notification reminding the user to leave a review if they haven’t done so in a while.
+* Answers the following type 2 business question: How many days have passed since the user last left a review? (e.g. 4 days, then it is suitable to suggest the user to write a new review)
+* Notification when the user is on campus and it is lunchtime suggesting to find a spot for lunch on the app. (Context-aware, GPS usage)
+* For You page of recommended spots (Smart feature)
+* Authentication with Google
+* External Service Connection: Firebase Firestore, Cloud Storage. Backend Endpoints
+* Drafting of spot reviews: users can leave a review unfinished and choose to save it in local storage. This draft can be used to re-fill in data if they chose to make a new review.
+* Bookmarks View + Functionality. Users can now bookmark their favorite spots and see them in the Bookmarks Tab. The chosen ones are saved in local storage (just the IDs). The details are saved in cache.
+* Dedicated view for showing profile related data + sign out button
+* 🆕 Settings view. Users can now determine which notifications they wish to receive. In the case of the review reminder’s notification they can set how often to get it. 
+* 🆕 Review reporting. Users can now report reviews they deem unfit for the platform.
+* 🆕 Bug reporting: Users can now send the team bug reports when they encounter issues in the application. They can also save these as drafts. 
+* 🆕 Hot categories widget. The Browse page now contains a small section telling users what the most reviewed categories are in the past week. 
+* 🆕 User’s reviews. Users can now see the review’s they have left from their profile.
 
 ## Eventual Connectivity Strategies
+`❗️TODO` 
 
 ## Caching Strategies
+`❗️TODO` 
 
 ## Multi-Threading/Concurrency Strategies
+`❗️TODO` 
 
 ## Local Storage Strategies
+`❗️TODO` 
 
 [Back to top](#table-of-contents)
 

@@ -146,7 +146,7 @@ The storage type is defined from this diagram, presented on the lectures:
 
 # Selected Business Questions
 
-This sprint expands on the last one for implementing specific business questions within our analytics system through an interactive Power BI dashboard. You can access the analytics dashboard through the next link:
+This sprint expands on the last one by implementing specific business questions within our analytics system through an interactive Power BI dashboard. You can access the analytics dashboard through the next link:
 - [Analytics Dashboard in Power BI](https://github.com/ISIS3510-202410-Team23/Analytics)
 
 Each question is aimed at enhancing our understanding of customer behavior and business operations. New questions will be marked with this emoji: 🆕
@@ -235,8 +235,10 @@ Caching improves performance, reduces energy use, and lowers backend load by sto
 
 1. **Network falling back to cache** when fetching data from the Browse Feed and ForYou. In the first instance, the application will try to get the spots data from the backend service (Firebase), if there is no connection and this data cannot be fetched then the information is retrieved from the cache.  This strategy is relevant here because we want to prioritize having up to date information about the spots the user is browsing.
 2. **Cache falling back to the network** when fetching data for the Browse View, the application first checks if data is available in the cache, if so this the data that is fetched to be displayed. If there is no cached data then the information regarding the saved bookmarks is fetched from the backend service (Firebase). Here it is not as important to have the latest data but rather that it is available regardless of connection for the user.
-  * Swift: NSCache
-  * Flutter: SharedPreferences
+
+All of these strategies use the following tools:
+* Swift: NSCache
+* Flutter: SharedPreferences
 
 ## Multi-Threading/Concurrency Strategy
 

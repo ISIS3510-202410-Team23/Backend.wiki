@@ -306,7 +306,7 @@ Local storage, or installed data, allows mobile apps to have all the necessary d
 [Back to top](#table-of-contents)
 
 # New Views Implemented
-Within the five new features implemented mentioned in the previous section, four of those include new views. Images of them for each platform are shown below.
+Within the five new features implemented mentioned in the previous section, four of those include new views. Images of them for each platform are shown below (Flutter and Swfit respectively).
 
 ## Settings
 <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/e5aa142a-f82c-4459-9e7f-0dc81da497cf"> <img height="500" alt="settings-flutter" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/e5aa142a-f82c-4459-9e7f-0dc81da497cf"> </a>

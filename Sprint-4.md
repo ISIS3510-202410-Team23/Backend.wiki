@@ -48,9 +48,10 @@ The second repaint observed in this widget was in the images_display widget and 
 
 <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/edb798a3-e66b-4b82-bada-bdcc89906d3c"> <img alt="changes3-mo-1-flutter" width="600" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/edb798a3-e66b-4b82-bada-bdcc89906d3c"> </a>
 
-The change was done as follows:
+The change, after removal of dead code and the MO, is as follows:
+![image](https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/14bf75cf-5c1a-41e5-b0be-8fbdd95fb6fb)
 
-<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/6f6fd6ba-da84-4dca-b523-e7ba18e525ee"> <img alt="changes4-mo-1-flutter" width="600" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/6f6fd6ba-da84-4dca-b523-e7ba18e525ee"> </a>
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/14bf75cf-5c1a-41e5-b0be-8fbdd95fb6fb"> <img alt="changes4-mo-1-flutter" width="600" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/14bf75cf-5c1a-41e5-b0be-8fbdd95fb6fb"> </a>
 
 **Before MO:** <br>
 

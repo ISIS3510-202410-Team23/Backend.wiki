@@ -306,31 +306,29 @@ Local storage, or installed data, allows mobile apps to have all the necessary d
 [Back to top](#table-of-contents)
 
 # New Views Implemented
-As the prevous subsection mentioned, four new views where implemented. Screenshots of each one for both platforms are shown below:
+Within the five new features implemented mentioned in the previous section, four of those include new views. Images of them for each platform are shown below.
 
 ## Settings
-<img height="500" alt="settings-flutter" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/e5aa142a-f82c-4459-9e7f-0dc81da497cf">
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/e5aa142a-f82c-4459-9e7f-0dc81da497cf"> <img height="500" alt="settings-flutter" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/e5aa142a-f82c-4459-9e7f-0dc81da497cf"> </a>
 <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/77b3e217-abe9-4771-ab97-56a30307e9ac"> <img height="500" alt="settings-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/77b3e217-abe9-4771-ab97-56a30307e9ac"> </a>
 
 Note: if you click on the images you can view a larger version of them
 
 ## Review Reporting
-<img height="500" alt="review-reporting-flutter" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/5d94636b-adb4-4bbe-a6a2-addf4246e553">
-
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/5d94636b-adb4-4bbe-a6a2-addf4246e553"> <img height="500" alt="review-reporting-flutter" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/5d94636b-adb4-4bbe-a6a2-addf4246e553"> </a>
 <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/ac98004b-5b10-4b12-901f-d049651fa6b6"> <img height="500" alt="review-reporting-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/ac98004b-5b10-4b12-901f-d049651fa6b6"> </a>
 
 Note: if you click on the images you can view a larger version of them
 
 ## Bug Reporting
-<img height="500" alt="bug-reporting-flutter" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/2c5dbff3-0faa-4f46-b1e0-7625704e8f16">
-
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/2c5dbff3-0faa-4f46-b1e0-7625704e8f16"> <img height="500" alt="bug-reporting-flutter" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/2c5dbff3-0faa-4f46-b1e0-7625704e8f16"> </a>
 <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/96eb45bd-a97d-46ab-a674-c58d2d024913"> <img height="500" alt="bug-reporting-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/96eb45bd-a97d-46ab-a674-c58d2d024913"> </a>
 
 Note: if you click on the images you can view a larger version of them
 
 ## User's Reviews
 <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/719a6d9f-ad86-4123-ad8d-b7c54ee26301"> <img height="500" alt="users-reviews-flutter" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/719a6d9f-ad86-4123-ad8d-b7c54ee26301"> </a>
-<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/fcc963df-becf-4581-8ab5-42fb40fd44f9"> <img height="500" alt="users-reviews-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/fcc963df-becf-4581-8ab5-42fb40fd44f9"> </a> <br>
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/fcc963df-becf-4581-8ab5-42fb40fd44f9"> <img height="500" alt="users-reviews-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/fcc963df-becf-4581-8ab5-42fb40fd44f9"> </a> <
 
 Note: if you click on the images you can view a larger version of them
 

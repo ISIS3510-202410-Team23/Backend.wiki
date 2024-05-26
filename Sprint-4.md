@@ -279,10 +279,11 @@ You can watch our ethics video [here]()  or by clicking on the image.
 [Back to top](#table-of-contents)
 
 # Application Releases
-`❗️TODO`
 ## Flutter
+- **Release:** The release for sprint 4 is [here](). `❗️TODO`
 
 ## Swift
+- **Release:** The release for sprint 4 is [here](). `❗️TODO`
 
 [Back to top](#table-of-contents)
 

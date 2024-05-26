@@ -137,11 +137,10 @@ Storage type | N/A
 Stored data type | N/A
 Screenshots | <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/0560b42e-ec0d-4dbb-bc86-e96a7ffa4205"> <img height="400" alt="ec-11-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/0560b42e-ec0d-4dbb-bc86-e96a7ffa4205"> </a> <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/77993013/85cf19d8-842d-47b7-a6bf-8e27acb7c2ee"> <img height="400" alt="Captura de pantalla 2024-04-26 222409" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/77993013/85cf19d8-842d-47b7-a6bf-8e27acb7c2ee"> </a> <br> Note: if you click on the images you can view a larger version of them.
 
-
-
 The storage type is defined from this diagram, presented on the lectures:
 
-<a href="https://file.notion.so/f/f/0dbfc1f2-a2ae-453e-b8c6-9821cb3711ea/fb776edc-fbd9-40ca-af59-4763964cb506/Untitled.png?id=7d92111d-d86c-4f31-80b6-a112fa98a64e&table=block&spaceId=0dbfc1f2-a2ae-453e-b8c6-9821cb3711ea&expirationTimestamp=1714255200000&signature=SvEjHsA2Z4pnMIJTIDQ7jWhsmP9NEWGzpZ4LwPkcgsg&downloadName=Untitled.png"><img src = "https://file.notion.so/f/f/0dbfc1f2-a2ae-453e-b8c6-9821cb3711ea/fb776edc-fbd9-40ca-af59-4763964cb506/Untitled.png?id=7d92111d-d86c-4f31-80b6-a112fa98a64e&table=block&spaceId=0dbfc1f2-a2ae-453e-b8c6-9821cb3711ea&expirationTimestamp=1714255200000&signature=SvEjHsA2Z4pnMIJTIDQ7jWhsmP9NEWGzpZ4LwPkcgsg&downloadName=Untitled.png" width= "600"></a>
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/b47def19-022d-4e09-bcb5-cd68ec27ae64"> <img src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/b47def19-022d-4e09-bcb5-cd68ec27ae64" width= "600"> </a>
+
 
 [Back to top](#table-of-contents)
 

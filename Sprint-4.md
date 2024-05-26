@@ -34,7 +34,7 @@ Welcome to our documentation for Sprint 4! In this update, we're showcasing the 
 `❗️TODO: intro?` 
 ## Flutter MOs
 ### Reduced Re-painting within the Restaurant Cards
-`❗️TODO` 
+In our ongoing efforts to enhance app performance and user experience, we identified unnecessary re-paintings within the restaurant card widgets. We observed that various elements, such as image containers and category section backgrounds, were being repainted with the color white multiple times, which was redundant and inefficient. To address this, we removed extraneous repaints and optimized the background colors to reduce memory consumption and improve rendering speeds. 
 
 **Changes made:** <br>
 
@@ -74,7 +74,7 @@ As we can see in the previous image the memory consumption now dropped 12 MB and
 Note: if you click on the images you can view a larger version of them
 
 ### Optimizing Access and Logging in Repository Files
-`❗️TODO` 
+By implementing key optimizations in how our Flutter app accesses Firestore and manages debug logs, we aimed to streamline operations and improve overall app performance. These changes not only reduce the overhead associated with data management but also ensure that our logs remain clear and meaningful, facilitating easier debugging and maintenance. This section details the modifications we made to optimize Firestore instance usage and refine our logging strategy.
 
 **Changes made:** <br>
 

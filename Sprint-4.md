@@ -134,6 +134,12 @@ Note: if you click on the images you can view a larger version of them
 [Back to top](#back-to-top)
 
 # Selected Business Questions
+This sprint expands on the last ones by implementing specific business questions within our analytics system through an interactive Power BI dashboard. You can access the analytics dashboard through the next link:
+
+- [Analytics Dashboard in Power BI](https://github.com/ISIS3510-202410-Team23/Analytics)
+
+Each question is aimed at enhancing our understanding of customer behavior and business operations. New questions will be marked with this emoji: 🆕
+
 Please note that previously implemented BQs have links in them that will redirect you to the subsection of the corresponding sprint's page where they're explained.
 
 ## Type 1: App's Telemetry

@@ -4,20 +4,24 @@
 # Table of contents 
 1. [Value Proposition](#value-proposition)
 2. [Micro-Optimization Strategies](#micro-optimization-strategies)
-   1. [Flutter MOs]()
-   2. [Swift MOs]()
+   1. [Flutter MOs](#flutter-mos)
+   2. [Swift MOs](#swift-mos)
 3. [List of Implemented Features](#list-of-implemented-features)
    1. [Eventual Connectivity Strategies](#eventual-connectivity-strategies)
    2. [Caching Strategies](#caching-strategies)
    3. [Multi/Threading/Concurrency-Strategies](#multi-threadingconcurrency-strategies)
    4. [Local Storage Strategies](#local-storeage-strategies)
-4. [Views implemented](#views-implemented)
+4. [New Views implemented](#new-views-implemented)
+   1. [Settings](#settings)
+   2. [Review Reporting](#review-reporting)
+   3. [Bug Reporting](#bug-reporting)
+   4. [User's Reviews](#users-reviews)
 5. [Selected Business Questions](#selected-business-questions) 
-    1. [Type 1: App's Telemetry](#type-1-apps-telemetry) 
-    2. [Type 2: Direct User Improvement](#type-2-direct-user-improvement)
-    3. [Type 3: New or Deprecated/Updated Features](#type-3-new-or-deprecatedupdated-features)
-    4. [Type 4: Benefits from Data](#type-4-benefits-from-data)
-    5. [Type *: Combination of Types](#type--combination-of-types)
+   1. [Type 1: App's Telemetry](#type-1-apps-telemetry) 
+   2. [Type 2: Direct User Improvement](#type-2-direct-user-improvement)
+   3. [Type 3: New or Deprecated/Updated Features](#type-3-new-or-deprecatedupdated-features)
+   4. [Type 4: Benefits from Data](#type-4-benefits-from-data)
+   5. [Type *: Combination of Types](#type--combination-of-types)
 6. [Ethics Video](#ethics-video)
 7. [Application Releases](#application-releases)
 
@@ -27,21 +31,24 @@
 [Back to top](#table-of-contents)
 
 # Micro-Optimization Strategies
-`❗️TODO` 
+`❗️TODO: intro?` 
 ## Flutter MOs
 ### [MO 1]
+`❗️TODO` 
 
 **Before MO:** <br>
 
 **After MO:** <br>
 
 ### [MO 2]
+`❗️TODO` 
 
 **Before MO:** <br>
 
 **After MO:** <br>
 
 ### [MO 3]
+`❗️TODO` 
 
 **Before MO:** <br>
 
@@ -55,12 +62,14 @@
 **After MO:** <br>
 
 ### [M.O. 2]
+`❗️TODO` 
 
 **Before MO:** <br>
 
 **After MO:** <br>
 
 ### [M.O. 3]
+`❗️TODO` 
 
 **Before MO:** <br>
 
@@ -81,7 +90,7 @@ This section shows a comprehensive list on all of the features implemented in bo
 * Drafting of spot reviews: users can leave a review unfinished and choose to save it in local storage. This draft can be used to re-fill in data if they chose to make a new review.
 * Bookmarks View + Functionality. Users can now bookmark their favorite spots and see them in the Bookmarks Tab. The chosen ones are saved in local storage (just the IDs). The details are saved in cache.
 * Dedicated view for showing profile related data + sign out button
-* 🆕 Settings view. Users can now determine which notifications they wish to receive. In the case of the review reminder’s notification they can set how often to get it. 
+* 🆕 Settings. Users can now determine which notifications they wish to receive. In the case of the review reminder’s notification they can set how often to get it. 
 * 🆕 Review reporting. Users can now report reviews they deem unfit for the platform.
 * 🆕 Bug reporting: Users can now send the team bug reports when they encounter issues in the application. They can also save these as drafts. 
 * 🆕 Hot categories widget. The Browse page now contains a small section telling users what the most reviewed categories are in the past week. 
@@ -101,13 +110,38 @@ This section shows a comprehensive list on all of the features implemented in bo
 
 [Back to top](#table-of-contents)
 
+# New Views Implemented
+As the prevous subsection memtioned, fore new views where implemented. Screenshots of each one for both platforms are shown below:
+
+## Settings
+<img height="500" alt="settings-flutter" src="">
+<img height="500" alt="settings-swift" src="">
+
+## Review Reporting
+<img height="500" alt="review-reporting-flutter" src="">
+<img height="500" alt="review-reporting-swift" src="">
+
+## Bug Reporting
+<img height="500" alt="bug-reporting-flutter" src="">
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/96eb45bd-a97d-46ab-a674-c58d2d024913"> <img height="500" alt="bug-reporting-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/96eb45bd-a97d-46ab-a674-c58d2d024913"> </a>
+
+## User's Reviews
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/719a6d9f-ad86-4123-ad8d-b7c54ee26301"> <img height="500" alt="users-reviews-flutter" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/719a6d9f-ad86-4123-ad8d-b7c54ee26301"> </a>
+<img height="500" alt="users-reviews-swift" src=""> <br>
+
+Note: if you click on the images you can view a larger version of them
+
+[Back to top](#back-to-top)
+
 # Selected Business Questions
 Please note that previously implemented BQs have links in them that will redirect you to the subsection of the corresponding sprint's page where they're explained.
 
 ## Type 1: App's Telemetry
 ### 🆕 How long is fetching for a spot's detail taking, on average?
+`❗️TODO` 
 
 ### 🆕 How many bugs have been reported in the last 30 days?
+`❗️TODO` 
 
 ## Type 2: Direct User Improvement
 ### How many days have passed since the user last left a review?
@@ -137,6 +171,7 @@ Please note that previously implemented BQs have links in them that will redirec
 [Check sprint 3 wiki page](https://github.com/ISIS3510-202410-Team23/Backend/wiki/Sprint-3#-how-many-unfinished-reviews-does-each-spot-have)
 
 ### 🆕 What are the most commonly searched spots in the browse view?
+`❗️TODO` 
 
 ## Type *: Combination of Types
 ### How many reviews have pictures in them?

@@ -67,7 +67,6 @@ In order to understand our baseline of resource consumption we ran the app and t
 
 **After MO:** <br>
  
-![image](https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/dac57b71-414d-459c-bb9a-ff75b9ff9471)
 
 <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/dac57b71-414d-459c-bb9a-ff75b9ff9471"> <img alt="before-mo-1-flutter" width="800" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/dac57b71-414d-459c-bb9a-ff75b9ff9471"> </a>
 

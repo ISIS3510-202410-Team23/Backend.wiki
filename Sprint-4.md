@@ -115,11 +115,11 @@ As the prevous subsection memtioned, fore new views where implemented. Screensho
 
 ## Settings
 <img height="500" alt="settings-flutter" src="">
-<img height="500" alt="settings-swift" src="">
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/77b3e217-abe9-4771-ab97-56a30307e9ac"> <img height="500" alt="settings-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/77b3e217-abe9-4771-ab97-56a30307e9ac"> </a>
 
 ## Review Reporting
 <img height="500" alt="review-reporting-flutter" src="">
-<img height="500" alt="review-reporting-swift" src="">
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/ac98004b-5b10-4b12-901f-d049651fa6b6"> <img height="500" alt="review-reporting-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/ac98004b-5b10-4b12-901f-d049651fa6b6"> </a>
 
 ## Bug Reporting
 <img height="500" alt="bug-reporting-flutter" src="">

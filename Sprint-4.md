@@ -7,6 +7,10 @@
    1. [Flutter MOs]()
    2. [Swift MOs]()
 3. [List of Implemented Features](#list-of-implemented-features)
+   1. [Eventual Connectivity Strategies](#eventual-connectivity-strategies)
+   2. [Caching Strategies](#caching-strategies)
+   3. [Multi/Threading/Concurrency-Strategies](#multi-threadingconcurrency-strategies)
+   4. [Local Storage Strategies](#local-storeage-strategies)
 4. [Views implemented](#views-implemented)
 5. [Selected Business Questions](#selected-business-questions) 
     1. [Type 1: App's Telemetry](#type-1-apps-telemetry) 
@@ -66,11 +70,21 @@
 
 # List of Implemented Features
 `❗️TODO` 
+This section shows a comprehensive list on all of the features implemented in both applications, including the ones developed in the last sprints. All of the features from Sprint 4 are marked with this emoji: 🆕
+- 
+
+## Eventual Connectivity Strategies
+
+## Caching Strategies
+
+## Multi-Threading/Concurrency Strategies
+
+## Local Storage Strategies
 
 [Back to top](#table-of-contents)
 
 # Selected Business Questions
-
+Please note that previously implemented BQs have links in them that will redirect you to the subsection of the corresponding sprint's page where they're explained.
 
 ## Type 1: App's Telemetry
 ### 🆕 How long is fetching for a spot's detail taking, on average?

@@ -70,15 +70,48 @@
 [Back to top](#table-of-contents)
 
 # Selected Business Questions
+
+
 ## Type 1: App's Telemetry
+### 🆕 How long is fetching for a spot's detail taking, on average?
+
+### 🆕 How many bugs have been reported in the last 30 days?
 
 ## Type 2: Direct User Improvement
+### How many days have passed since the user last left a review?
+[Check sprint 2 wiki page](https://github.com/ISIS3510-202410-Team23/Backend/wiki/Sprint-2/#how-many-days-have-passed-since-the-user-last-left-a-review)
+
+### What are the 5 most recently searched spots by the user?
+[Check sprint 3 wiki page](https://github.com/ISIS3510-202410-Team23/Backend/wiki/Sprint-3#-what-are-the-5-most-recently-searched-spots-by-the-user)
 
 ## Type 3: New or Deprecated/Updated Features
+### What sections of the review are not being filled?
+[Check sprint 2 wiki page](https://github.com/ISIS3510-202410-Team23/Backend/wiki/Sprint-2/#what-sections-of-the-review-are-not-being-filled)
+
+### How often (in a monthly period) has the user left a review for a food option?
+[Check sprint 2 wiki page](https://github.com/ISIS3510-202410-Team23/Backend/wiki/Sprint-2/#how-often-in-a-monthly-period-has-the-user-left-a-review-for-a-food-option)
+
+### How many people have saved restaurants with the bookmarking feature?
+[Check sprint 3 wiki page](https://github.com/ISIS3510-202410-Team23/Backend/wiki/Sprint-3#-how-many-people-have-saved-restaurants-with-the-bookmarking-feature)
 
 ## Type 4: Benefits from Data
+### What area has the highest concentration of reviewed restaurants?
+[Check sprint 2 wiki page](https://github.com/ISIS3510-202410-Team23/Backend/wiki/Sprint-2/#what-area-has-the-highest-concentration-of-reviewed-restaurants)
+
+### What kind of food are the most reviewed restaurants offering?
+[Check sprint 2 wiki page](https://github.com/ISIS3510-202410-Team23/Backend/wiki/Sprint-2/#what-kind-of-food-are-the-most-reviewed-restaurants-offering)
+
+### How many unfinished reviews does each spot have?
+[Check sprint 3 wiki page](https://github.com/ISIS3510-202410-Team23/Backend/wiki/Sprint-3#-how-many-unfinished-reviews-does-each-spot-have)
+
+### 🆕 What are the most commonly searched spots in the browse view?
 
 ## Type *: Combination of Types
+### How many reviews have pictures in them?
+[Check sprint 2 wiki page](https://github.com/ISIS3510-202410-Team23/Backend/wiki/Sprint-2/#how-many-reviews-have-pictures-in-them)
+
+### What are the highest reviewed restaurants?
+[Check sprint 2 wiki page](https://github.com/ISIS3510-202410-Team23/Backend/wiki/Sprint-2/#what-are-the-highest-reviewed-restaurants)
 
 [Back to top](#table-of-contents)
 

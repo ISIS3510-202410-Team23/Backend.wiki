@@ -104,20 +104,57 @@ One example of the changes made can be found below. Note that even though the re
 
 Note: if you click on the images you can view a larger version of them
 
-### [MO 2]
-`❗️TODO` 
+### Optimized fetching with TaskGroups
 
-**Changes made:** <br>
+This MO is aimed at chaning the logic of fetching in reviews for a spot. Instead of being serial, this is done using `TaskGroups` where each `Task` has the responsibility of fetching a review given it's snapshot. From a user's perspective this significantly reduced the loading time in Spots with more reviews.
 
-<a href=""> <img alt="changes-mo-2-swift" width="600" src=""> </a>
+**Changes made**
 
-**Before MO:** <br>
+1. **Refactored Query Execution:**
+   
+   - **Before MO:**
+     
+     ```swift
+     for reviewRef in spot.reviewData.userReviews {
+            let review = try await self.getReview(ref: reviewRef)
+            reviews.append(review)
+        }
+     ```
+   
+   - **After MO:**
+     
+     ```swift
+     // Use a task group to fetch reviews concurrently
+        try await withThrowingTaskGroup(of: Review.self) { group in
+            for reviewRef in spot.reviewData.userReviews {
+                group.addTask {
+                    return try await self.getReview(ref: reviewRef)
+                }
+            }
+     
+            // Collect all reviews
+            for try await review in group {
+                reviews.append(review)
+            }
+        }
+     ```
 
-<a href=""> <img alt="before-mo-2-swift" width="800" src=""> </a>
+## Profiling
 
-**After MO:** <br>
+Take a look at the changes in the stack weight (ms) before and after the optimization, we can see that the time spent on the `getSpotById` function which is the called of `getReview` has reduced.
 
-<a href=""> <img alt="after-mo-2-swift" width="800" src=""> </a>
+**BEFORE**
+
+<a href="https://github.com/ISIS3510-202410-Team23/SwiftApp/assets/61592394/aa259dfd-cc42-440f-984b-ee39ec6f5c55">
+<img src="https://github.com/ISIS3510-202410-Team23/SwiftApp/assets/61592394/aa259dfd-cc42-440f-984b-ee39ec6f5c55" alt="mo-2-swift" width="800">
+</a>
+
+**AFTER**
+
+<a href="https://github.com/ISIS3510-202410-Team23/SwiftApp/assets/61592394/15af41bd-fa2d-4538-a8aa-24cda2361bf6">
+<img src="https://github.com/ISIS3510-202410-Team23/SwiftApp/assets/61592394/15af41bd-fa2d-4538-a8aa-24cda2361bf6" alt="mo-2-swift" width="800">
+</a>
+
 
 Note: if you click on the images you can view a larger version of them
 

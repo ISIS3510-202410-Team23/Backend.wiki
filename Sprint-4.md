@@ -54,7 +54,8 @@ The change, after removal of dead code and the MO, is as follows:
 
 The third repaint is seen in line 24 if the category section widget where the background is a color very similar to the white, which was elected to be changed in order to reduce memory consumption.
 
-<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/77a2aead-d6b0-4e1e-ae90-d1a97c971c38"> <img alt="changes4-mo-1-flutter" width="600" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/77a2aead-d6b0-4e1e-ae90-d1a97c971c38"> </a>
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/77a2aead-d6b0-4e1e-ae90-d1a97c971c38"> <img alt="changes5-mo-1-flutter" width="600" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/77a2aead-d6b0-4e1e-ae90-d1a97c971c38"> </a>
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/20af9977-f71d-4a47-9c92-8514ecb8e9c9"> <img alt="changes6-mo-1-flutter" width="600" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/20af9977-f71d-4a47-9c92-8514ecb8e9c9"> </a>
 
 
 **Before MO:** <br>

@@ -4,8 +4,8 @@
 # Table of contents 
 1. [Value Proposition](#value-proposition)
 2. [Micro-Optimization Strategies](#micro-optimization-strategies)
-   1. [Flutter M.O.s]()
-   2. [Swift M.O.s]()
+   1. [Flutter MOs]()
+   2. [Swift MOs]()
 3. [List of Implemented Features](#list-of-implemented-features)
 4. [Views implemented](#views-implemented)
 5. [Selected Business Questions](#selected-business-questions) 
@@ -24,9 +24,45 @@
 
 # Micro-Optimization Strategies
 `❗️TODO` 
-## Flutter M.O.s
+## Flutter MOs
+### [MO 1]
 
-## Swift M.O.s
+**Before MO:** <br>
+
+**After MO:** <br>
+
+### [MO 2]
+
+**Before MO:** <br>
+
+**After MO:** <br>
+
+### [MO 3]
+
+**Before MO:** <br>
+
+**After MO:** <br>
+
+## Swift MOs
+### Indexed Loops
+
+**Before MO:** <br>
+
+**After MO:** <br>
+
+### [M.O. 2]
+
+**Before MO:** <br>
+
+**After MO:** <br>
+
+### [M.O. 3]
+
+**Before MO:** <br>
+
+**After MO:** <br>
+
+[Back to top](#table-of-contents)
 
 # List of Implemented Features
 `❗️TODO` 
@@ -36,16 +72,26 @@
 # Selected Business Questions
 ## Type 1: App's Telemetry
 
+## Type 2: Direct User Improvement
+
+## Type 3: New or Deprecated/Updated Features
+
+## Type 4: Benefits from Data
+
+## Type *: Combination of Types
+
 [Back to top](#table-of-contents)
 
 # Ethics Video
-You can watch our ethics video [here]() `❗️TODO` or by clicking on the image.
+`❗️TODO`
+You can watch our ethics video [here]()  or by clicking on the image.
 
-<a href=""> <img width="500" alt="ethics-video" src=""> </a> <br> `❗️TODO` 
+<a href=""> <img width="500" alt="ethics-video" src=""> </a> <br>
 
 [Back to top](#table-of-contents)
 
 # Application Releases
+`❗️TODO`
 ## Flutter
 
 ## Swift

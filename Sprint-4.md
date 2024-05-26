@@ -36,44 +36,81 @@
 ### [MO 1]
 `❗️TODO` 
 
-**Before MO:** <br>
+**Before MO:** 
 
-**After MO:** <br>
+<a href=""> <img alt="before-mo-1-flutter" width="800" src=""> </a>
+
+**After MO:** 
+
+<a href=""> <img alt="before-mo-1-flutter" width="800" src=""> </a>
+
+Note: if you click on the images you can view a larger version of them
 
 ### [MO 2]
 `❗️TODO` 
 
-**Before MO:** <br>
+**Before MO:** 
 
-**After MO:** <br>
+<a href=""> <img alt="before-mo-2-flutter" width="800" src=""> </a>
+
+**After MO:** 
+
+<a href=""> <img alt="after-mo-2-flutter" width="800" src=""> </a>
+
+Note: if you click on the images you can view a larger version of them
 
 ### [MO 3]
 `❗️TODO` 
 
-**Before MO:** <br>
+**Before MO:** 
 
-**After MO:** <br>
+<a href=""> <img alt="before-mo-3-flutter" width="800" src=""> </a>
+
+**After MO:** 
+
+<a href=""> <img alt="after-mo-3-flutter" width="800" src=""> </a>
+
+Note: if you click on the images you can view a larger version of them
 
 ## Swift MOs
 ### Indexed Loops
+This MO aimed to change every use of a ForEach loop to an index loop. In total, 11 out 24 loops where changed to indexed (some where already indexed, some had to remain the same). To test how this improved performance, the Time Profiling tool was used, and the testing scenario involved launching the app, creating a review and then checking it was uploaded. Note how the time in seconds spent for each thread was slightly decreased.
 
-**Before MO:** <br>
+**Before MO:** 
 
-**After MO:** <br>
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/54dbc77a-4b08-445a-b886-f742a9d652f9"> <img alt="mo-1-swift" width="800" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/54dbc77a-4b08-445a-b886-f742a9d652f9"> </a>
+
+**After MO:** 
+
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/22eb6319-e393-4658-b2d9-a6babadff763"> <img alt="after-mo-1-swift" width="800" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/22eb6319-e393-4658-b2d9-a6babadff763"> </a>
+
+Note: if you click on the images you can view a larger version of them
 
 ### [M.O. 2]
 `❗️TODO` 
 
-**Before MO:** <br>
+**Before MO:** 
 
-**After MO:** <br>
+<a href=""> <img alt="before-mo-2-swift" width="800" src=""> </a>
+
+**After MO:** 
+
+<a href=""> <img alt="after-mo-2-swift" width="800" src=""> </a>
+
+Note: if you click on the images you can view a larger version of them
 
 ### [M.O. 3]
 `❗️TODO` 
 
-**Before MO:** <br>
+**Before MO:** 
 
-**After MO:** <br>
+<a href=""> <img alt="before-mo-3-swift" width="800" src=""> </a>
+
+**After MO:** 
+
+<a href=""> <img alt="after-mo-3-swift" width="800" src=""> </a>
+
+Note: if you click on the images you can view a larger version of them
 
 [Back to top](#table-of-contents)
 
@@ -150,13 +187,19 @@ As the prevous subsection memtioned, fore new views where implemented. Screensho
 <img height="500" alt="settings-flutter" src="">
 <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/77b3e217-abe9-4771-ab97-56a30307e9ac"> <img height="500" alt="settings-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/77b3e217-abe9-4771-ab97-56a30307e9ac"> </a>
 
+Note: if you click on the images you can view a larger version of them
+
 ## Review Reporting
 <img height="500" alt="review-reporting-flutter" src="">
 <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/ac98004b-5b10-4b12-901f-d049651fa6b6"> <img height="500" alt="review-reporting-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/ac98004b-5b10-4b12-901f-d049651fa6b6"> </a>
 
+Note: if you click on the images you can view a larger version of them
+
 ## Bug Reporting
 <img height="500" alt="bug-reporting-flutter" src="">
 <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/96eb45bd-a97d-46ab-a674-c58d2d024913"> <img height="500" alt="bug-reporting-swift" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/96eb45bd-a97d-46ab-a674-c58d2d024913"> </a>
+
+Note: if you click on the images you can view a larger version of them
 
 ## User's Reviews
 <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/719a6d9f-ad86-4123-ad8d-b7c54ee26301"> <img height="500" alt="users-reviews-flutter" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/719a6d9f-ad86-4123-ad8d-b7c54ee26301"> </a>

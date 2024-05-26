@@ -73,18 +73,36 @@ In order to understand our baseline of resource consumption we ran the app and t
 As we can see in the previous image the memory consumption now dropped 12 MB and while scrolling (gaps betwween events)there are no Garbage Collector Calls, which means our Browse view has good memory management strategies. (every event is a Reload for each change shown previously)
 Note: if you click on the images you can view a larger version of them
 
-### [MO 2]
+### Optimizing Access and Logging in Repository Files
 `❗️TODO` 
 
 **Changes made:** <br>
 
-<a href=""> <img alt="changes-mo-2-flutter" width="600" src=""> </a>
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/357875d1-678e-473e-8163-6c853097eabc"> <img alt="changes1-mo-2-flutter" width="600" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/357875d1-678e-473e-8163-6c853097eabc"> </a>
+
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/e01a778d-5229-4854-9698-d38c103b888f"> <img alt="changes2-mo-2-flutter" width="600" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/e01a778d-5229-4854-9698-d38c103b888f"> </a>
+
+In our Flutter app's Data/Repository, we have implemented optimizations to enhance performance and reduce unnecessary overhead. Originally, each method accessed Firestore by creating a new instance (FirebaseFirestore.instance). We've refactored this by initializing a single Firestore instance at the start of the repository, which is then reused across all methods. This change reduces the creation of redundant objects and minimizes the setup time for database operations, leading to faster execution and less memory usage. This was done for all the repository files (Spots, Reviews, Bugs, etc.)
+
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/8164694b-6383-4987-be58-f5e34a446585"> <img alt="changes3-mo-2-flutter" width="600" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/8164694b-6383-4987-be58-f5e34a446585"> </a>
+
+The other change made was made after understading our application originally contained numerous print statements scattered throughout the Repository files, which were intended for debugging purposes. These statements, while useful during development, can lead to performance degradation and cluttered log output in production. To address this, we've made the following adjustments:
+
+- *Removal of unnecessary print statements*: We audited our debug statements and removed those that were redundant or not critical for error tracking or debugging.
+- *Conditional logging with kDebugMode*: For the remaining debug statements, we wrapped them in a check for kDebugMode. This ensures that logging only occurs during development sessions and is disabled in production builds, thus preserving performance and cleanliness of the log files.
+
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/f51fa13c-8432-4a64-a4c6-15951ae22df9"> <img alt="changes4-mo-2-flutter" width="600" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78111596/f51fa13c-8432-4a64-a4c6-15951ae22df9"> </a>
+
 
 **Before MO:** <br>
+
+Each repository method created a new FirebaseFirestore instance, leading to redundant instantiation and excessive resource consumption. Simultaneously, the codebase was cluttered with uncontrolled print statements for debugging that were executed in both development and production environments. This resulted in increased latency for database operations and potential I/O bottlenecks from excessive log output, which could degrade app performance.
 
 <a href=""> <img alt="before-mo-2-flutter" width="800" src=""> </a>
 
 **After MO:** <br>
+
+We implemented a single FirebaseFirestore instance creation at the beginning of all repository methods, significantly reducing instantiation overhead and improving the efficiency of database operations. In tandem, we refined our debugging approach by removing unnecessary print statements and incorporating conditional logging with kDebugMode. This ensures that debug logs are only active during development, leading to cleaner log management and preventing performance issues in production. These optimizations have streamlined our application's resource management and operational efficiency, enhancing both developer experience and app performance.
 
 <a href=""> <img alt="after-mo-2-flutter" width="800" src=""> </a>
 

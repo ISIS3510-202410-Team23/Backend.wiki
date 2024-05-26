@@ -220,10 +220,16 @@ Please note that previously implemented BQs have links in them that will redirec
 
 ## Type 1: App's Telemetry
 ### 🆕 How long is fetching for a spot's detail taking, on average?
-`❗️TODO` 
+`❗️TODO: explicacion` 
+ 
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/8b651119-ea30-46b9-b7e8-4721ad475775"> <img alt="bq-1-1" height="400" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/8b651119-ea30-46b9-b7e8-4721ad475775"> </a>
+
+Note: if you click on the image you can view a larger version of it.
 
 ### 🆕 How many bugs have been reported in the last 30 days?
-`❗️TODO` 
+`❗️TODO: explicacion`
+ 
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/90f45a94-2985-49d3-8eec-17f05acb001f"> <img alt="bq-1-2" height="400" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/90f45a94-2985-49d3-8eec-17f05acb001f"> </a>
 
 ## Type 2: Direct User Improvement
 ### How many days have passed since the user last left a review?

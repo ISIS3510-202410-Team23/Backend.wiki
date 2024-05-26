@@ -289,7 +289,7 @@ Note: if you click on the image you can view a larger version of it.
 ### 🆕 What are the most commonly searched spots in the browse view?
 `❗️TODO: explicacion @alejandro`
 
-<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/361957f5-b852-40cc-b718-eaf197923919"> <img alt="bq-4-4" width="500" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/361957f5-b852-40cc-b718-eaf197923919"> </a> <br>
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/46dcc962-e113-4b0a-a675-ccea1090968c"> <img alt="bq-4-4" width="450" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/46dcc962-e113-4b0a-a675-ccea1090968c"> </a> <br>
 
 Note: if you click on the image you can view a larger version of it.
 

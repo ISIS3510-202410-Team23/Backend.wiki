@@ -97,16 +97,47 @@ This section shows a comprehensive list on all of the features implemented in bo
 * 🆕 User’s reviews. Users can now see the review’s they have left from their profile.
 
 ## Eventual Connectivity Strategies
-`❗️TODO` 
+In this section we detail eventual connectivity strategies, which are ways of solving the eventual connectivity scenarios detailed [before](https://github.com/ISIS3510-202410-Team23/Backend/wiki/Sprint-3#eventual-connectivity-scenarios).
+
+* At launch time (background fetch): When the application starts, spots for the BrowseView and ForYouView are fetched from the backend to be stored in cache and be shown to the user as soon as they are retrieved.
+* Pull (on user demand): the detailed data of spots (including reviews) is fetched once the user navigates to the spot detail view.
+* Showing alerts and indicators while the user is in offline mode.
+* We use both online-first strategies (in the Browse and ForYou views) and offline-first (in the Bookmarks view).
 
 ## Caching Strategies
-`❗️TODO` 
+Caching improves performance, reduces energy use, and lowers backend load by storing frequently accessed data in faster temporary storage. And although caching is a useful strategy, it has limitations. Caching is more expensive than persistent storage, so the cache size is smaller and limited, often stored in RAM. Therefore, we had to carefully decide what data to cache in order to maximize the benefits. In this section, we will explain how we implemented these strategies following the concepts we saw in the lectures.
+1. Network falling back to cache when fetching data from the Browse Feed and ForYou. In the first instance, the application will try to get the spots data from the backend service (Firebase), if there is no connection and this data cannot be fetched then the information is retrieved from the cache. This strategy is relevant here because we want to prioritize having up to date information about the spots the user is browsing.
+2. Cache falling back to the network when fetching data for the Browse View, the application first checks if data is available in the cache, if so this the data that is fetched to be displayed. If there is no cached data then the information regarding the saved bookmarks is fetched from the backend service (Firebase). Here it is not as important to have the latest data but rather that it is available regardless of connection for the user.
+   * Swift: NSCache
+   * Flutter: SharedPreferences
+3. 🆕 Network falling back to cache when fetching the Hot Categories. The application will try to fetch this information from the new backend endpoint. If there is not connection or this data cannot be retrieved, it will be fetched from cache. If the network request is successful, cache is updated with the new categories.his strategy is relevant here because we want to prioritize having up to date information about most popular categories at the time. Implemented with new Hot Categories feature.
+4. 🆕 Cache falling back to network when fetching the user’s reviews and displaying them in the profile view. The app first checks cache for reviews and displays the information there if available. Otherwise, it will fetch them from the backend service (Firebase) Here it is not as important to have the latest data but rather that it is available regardless of connection for the user since we don’t expect more than 1-2 reviews to be made per day per user. Implemented with new user review’s feature. 
 
 ## Multi-Threading/Concurrency Strategies
-`❗️TODO` 
+Concurrency is important to avoid overloading the main thread of execution. In Flutter, concurrency works only with asynchronous functions and futures, since it is a single threaded language. However, Swift does allow for multi-threading, which allows offloading long-running tasks to background threads, keeping the main thread responsive for a smooth user experience, while either executing in parallel or distributing the tasks. Taking these constraints into account, the following list details the strategies we use on each app for improving performance and user experience.
+1. [SWIFT] Delegate fetches (of browse and for you data) to other threads so it is done only once (at launch) not each time the user changes tab. – Implemented on top of the existing Browse and For You features
+2. [SWIFT] If more than 45 seconds have passed, dismiss the sign-in dialog that the GoogleSignIn package uses for showing its UI. (Since this component is not native to our application we couldn’t simply set a timeout, so the sign in flow executes on one thread and the timeout on another, if the latter finishes it first it synchronizes the UI to show the alert and dismiss the view, otherwise the flow continues as normal) – Implemented on top of the existing sign-in feature
+3. [FLUTTER] Due to Flutter's nature we were unable to develop multithreading strategies. After speaking with our lecturer, we were informed that we could do asynchronous programming instead of multithreading. Most of our tasks utilize this type of programming, for example we fetch the Suggestions list for the search bar with Futures and Awaits.
+4. 🆕 [SWIFT] When sending either a bug report or a review report to the backend we use Tasks to send the information asynchronously. By delegating this responsibility to another thread we can use a fire-and-forget strategy. The main thread fires this background thread but is not blocked by its result. Implemented with new Bug Reports and Review Reports Features  
+5. 🆕 [FLUTTER]
 
 ## Local Storage Strategies
-`❗️TODO` 
+Local storage, or installed data, allows mobile apps to have all the necessary data stored locally on the device. This enables the app to function mostly offline, without needing to constantly connect to the internet to retrieve data. The following list details the way we are using local storage in our apps.
+1. DB: the application saves drafts of reviews to a local SQLite database and the images within App-Specific files. Implemented with the feature of drafting of spot reviews:
+   * Swift: SQLite (Package to access local db) + FileManager (Image File)
+   * Flutter: SQLite (Package to access local db)
+2. Preferences: the application saves the IDs of the spots that have been bookmarked by the user in the Preferences – Implemented with the Bookmarks feature
+   * Swift: UserDefaults.shared
+   * Flutter: SharedPreferences
+3. File Manager: the application saves the recent searches made by the users to an app-specific file. – Implemented on top of the existing search feature in the Browse View.
+   * Swift: FileManager (JSON)
+   * Flutter: SharedPreferences
+4. 🆕 Preferences: the application saves the user’s set settings in local storage – Implemented with new settings feature
+   * Swift: UserDefaults.shared
+   * Flutter: SharedPreferences	
+5. 🆕 DB: the application saves drafts of Bug Reports to a local SQLite database. Implemented with the bug reports feature.
+   * Swift: SQLite (Package to access local db)
+   * Flutter: SQLite (Package to access local db)
 
 [Back to top](#table-of-contents)
 

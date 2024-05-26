@@ -222,7 +222,7 @@ Please note that previously implemented BQs have links in them that will redirec
 ### 🆕 How long is fetching for a spot's detail taking, on average?
 `❗️TODO: explicacion` 
  
-<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/8b651119-ea30-46b9-b7e8-4721ad475775"> <img alt="bq-1-1" height="400" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/8b651119-ea30-46b9-b7e8-4721ad475775"> </a>
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/8b651119-ea30-46b9-b7e8-4721ad475775"> <img alt="bq-1-1" height="500" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/8b651119-ea30-46b9-b7e8-4721ad475775"> </a>
 
 Note: if you click on the image you can view a larger version of it.
 

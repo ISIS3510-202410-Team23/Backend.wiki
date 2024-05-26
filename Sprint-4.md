@@ -40,12 +40,12 @@
 
 <a href=""> <img alt="changes-mo-1-flutter" width="600" src=""> </a>
 
-**Before MO:** 
+**Before MO:** <br>
 
 <a href=""> <img alt="before-mo-1-flutter" width="800" src=""> </a>
 
-**After MO:** 
-
+**After MO:** <br>
+ 
 <a href=""> <img alt="before-mo-1-flutter" width="800" src=""> </a>
 
 Note: if you click on the images you can view a larger version of them
@@ -57,11 +57,11 @@ Note: if you click on the images you can view a larger version of them
 
 <a href=""> <img alt="changes-mo-2-flutter" width="600" src=""> </a>
 
-**Before MO:** 
+**Before MO:** <br>
 
 <a href=""> <img alt="before-mo-2-flutter" width="800" src=""> </a>
 
-**After MO:** 
+**After MO:** <br>
 
 <a href=""> <img alt="after-mo-2-flutter" width="800" src=""> </a>
 
@@ -74,11 +74,11 @@ Note: if you click on the images you can view a larger version of them
 
 <a href=""> <img alt="changes-mo-3-flutter" width="600" src=""> </a>
 
-**Before MO:** 
+**Before MO:** <br>
 
 <a href=""> <img alt="before-mo-3-flutter" width="800" src=""> </a>
 
-**After MO:** 
+**After MO:** <br>
 
 <a href=""> <img alt="after-mo-3-flutter" width="800" src=""> </a>
 
@@ -94,11 +94,11 @@ One example of the changes made can be found below. Note that even though the re
 
 <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/e7323d9d-fe03-46c3-bdce-2a45db2c02d7"> <img alt="changes-mo-1-swift" width="600" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/e7323d9d-fe03-46c3-bdce-2a45db2c02d7"> </a>
 
-**Before MO:** 
+**Before MO:** <br>
 
 <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/54dbc77a-4b08-445a-b886-f742a9d652f9"> <img alt="mo-1-swift" width="800" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/54dbc77a-4b08-445a-b886-f742a9d652f9"> </a>
 
-**After MO:** 
+**After MO:** <br>
 
 <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/22eb6319-e393-4658-b2d9-a6babadff763"> <img alt="after-mo-1-swift" width="800" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/22eb6319-e393-4658-b2d9-a6babadff763"> </a>
 
@@ -111,11 +111,11 @@ Note: if you click on the images you can view a larger version of them
 
 <a href=""> <img alt="changes-mo-2-swift" width="600" src=""> </a>
 
-**Before MO:** 
+**Before MO:** <br>
 
 <a href=""> <img alt="before-mo-2-swift" width="800" src=""> </a>
 
-**After MO:** 
+**After MO:** <br>
 
 <a href=""> <img alt="after-mo-2-swift" width="800" src=""> </a>
 
@@ -128,11 +128,11 @@ Note: if you click on the images you can view a larger version of them
 
 <a href=""> <img alt="changes-mo-3-swift" width="600" src=""> </a>
 
-**Before MO:** 
+**Before MO:** <br>
 
 <a href=""> <img alt="before-mo-3-swift" width="800" src=""> </a>
 
-**After MO:** 
+**After MO:** <br>
 
 <a href=""> <img alt="after-mo-3-swift" width="800" src=""> </a>
 

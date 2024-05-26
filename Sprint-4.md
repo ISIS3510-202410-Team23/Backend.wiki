@@ -1,5 +1,5 @@
 # Introduction
-Welcome to our documentation for Sprint 4! In this update, we're showcasing the enhancements and new features that have been integrated into our application. This sprint, we've concentrated on micro-optimizations to boost performance and have introduced new functionalities that enhance user interactions and app usability. Our efforts focus on efficient data handling and innovative user interface improvements. Here you will find the technical advancements and user-centric features we've implemented in Sprint 4!
+Welcome to our documentation for Sprint 4! In this update, we're showcasing the enhancements and new features that have been integrated into our application. This sprint, we've concentrated on micro-optimizations to boost performance and have introduced new functionalities that enhance user interactions and app usability. Our efforts focus on efficient data handling and innovative user interface improvements. Here you will find the technical advancements and user-centric features we've implemented in Sprint 4! As per the previous sprints, all of our repositories were managed using the following [Git Workflow Guidelines](https://github.com/ISIS3510-202410-Team23/Backend/wiki/Git-Workflow).Finally, we underscore the ethical implications guiding our actions in the ethics video.
 
 # Table of contents 
 1. [Value Proposition](#value-proposition)
@@ -26,7 +26,13 @@ Welcome to our documentation for Sprint 4! In this update, we're showcasing the 
 7. [Application Releases](#application-releases)
 
 # Value Proposition
-`❗️TODO` 
+Our application empowers students to effortlessly share and discover new dining spots around campus through authentic reviews. Browsing allows students to swiftly access details like price, distance, and food categories, tailored to their preferences. We simplify your rating experience by categorizing your meal and providing key insights on waiting time, price, cleanliness, and food quality. We expect to provide a platform that will allow members of the university to share their gastronomical experiences near campus with other members of the community. This community-driven approach will allow users to see others' opinions regarding the options around campus and use this as an input to find a place that suits their preferences.
+
+We are aware that there are several apps such as Apparta and Google Maps that also offer users review functionality. On one hand, Apparta is an application that focuses on allowing its users to reserve a table at restaurants with the added value of a discount. Additionally, Google Maps also offers the option to review restaurants that are registered within the app. This feature allows users to rate and leave a comment about the place they will eat. On the other hand, Foodbook wants to provide a complete catalog of the gastronomical offer near campus and allow members of the university to make reviews. Our main differentiating factor lies in the contents of the catalog. Apparta and Google Maps usually post locations that are formalized restaurants, but the university is full of informal places and options that deliver food near the campus. These informal options tend to be overlooked or are hard to come by, and our app will be a platform to improve the visibility of several “hidden gems”.
+
+Our smart feature, a For You page which recommends users spots based on their reviews and ratings, adds value because it personalizes each user's experience based on their tastes. It's a feature very common in social media apps today like Instagram and TikTok. We hope this feature encourages users to try new restaurants without feeling like they are going way out of their comfort zone. Our context-aware feature, which sends a notification when a user is on-campus during lunch time (12-2pm) as a reminder to use the app and review where they ate, adds value because it incites the user to use the app. Drafting of spot reviews allows users to leave a review unfinished and choose to save it in local storage. This draft can be used to re-fill in data if they choose to make a new review, providing convenience and flexibility. The Bookmarks View + Functionality lets users bookmark their favorite spots and see them in the Bookmarks Tab. The chosen ones are saved in local storage (just the IDs) and the details are saved in cache, enhancing user experience by allowing quick access to preferred dining spots.
+
+A dedicated view for showing profile-related data and a sign-out button improves user navigation and account management, providing a centralized location for personal data and account settings. The settings view lets users determine which notifications they wish to receive, including setting the frequency of review reminder notifications, offering users control over their notification preferences. Review reporting allows users to report reviews they deem unfit for the platform, ensuring community quality and trust by maintaining the integrity and reliability of the reviews. Bug reporting enables users to send the team bug reports when they encounter issues in the application and save these as drafts, facilitating better app maintenance and user support. The hot categories widget on the Browse page shows users the most reviewed categories in the past week, helping users stay informed about trending dining categories. Lastly, users can see the reviews they have left from their profile, providing a personal review history and allowing users to track their dining experiences and reference past reviews. These features collectively enhance the overall user experience by providing more control, convenience, and relevant information, ensuring that Foodbook remains a valuable tool for discovering and sharing dining spots around campus.
 
 [Back to top](#table-of-contents)
 
@@ -54,7 +60,7 @@ The change, after removal of dead code and the MO, is as follows:
 
 The third repaint is seen in line 24 if the category section widget where the background is a color very similar to the white, which was elected to be changed in order to reduce memory consumption.
 
-<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/77a2aead-d6b0-4e1e-ae90-d1a97c971c38"> <img alt="changes5-mo-1-flutter" width="600" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/77a2aead-d6b0-4e1e-ae90-d1a97c971c38"> </a>
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/77a2aead-d6b0-4e1e-ae90-d1a97c971c38"> <img alt="changes5-mo-1-flutter" width="600" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/77a2aead-d6b0-4e1e-ae90-d1a97c971c38"> </a> <br>
 <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/20af9977-f71d-4a47-9c92-8514ecb8e9c9"> <img alt="changes6-mo-1-flutter" width="600" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/20af9977-f71d-4a47-9c92-8514ecb8e9c9"> </a>
 
 
@@ -62,8 +68,6 @@ The third repaint is seen in line 24 if the category section widget where the ba
 In order to understand our baseline of resource consumption we ran the app and this is the memory consumption for the app view.
 
 <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/e54d2595-fdd3-4440-9e1c-50e09bf03a55"> <img alt="before-mo-1-flutter" width="800" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/e54d2595-fdd3-4440-9e1c-50e09bf03a55"> </a>
-
-
 
 **After MO:** <br>
  
@@ -131,9 +135,9 @@ This MO aimed to change every use of a ForEach loop to an index loop. In total, 
 
 **Changes made:** <br>
 
-One example of the changes made can be found below. Even though the reserved word `ForEach` is still being used, the logic behind is changed.  Also, in this particular example, we no longer reverse the list, we take advantage of the index to go from the last to the first element.
+One example of the changes made can be found below. Even though the reserved word `ForEach` is still being used, the logic behind is changed. 
 
-<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/e7323d9d-fe03-46c3-bdce-2a45db2c02d7"> <img alt="changes-mo-1-swift" width="600" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/e7323d9d-fe03-46c3-bdce-2a45db2c02d7"> </a>
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/5f0945b5-fcda-4a6e-8881-de7cebed4cd7"> <img alt="changes-mo-1-swift" width="600" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/5f0945b5-fcda-4a6e-8881-de7cebed4cd7"> </a>
 
 **Before MO:** <br>
 
@@ -380,10 +384,10 @@ Note: if you click on the image you can view a larger version of it.
 [Back to top](#table-of-contents)
 
 # Ethics Video
-`❗️TODO`
-You can watch our ethics video [here]()  or by clicking on the image.
 
-<a href=""> <img width="500" alt="ethics-video" src=""> </a> <br>
+You can watch our ethics video [here](https://youtu.be/Ni6980aH25I)  or by clicking on the image.
+
+<a href="https://youtu.be/Ni6980aH25I"> <img width="500" alt="ethics-video" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/095bb19c-8a1a-462d-9769-a14e69bbcc6e"> </a> <br>
 
 [Back to top](#table-of-contents)
 

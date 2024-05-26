@@ -108,10 +108,12 @@ In this section we detail eventual connectivity strategies, which are ways of so
 Caching improves performance, reduces energy use, and lowers backend load by storing frequently accessed data in faster temporary storage. And although caching is a useful strategy, it has limitations. Caching is more expensive than persistent storage, so the cache size is smaller and limited, often stored in RAM. Therefore, we had to carefully decide what data to cache in order to maximize the benefits. In this section, we will explain how we implemented these strategies following the concepts we saw in the lectures.
 1. Network falling back to cache when fetching data from the Browse Feed and ForYou. In the first instance, the application will try to get the spots data from the backend service (Firebase), if there is no connection and this data cannot be fetched then the information is retrieved from the cache. This strategy is relevant here because we want to prioritize having up to date information about the spots the user is browsing.
 2. Cache falling back to the network when fetching data for the Browse View, the application first checks if data is available in the cache, if so this the data that is fetched to be displayed. If there is no cached data then the information regarding the saved bookmarks is fetched from the backend service (Firebase). Here it is not as important to have the latest data but rather that it is available regardless of connection for the user.
-   * Swift: NSCache
-   * Flutter: SharedPreferences
 3. 🆕 Network falling back to cache when fetching the Hot Categories. The application will try to fetch this information from the new backend endpoint. If there is not connection or this data cannot be retrieved, it will be fetched from cache. If the network request is successful, cache is updated with the new categories.his strategy is relevant here because we want to prioritize having up to date information about most popular categories at the time. Implemented with new Hot Categories feature.
 4. 🆕 Cache falling back to network when fetching the user’s reviews and displaying them in the profile view. The app first checks cache for reviews and displays the information there if available. Otherwise, it will fetch them from the backend service (Firebase) Here it is not as important to have the latest data but rather that it is available regardless of connection for the user since we don’t expect more than 1-2 reviews to be made per day per user. Implemented with new user review’s feature. 
+
+All of these strategies use the following tools:
+* Swift: NSCache
+* Flutter: SharedPreferences
 
 ## Multi-Threading/Concurrency Strategies
 Concurrency is important to avoid overloading the main thread of execution. In Flutter, concurrency works only with asynchronous functions and futures, since it is a single threaded language. However, Swift does allow for multi-threading, which allows offloading long-running tasks to background threads, keeping the main thread responsive for a smooth user experience, while either executing in parallel or distributing the tasks. Taking these constraints into account, the following list details the strategies we use on each app for improving performance and user experience.
@@ -123,7 +125,7 @@ Concurrency is important to avoid overloading the main thread of execution. In F
 
 ## Local Storage Strategies
 Local storage, or installed data, allows mobile apps to have all the necessary data stored locally on the device. This enables the app to function mostly offline, without needing to constantly connect to the internet to retrieve data. The following list details the way we are using local storage in our apps.
-1. DB: the application saves drafts of reviews to a local SQLite database and the images within App-Specific files. Implemented with the feature of drafting of spot reviews:
+1. DB: the application saves drafts of reviews to a local SQLite database and the images within App-Specific files. Implemented with the feature of drafting of spot reviews.
    * Swift: SQLite (Package to access local db) + FileManager (Image File)
    * Flutter: SQLite (Package to access local db)
 2. Preferences: the application saves the IDs of the spots that have been bookmarked by the user in the Preferences – Implemented with the Bookmarks feature

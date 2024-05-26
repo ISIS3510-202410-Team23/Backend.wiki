@@ -36,7 +36,7 @@
 ### [MO 1]
 `❗️TODO` 
 
-**Changes made:**
+**Changes made:** <br>
 
 <a href=""> <img alt="changes-mo-1-flutter" width="600" src=""> </a>
 
@@ -53,7 +53,7 @@ Note: if you click on the images you can view a larger version of them
 ### [MO 2]
 `❗️TODO` 
 
-**Changes made:**
+**Changes made:** <br>
 
 <a href=""> <img alt="changes-mo-2-flutter" width="600" src=""> </a>
 
@@ -70,7 +70,7 @@ Note: if you click on the images you can view a larger version of them
 ### [MO 3]
 `❗️TODO` 
 
-**Changes made:**
+**Changes made:** <br>
 
 <a href=""> <img alt="changes-mo-3-flutter" width="600" src=""> </a>
 
@@ -88,7 +88,8 @@ Note: if you click on the images you can view a larger version of them
 ### Indexed Loops
 This MO aimed to change every use of a ForEach loop to an index loop. In total, 11 out 24 loops where changed to indexed (some where already indexed, some had to remain the same). To test how this improved performance, the Time Profiling tool was used, and the testing scenario involved launching the app, creating a review and then checking it was uploaded. Note how the time in seconds spent for each thread was slightly decreased.
 
-**Changes made:**
+**Changes made:** <br>
+
 One example of the changes made can be found below. Note that even though the reserved word `ForEach` is still being used, the logic behind is changed. In this particular example it is also important to note how the we no longer reverse the list, we take advantages of the index to go from the last to the first element.
 
 <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/e7323d9d-fe03-46c3-bdce-2a45db2c02d7"> <img alt="changes-mo-1-swift" width="600" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/e7323d9d-fe03-46c3-bdce-2a45db2c02d7"> </a>
@@ -106,7 +107,7 @@ Note: if you click on the images you can view a larger version of them
 ### [MO 2]
 `❗️TODO` 
 
-**Changes made:**
+**Changes made:** <br>
 
 <a href=""> <img alt="changes-mo-2-swift" width="600" src=""> </a>
 
@@ -123,7 +124,7 @@ Note: if you click on the images you can view a larger version of them
 ### [MO 3]
 `❗️TODO` 
 
-**Changes made:**
+**Changes made:** <br>
 
 <a href=""> <img alt="changes-mo-3-swift" width="600" src=""> </a>
 

@@ -23,7 +23,7 @@ Welcome to our documentation for Sprint 4! In this update, we're showcasing the 
    4. [Type 4: Benefits from Data](#type-4-benefits-from-data)
    5. [Type *: Combination of Types](#type--combination-of-types)
 6. [Ethics Video](#ethics-video)
-7. [Application Releases](#application-releases)
+7. [Application Releases & APKs](#application-releases--apks)
 
 # Value Proposition
 Our application empowers students to effortlessly share and discover new dining spots around campus through authentic reviews. Browsing allows students to swiftly access details like price, distance, and food categories, tailored to their preferences. We simplify your rating experience by categorizing your meal and providing key insights on waiting time, price, cleanliness, and food quality. We expect to provide a platform that will allow members of the university to share their gastronomical experiences near campus with other members of the community. This community-driven approach will allow users to see others' opinions regarding the options around campus and use this as an input to find a place that suits their preferences.
@@ -391,12 +391,14 @@ You can watch our ethics video [here](https://youtu.be/Ni6980aH25I)  or by click
 
 [Back to top](#table-of-contents)
 
-# Application Releases
+# Application Releases & APKs
 ## Flutter
 - **Release:** The release for sprint 4 is [here](). `❗️TODO`
+- **APK:** The APK for sprint 3 is [here](). `❗️TODO`
 
 ## Swift
-- **Release:** The release for sprint 4 is [here](). `❗️TODO`
+- **Release:** The release for sprint 4 is [here](https://github.com/ISIS3510-202410-Team23/SwiftApp/releases/tag/v3.0.0). 
+- **APK:** Pending instructions by lecturers or TA.s
 
 [Back to top](#table-of-contents)
 

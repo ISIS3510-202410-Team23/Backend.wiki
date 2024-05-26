@@ -61,13 +61,15 @@ The third repaint is seen in line 24 if the category section widget where the ba
 **Before MO:** <br>
 In order to understand our baseline of resource consumption we ran the app and this is the memory consumption for the app view.
 
-<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/95673fd3-77f1-4fc4-9bd6-a328fc531594"> <img alt="before-mo-1-flutter" width="800" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/95673fd3-77f1-4fc4-9bd6-a328fc531594"> </a>
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/e54d2595-fdd3-4440-9e1c-50e09bf03a55"> <img alt="before-mo-1-flutter" width="800" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/e54d2595-fdd3-4440-9e1c-50e09bf03a55"> </a>
+
 
 
 **After MO:** <br>
  
+![image](https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/dac57b71-414d-459c-bb9a-ff75b9ff9471)
 
-<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/f2632d6d-fda5-4b81-b6ca-a7d55f80a2f8"> <img alt="before-mo-1-flutter" width="800" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/f2632d6d-fda5-4b81-b6ca-a7d55f80a2f8"> </a>
+<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/dac57b71-414d-459c-bb9a-ff75b9ff9471"> <img alt="before-mo-1-flutter" width="800" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/78000303/dac57b71-414d-459c-bb9a-ff75b9ff9471"> </a>
 
 As we can see in the previous image the memory consumption now dropped 12 MB and while scrolling (gaps betwween events)there are no Garbage Collector Calls, which means our Browse view has good memory management strategies. (every event is a Reload for each change shown previously)
 Note: if you click on the images you can view a larger version of them

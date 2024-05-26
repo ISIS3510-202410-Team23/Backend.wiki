@@ -1,5 +1,5 @@
 # Introduction
-`❗️TODO`
+Welcome to our documentation for Sprint 4! In this update, we're showcasing the enhancements and new features that have been integrated into our application. This sprint, we've concentrated on micro-optimizations to boost performance and have introduced new functionalities that enhance user interactions and app usability. Our efforts focus on efficient data handling and innovative user interface improvements. Here you will find the technical advancements and user-centric features we've implemented in Sprint 4!
 
 # Table of contents 
 1. [Value Proposition](#value-proposition)
@@ -261,7 +261,7 @@ Concurrency is important to avoid overloading the main thread of execution. In F
 2. [SWIFT] If more than 45 seconds have passed, dismiss the sign-in dialog that the GoogleSignIn package uses for showing its UI. (Since this component is not native to our application we couldn’t simply set a timeout, so the sign in flow executes on one thread and the timeout on another, if the latter finishes it first it synchronizes the UI to show the alert and dismiss the view, otherwise the flow continues as normal) – Implemented on top of the existing sign-in feature
 3. [FLUTTER] Due to Flutter's nature we were unable to develop multithreading strategies. After speaking with our lecturer, we were informed that we could do asynchronous programming instead of multithreading. Most of our tasks utilize this type of programming, for example we fetch the Suggestions list for the search bar with Futures and Awaits.
 4. 🆕 [SWIFT] When sending either a bug report or a review report to the backend we use Tasks to send the information asynchronously. By delegating this responsibility to another thread we can use a fire-and-forget strategy. The main thread fires this background thread but is not blocked by its result. Implemented with new Bug Reports and Review Reports Features  
-5. 🆕 [FLUTTER]
+5. 🆕 [FLUTTER] For the implementation of new features, the Flutter monothread limitation remains, nonetheless, we used awaits, Futures, and asyncs in order to develop the new features. These components are key for posting and fetching information from local and external storage
 
 ## Local Storage Strategies
 Local storage, or installed data, allows mobile apps to have all the necessary data stored locally on the device. This enables the app to function mostly offline, without needing to constantly connect to the internet to retrieve data. The following list details the way we are using local storage in our apps.
@@ -323,14 +323,14 @@ Please note that previously implemented BQs have links in them that will redirec
 
 ## Type 1: App's Telemetry
 ### 🆕 How long is fetching for a spot's detail taking, on average?
-`❗️TODO: explicacion @alejandro` 
+To ensure our app remains efficient, especially as our database grows, we monitor the time taken to fetch details of a spot from the moment a restaurant card is clicked until the information is displayed. This telemetry is crucial as it helps us compare fetch times across different platforms and restaurants, providing insights into any potential delays or inefficiencies. The data gathered is instrumental in evaluating the effectiveness of our recent microoptimizations and will guide future enhancements to maintain quick access times, even as the computational demands increase.
  
 <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/8b651119-ea30-46b9-b7e8-4721ad475775"> <img alt="bq-1-1" height="500" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/8b651119-ea30-46b9-b7e8-4721ad475775"> </a> <br>
 
 Note: if you click on the image you can view a larger version of it.
 
 ### 🆕 How many bugs have been reported in the last 30 days?
-`❗️TODO: explicacion @alejandro`
+After implementing our bug report feature, we've integrated it into our analytics pipeline to enhance our monitoring capabilities. This dashboard allows us to effectively track and analyze bugs reported within the last 30 days, categorized by type. It includes a detailed description of each bug, which aids our development team in prioritizing and resolving issues efficiently. This systematic tracking helps in maintaining the robustness of our app and improving user experience by addressing the bugs promptly.
  
 <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/90f45a94-2985-49d3-8eec-17f05acb001f"> <img alt="bq-1-2" height="400" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/90f45a94-2985-49d3-8eec-17f05acb001f"> </a> <br>
 
@@ -364,7 +364,7 @@ Note: if you click on the image you can view a larger version of it.
 [Check sprint 3 wiki page](https://github.com/ISIS3510-202410-Team23/Backend/wiki/Sprint-3#-how-many-unfinished-reviews-does-each-spot-have)
 
 ### 🆕 What are the most commonly searched spots in the browse view?
-`❗️TODO: explicacion @alejandro`
+The Cloud of Searched Words feature, introduced in our latest sprint, visualizes the most frequently searched terms in our app’s browse view. This innovative approach not only shows what users are actively looking for but also gives us a deeper understanding of user interests and preferences beyond their reviews and restaurant visits. By analyzing these trends, we can tailor our app to better meet user needs and enhance their overall experience by highlighting popular spots or recommending new places they might enjoy.
 
 <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/46dcc962-e113-4b0a-a675-ccea1090968c"> <img alt="bq-4-4" width="450" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/46dcc962-e113-4b0a-a675-ccea1090968c"> </a> <br>
 

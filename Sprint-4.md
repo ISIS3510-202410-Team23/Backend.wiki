@@ -480,7 +480,7 @@ You can watch our ethics video [here](https://youtu.be/Ni6980aH25I)  or by click
 
 ## Swift
 - **Release:** The release for sprint 4 is [here](https://github.com/ISIS3510-202410-Team23/SwiftApp/releases/tag/v3.0.0). 
-- **APK:** Pending instructions by lecturers or TA.s
+- **APK:** Pending instructions by lecturers or TAs
 
 [Back to top](#table-of-contents)
 

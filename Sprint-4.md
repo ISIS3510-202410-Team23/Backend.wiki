@@ -169,7 +169,7 @@ Note: if you click on the images you can view a larger version of them
 
 ### Optimized fetching with TaskGroups
 
-This MO is aimed at chaning the logic of fetching in reviews for a spot. Instead of being serial, this is done using `TaskGroups` where each `Task` has the responsibility of fetching a review given it's snapshot. From a user's perspective this significantly reduced the loading time in Spots with more reviews.
+This MO is aimed at changing the logic of fetching in reviews for a spot. Instead of being serial, this is done using `TaskGroups` where each `Task` has the responsibility of fetching a review given it's snapshot. From a user's perspective this significantly reduced the loading time in Spots with more reviews.
 
 **Changes made**
 
@@ -220,20 +220,69 @@ Take a look at the changes in the stack weight (ms) before and after the optimiz
 
 Note: if you click on the images you can view a larger version of them
 
-### [MO 3]
-`❗️TODO` 
+### Resolving memory leaks
 
-**Changes made:** <br>
+The logic for some of the fetching functions was separated to address and fix memory leaks. This improvement ensures more efficient memory management and reduces potential performance issues in the application. This is achieved by handling errors, separating chained processes and overall refactoring for improvement.
 
-<a href=""> <img alt="changes-mo-3-swift" width="600" src=""> </a>
+**Changes made:** 
+
+The following changes can be found inside the Review Service Adapter.
+
+1. **Refactored Query Execution:**
+   - **Before MO:** 
+     ```swift
+     let snapshot = try await collection.whereField("user", isEqualTo: ["id": username, "name": name]).getDocuments()
+     ```
+     The query was executed and the `snapshot` obtained in a single step, which could lead to leaks.
+   - **After MO:** 
+     ```swift
+     let query = collection.whereField("user", isEqualTo: ["id": username, "name": name])
+     let snapshot = try await query.getDocuments()
+     ```
+     The query is now created and executed in separate steps, ensuring clearer management of the query execution.
+
+2. **Separation of concerns:**
+   - **Old Approach:**
+     ```swift
+     var snapshot = try await query.getDocuments()
+     var userReviews: [Review] = []
+     ```
+     Variables were declared with a broader scope than necessary.
+   - **After MO:**
+     ```swift
+     var userReviews: [Review] = []
+     do {
+         let snapshot = try await query.getDocuments()
+     }
+     ```
+     Variables are now scoped within the `do` block, ensuring they are released promptly after use.
+
+3. **Error Handling:**
+   - **After MO:**
+     ```swift
+     do {
+         let snapshot = try await query.getDocuments()
+         // Process documents
+     } catch {
+         // Handle error
+         throw error
+     }
+     ```
+     The method now includes a `try-catch` block, ensuring proper release of resources and handling of potential errors.
+
+<br>
+
+It is important to note that even with these leak reductions, sometimes the app will present a single memory leak, which is outside of our scope because it comes from the `grcp` framework inside firebase. You can look at the issue [here](https://github.com/firebase/firebase-ios-sdk/issues/12098#issuecomment-1992732149).
+
+
 
 **Before MO:** <br>
 
-<a href=""> <img alt="before-mo-3-swift" width="800" src=""> </a>
+<a href=""> <img alt="before-mo-3-swift" width="800" src="https://github.com/ISIS3510-202410-Team23/SwiftApp/assets/77981728/d255580e-2f28-41bd-904d-43f8dce208d9"> </a>
 
 **After MO:** <br>
 
-<a href=""> <img alt="after-mo-3-swift" width="800" src=""> </a>
+<a href=""> <img alt="after-mo-3-swift" width="800" src="https://github.com/ISIS3510-202410-Team23/SwiftApp/assets/77981728/78fc924c-f1b7-497e-bfdd-bf8dec0dc76c"> </a>
 
 Note: if you click on the images you can view a larger version of them
 

@@ -149,13 +149,28 @@ Note: if you click on the images you can view a larger version of them
 
 ## Swift MOs
 ### Indexed Loops
-This MO aimed to change every use of a ForEach loop to an index loop. In total, 10 out 24 loops where changed to indexed (some where already indexed, some had to remain the same). To test how this improved performance, the Time Profiling tool was used, and the testing scenario involved launching the app, creating a review and then checking it was uploaded. Note how the time in seconds spent for each thread was slightly decreased.
+This MO aimed to change every use of a ForEach loop to an index loop. In total, 10 out 24 loops where changed to indexed (some where already indexed, some had to remain the same). 
 
 **Changes made:** <br>
 
-One example of the changes made can be found below. Even though the reserved word `ForEach` is still being used, the logic behind is changed. 
+One example of the changes made can be found in the [UserReviewsView.swift](https://github.com/ISIS3510-202410-Team23/SwiftApp/blob/main/FoodBookApp/UI/Views/UserReviews/UserReviewsView.swift#L50) file. Even though the reserved word `ForEach` is still being used, the logic behind is changed.
 
-<a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/5f0945b5-fcda-4a6e-8881-de7cebed4cd7"> <img alt="changes-mo-1-swift" width="600" src="https://github.com/ISIS3510-202410-Team23/Backend/assets/69609680/5f0945b5-fcda-4a6e-8881-de7cebed4cd7"> </a>
+- Before:
+   ```swift
+   ForEach(model.userReviews, id: \.self) { review in
+      ReviewCard(review: review, userId: username)
+   }
+   ```
+
+- After:
+   ```swift
+   ForEach(model.userReviews.indices, id: \.self) { index in
+      let review = model.userReviews[index]
+      ReviewCard(review: review, userId: username)
+   }
+   ```
+
+To test how this improved performance, the Time Profiling tool was used, and the testing scenario involved launching the app, creating a review and then checking it was uploaded. Note how the time in seconds spent for each thread was slightly decreased.
 
 **Before MO:** <br>
 

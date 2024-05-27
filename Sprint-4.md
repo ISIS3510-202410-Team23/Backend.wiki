@@ -155,20 +155,20 @@ This MO aimed to change every use of a ForEach loop to an index loop. In total, 
 
 One example of the changes made can be found in the [UserReviewsView.swift](https://github.com/ISIS3510-202410-Team23/SwiftApp/blob/main/FoodBookApp/UI/Views/UserReviews/UserReviewsView.swift#L50) file. Even though the reserved word `ForEach` is still being used, the logic behind is changed.
 
-**Before MO:** 
-```swift
-ForEach(model.userReviews, id: \.self) { review in
-   ReviewCard(review: review, userId: username)
-}
-```
+- **Before MO:** 
+  ```swift
+  ForEach(model.userReviews, id: \.self) { review in
+     ReviewCard(review: review, userId: username)
+  }
+  ```
 
-**After MO:**
-```swift
-ForEach(model.userReviews.indices, id: \.self) { index in
-   let review = model.userReviews[index]
-   ReviewCard(review: review, userId: username)
-}
-```
+- **After MO:**
+  ```swift
+  ForEach(model.userReviews.indices, id: \.self) { index in
+     let review = model.userReviews[index]
+     ReviewCard(review: review, userId: username)
+  }
+  ```
 
 To test how this improved performance, the Time Profiling tool was used, and the testing scenario involved launching the app, creating a review and then checking it was uploaded. Note how the time in seconds spent for each thread was slightly decreased.
 

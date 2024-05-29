@@ -11,9 +11,9 @@ In this sprint we focused on making our app performance aware and making all of 
     4. [Type *: Combination of Types](#type--combination-of-types)
 3. [List of Implemented Features](#list-of-implemented-features)
     1. [Eventual Connectivity Strategies](#eventual-connectivity-strategies)
-    2. [Caching Strategy](#caching-strategy)
-    3. [Multi-Threading/Concurrency Strategy](#multi-threadingconcurrency-strategy)
-    4. [Local Storage Strategy](#local-storage-strategy)
+    2. [Caching Strategies](#caching-strategies)
+    3. [Multi-Threading/Concurrency Strategies](#multi-threadingconcurrency-strategies)
+    4. [Local Storage Strategies](#local-storage-strategies)
 4. [Ethics Video](#ethics-video)
 5. [Application Releases & APKs](#application-releases--apks)
     1. [Flutter](#flutter)
@@ -229,7 +229,7 @@ In this section we detail eventual connectivity strategies, which are ways of so
 * Showing alerts and indicators while the user is in offline mode.
 * We use both online-first strategies (in the Browse and ForYou views) and offline-first (in the Bookmarks view).
 
-## Caching Strategy
+## Caching Strategies
 
 Caching improves performance, reduces energy use, and lowers backend load by storing frequently accessed data in faster temporary storage. And although caching is a useful strategy, it has limitations. Caching is more expensive than persistent storage, so the cache size is smaller and limited, often stored in RAM. Therefore, we had to carefully decide what data to cache in order to maximize the benefits. In this section, we will explain how we implemented these strategies following the concepts we saw in the lectures.
 
@@ -240,7 +240,7 @@ All of these strategies use the following tools:
 * Swift: NSCache
 * Flutter: SharedPreferences
 
-## Multi-Threading/Concurrency Strategy
+## Multi-Threading/Concurrency Strategies
 
 Concurrency is important to avoid overloading the main thread of execution. In Flutter, concurrency works only with asynchronous functions and futures, since it is a single threaded language. However, Swift does allow for multi-threading, which allows offloading long-running tasks to background threads, keeping the main thread responsive for a smooth user experience, while either executing in parallel or distributing the tasks. Taking these constraints into account, the following list details the strategies we use on each app for improving performance and user experience. 
 
@@ -252,7 +252,7 @@ Most of our tasks utilize this type of programming, for example we fetch the Sug
 
 Futures and async/await work together to handle asynchronous operations without blocking your program. Futures represent the eventual result of an asynchronous task, while async/await functions allow your code to continue running other tasks while waiting for the future to complete, making asynchronous programming more readable and efficient. Flutter uses asynchronous programming (Futures, async/await) to keep your app responsive during potentially slow tasks (network, files). This avoids blocking the UI thread, which would cause lag and a bad user experience. By using Asynchronous programming we allow these tasks to run in the background while the UI stays smooth and interactive.
 
-## Local Storage Strategy
+## Local Storage Strategies
 
 Local storage, or installed data, allows mobile apps to have all the necessary data stored locally on the device. This enables the app to function mostly offline, without needing to constantly connect to the internet to retrieve data. The following list details the way we are using local storage in our apps.
 

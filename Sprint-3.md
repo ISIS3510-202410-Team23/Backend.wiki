@@ -70,7 +70,7 @@ Screenshots | <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/
 Title/ID | Losing connection when navigating from browse to detail
 -- | --
 Event Description | Before or while the user is navigating from the list view of spots (ie. Browse, ForYou or Bookmarks) they lose connection and the data from spots detail (reviews, stats, etc.) cannot be fetched
-System Response | The system continues to show the offline indicator at the top of the spot detail and hides the blank information. Instead of the information a message is shown regarding the fact that spot details cannot be fetched.
+System Response | The system continues to show the offline indicator at the top of the spot detail and hides the blank information. Instead of the information a message is shown regarding the fact that the spot's detail cannot be fetched.
 Possible Antipatterns | Lost content (blank map, lost text), Blocked Application
 Caching and retrieving strategy | N/A
 Storage type | N/A
@@ -110,7 +110,7 @@ Screenshots | <a href="https://github.com/ISIS3510-202410-Team23/Backend/assets/
 Title/ID | Losing connection when using the Spot Detail View
 -- | --
 Event Description | The user navigates to the Spot Detail View or is using it when they lose connection.
-System Response | The system displays a text informing the user that they are offline. If the spot detail information hasn’t been loaded then it encourages them get back online, and if it has
+System Response | The system displays a text informing the user that they are offline. If the spot detail information hasn’t been loaded then it encourages them get back online, and if it has then an offline indicator is shown.
 Possible Antipatterns | Lost content (Lost text), stuck progress notification, Blocked Application
 Caching and retrieving strategy | N/A
 Storage type | N/A
